@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 451 tracked total · updated `2026-11-28T17:11:53+00:00`
+### 🟢 No new roles this update · **451** roles open total · updated `2026-11-28T23:58:17+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Lemon.io | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Senior Data Engineer](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229) | Lemon.io | Remote (Worldwide) | 2026-11-28 |
+Nothing new since the last run — [browse all 451 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
