@@ -45,9 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **448** roles open total · updated `2026-11-29T17:11:55+00:00`
+### 🆕 1 new roles this update · 446 tracked total · updated `2026-11-30T00:29:31+00:00`
 
-Nothing new since the last run — [browse all 448 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| L3Harris | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Senior Manager, IT Architecture - Generative AI & Services](https://careers.l3harris.com/en/job/united-states/senior-manager-it-architecture-generative-ai-and-services/4832/102258066016) | L3Harris | Remote | 2026-11-30 |
 <!-- JOBS:END -->
 
 ## How it works
