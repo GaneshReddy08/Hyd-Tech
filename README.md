@@ -45,17 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 447 tracked total · updated `2026-11-30T21:53:19+00:00`
+### 🟢 No new roles this update · **434** roles open total · updated `2026-12-01T11:14:40+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Apex Systems | 1 |
-| CareSource | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [ServiceNow CMDB Technical Analyst- REMOTE](https://www.apexsystems.com/job/3060387_usa/servicenow-cmdb-technical-analyst--remote) | Apex Systems | Remote, WI | 2026-11-30 |
-| [2027 Summer Internship Program - Software Engineer](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137) | CareSource | Remote | 2026-11-30 |
+Nothing new since the last run — [browse all 434 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
