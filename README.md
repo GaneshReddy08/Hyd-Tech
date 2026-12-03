@@ -45,25 +45,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 7 new roles this update · 436 tracked total · updated `2026-12-02T11:02:22+00:00`
+### 🆕 4 new roles this update · 417 tracked total · updated `2026-12-03T15:16:48+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Gina's Tech Jobs | 2 |
-| Next Step Systems | 2 |
-| CareSource | 1 |
-| Branch Insurance | 1 |
-| Hyland Software | 1 |
+| Diebold Nixdorf | 3 |
+| Spirit Omega Inc. | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Data Analyst, Power BI Dashboards and Visualization Tools Experience Required – Work From Home](https://www.ginastechjobs.com/job/data-analyst-powerbi-dashboards-experience-required-work-from-home/) | Gina's Tech Jobs | Chicago, IL, USA (Remote) | 2026-12-02 |
-| [Senior Full Stack Developer – Work From Home](https://www.ginastechjobs.com/job/senior-full-stack-developer-work-from-home-3/) | Gina's Tech Jobs | Chicago, IL, USA (Remote) | 2026-12-02 |
-| [Senior Business Systems Analyst with SQL Experience – Work From Home](https://www.nextstepsystems.com/job/senior-business-systems-analyst-work-from-home/) | Next Step Systems | New Orleans, LA, USA (Remote) | 2026-12-02 |
-| [Ivalua Functional Analyst (Ivalua L2, L3 Certified) – Contract Position – Work From Home](https://www.nextstepsystems.com/job/ivalua-functional-analyst-ivalua-l2-l3-certified-contract-position-work-from-home/) | Next Step Systems | Annapolis, MD, USA (Remote) | 2026-12-02 |
-| [AI Developer](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Developer_R12673-1) | CareSource | Remote | 2026-12-02 |
-| [Technical Writer](https://job-boards.greenhouse.io/branch/jobs/8220887003) | Branch Insurance | Remote, US | 2026-12-02 |
-| [Cloud Support Analyst 1](https://careers-hyland.icims.com/jobs/14959/cloud-support-analyst-1/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-02 |
+| [Cyber Support Analyst](https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429) | Spirit Omega Inc. | Remote (Worldwide) | 2026-12-03 |
+| [Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20805) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-03 |
+| [Associate Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20831) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-03 |
+| [Associate Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20847) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-03 |
 <!-- JOBS:END -->
 
 ## How it works
