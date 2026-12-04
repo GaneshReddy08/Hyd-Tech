@@ -1,14 +1,185 @@
 {
-  "updated": "2026-12-03T15:16:48+00:00",
-  "count": 417,
+  "updated": "2026-12-04T09:06:40+00:00",
+  "count": 432,
   "jobs": [
+    {
+      "firm": "Sermo",
+      "title": "AI Marketer",
+      "location": "Remote (Worldwide)",
+      "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
+      "posted": "2026-12-03T06:18:51+00:00",
+      "description": "<p>We are\u00c2 looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impact.</p><p>You'll report to a senior growth leader and work across growth, performance, SEO, lifecycle, product, data and engineering.</p><p><strong>What you'll do</strong></p><ul><li>Build AI agents and automations that handle campaign work: content drafting and personalization, segmentation, QA and reporting</li><li>Wire the martech stack together with APIs, webhooks and automation platforms so data and campaigns flow without manual effort</li><li>Automate lifecycle journeys across email, SMS and push, and build frequency governance so users aren't over-messaged</li><li>Build internal tools that let non-technical marketers launch campaigns on their own</li><li>Evaluate new AI tools and shape stack decisions as the company scales</li></ul><p><strong>What you bring</strong></p><ul><li>You've shipped real workflows, agents or tools that other people use</li><li>Fluency with Claude (including Claude Code), ChatGPT or Gemini, plus n8n, Zapier, Make or Clay</li><li>Comfort with APIs, webhooks and MCP, and the judgment to catch bad AI output</li><li>Experience with a marketing automation or CRM platform (Salesforce Marketing Cloud a plus; HubSpot, Marketo, Braze or Iterable also valued)</li><li>About 2 to 5 years in martech, growth, lifecycle or GTM automation. Demonstrated capability matters more than years or title.</li><li>Analytical, fast-moving and self-directed</li><li>Healthcare experience is a plus, not a requirement</li></ul><br/><br/>Please mention the word **RELIEF** and tag RNC4yMzYuMTczLjE2OQ== when applying to show you read the job post completely (#RNC4yMzYuMTczLjE2OQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "work_mode": "Remote",
+      "country": "",
+      "job_type": "",
+      "salary": "",
+      "recruiter_email": "",
+      "id": "595b09c5103e",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "TRU Staffing Partners",
+      "title": "AI Advisor",
+      "location": "Anywhere",
+      "url": "https://jobs.trustaffingpartners.com/?jobid=7492#/jobs/7492",
+      "posted": "",
+      "id": "6ab90c9d34b6",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "TRU Staffing Partners",
+      "title": "Senior Data Engineer",
+      "location": "Anywhere",
+      "url": "https://jobs.trustaffingpartners.com/?jobid=7606#/jobs/7606",
+      "posted": "",
+      "id": "5d22401ce0bf",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "TRU Staffing Partners",
+      "title": "Platform Engineer, U.S.",
+      "location": "Anywhere",
+      "url": "https://jobs.trustaffingpartners.com/?jobid=7610#/jobs/7610",
+      "posted": "",
+      "id": "6a9727a9ad3f",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Engineering Manager II, AI Systems",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/436fa07d-a14c-4778-9fd1-2ee5efb8430c",
+      "posted": "",
+      "id": "cb7641bc6052",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Lead Data Scientist, Telematics",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/bae91667-0606-40bb-9ff5-ee606d82ef72",
+      "posted": "",
+      "id": "947f26bb2d79",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Lead Software Engineer, AI Platform",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/3c8a3de6-12c7-4fa8-aa35-5ba7909145d0",
+      "posted": "",
+      "id": "d2a807ab5b0b",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Principal Software Engineer",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/4d54fd0e-2d2d-48e8-803a-e4b4720c80a0",
+      "posted": "",
+      "id": "efdd8bec36ff",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Senior Security Engineer - Data Security",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/bd4002aa-91a5-4338-87f9-9816dd00e999",
+      "posted": "",
+      "id": "df5dfa297291",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Staff Data Engineer",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/273bd499-90f1-47fd-9ea5-bf5e427260d5",
+      "posted": "",
+      "id": "33e62ad4489d",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Staff Data Scientist / ML Engineer, LTV",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/478d6fff-8380-4fa1-beaa-cc8b1c063b23",
+      "posted": "",
+      "id": "2e99aa81a0da",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Staff Machine Learning Engineer, Pricing Platform",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/eb244920-c537-4fdc-a01c-0fc811a35630",
+      "posted": "",
+      "id": "9b4e60e00df0",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Staff Software Engineer",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/913143f4-df5f-45e7-8ee8-652d907807b8",
+      "posted": "",
+      "id": "b4fb87cfa5a3",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Staff Software Engineer, AI Systems",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/81f9b048-86d1-40cf-bdc4-200643cf551f",
+      "posted": "",
+      "id": "3c8bd11a7941",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Hyland Software",
+      "title": "Cloud Support Analyst",
+      "location": "Hyderabad, TG",
+      "url": "https://careers-hyland.icims.com/jobs/14959/cloud-support-analyst/job?in_iframe=1",
+      "posted": "2026-12-01",
+      "id": "a705d13f12a5",
+      "first_seen": "2026-12-04T09:06:40+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "Spirit Omega Inc.",
       "title": "Cyber Support Analyst",
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
       "posted": "2026-12-02T00:00:33+00:00",
-      "description": "<p>Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)</p><p>Pay Rate: $35.00/hr - $42.00/hr</p><p>Contract Length: 6 months contract with a possibility of extension</p><p>\u00c2 *****Must apply directly on our website for this role at: www.spiritomega.com</p><p>Responsibilities</p><p>\u00c2 </p><p>The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:</p><ul><li>This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.</li></ul><p>This point is what you will be responsible for:</p><ul><li>This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and working sessions, including capturing and tracking actions. The individual will work with business, technology and cybersecurity stakeholders as required, as well as support any other operational activities based on team priorities.</li></ul><p>\u00c2 </p> <ul><li>Good communication and stakeholder management skills</li><li>Experience tracking activities, maintaining records and following up actions</li><li>Previous experience working within cybersecurity, technology, IT, risk or governance</li><li>General awareness of cybersecurity or technology risk</li></ul><p>\u00c2 </p><p>Spirit Omega is committed to a diverse and inclusive workplace. We welcome applications from anyone, including members of Indigenous peoples, Women, visible minorities, persons with disabilities, persons of minority sexual orientations and gender identities, and others with the skills and knowledge to productively engage with diverse communities.</p><p>\u00c2 </p><p>Thank you for applying. We appreciate your interest; however, only qualified candidates will be contacted regarding the next steps in the hiring process.</p><p><br />\u00c2 Looking for more opportunities? Check out our website at\u00c2 Spirit Omega Job Board</p><p>#INDSPO</p><br/><br/>Please mention the word **REFRESHED** and tag RMjAuODEuMjMwLjEzMg== when applying to show you read the job post completely (#RMjAuODEuMjMwLjEzMg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<p>Job Location: Remote (100% Virtual Home Office from Toronto, Ottawa, Halifax or Calgary)</p><p>Pay Rate: $35.00/hr - $42.00/hr</p><p>Contract Length: 6 months contract with a possibility of extension</p><p>\u00c2 *****Must apply directly on our website for this role at: www.spiritomega.com</p><p>Responsibilities</p><p>\u00c2 </p><p>The first bullet point is intended to provide some context on what DTTL Secure Design is responsible for:</p><ul><li>This role will provide general operational and project support to the DTTL Secure Design team, who operates the Secure System Development Life Cycle (SSDLC). The SSDLC helps identify cybersecurity requirements and risks during solution design, advise on appropriate controls and security exceptions, and coordinate with relevant third-party and vendor risk teams where required.</li></ul><p>This point is what you will be responsible for:</p><ul><li>This role will support the day-to-day delivery and progression of SSDLC reviews, including coordinating review requests, gathering and reviewing supporting information, and following up with stakeholders to help activities progress to completion. This role will also support the preparation of reports, presentations, meeting materials, and coordinate meetings and working sessions, including capturing and tracking actions. The individual will work with business, technology and cybersecurity stakeholders as required, as well as support any other operational activities based on team priorities.</li></ul><p>\u00c2 </p> <ul><li>Good communication and stakeholder management skills</li><li>Experience tracking activities, maintaining records and following up actions</li><li>Previous experience working within cybersecurity, technology, IT, risk or governance</li><li>General awareness of cybersecurity or technology risk</li></ul><p>\u00c2 </p><p>Spirit Omega is committed to a diverse and inclusive workplace. We welcome applications from anyone, including members of Indigenous peoples, Women, visible minorities, persons with disabilities, persons of minority sexual orientations and gender identities, and others with the skills and knowledge to productively engage with diverse communities.</p><p>\u00c2 </p><p>Thank you for applying. We appreciate your interest; however, only qualified candidates will be contacted regarding the next steps in the hiring process.</p><p><br />\u00c2 Looking for more opportunities? Check out our website at\u00c2 Spirit Omega Job Board</p><p>#INDSPO</p><br/><br/>Please mention the word **REFRESHED** and tag RNC4yMzYuMTczLjE2OQ== when applying to show you read the job post completely (#RNC4yMzYuMTczLjE2OQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -16,7 +187,7 @@
       "recruiter_email": "",
       "id": "105e04050e3f",
       "first_seen": "2026-12-03T15:16:48+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -38,7 +209,7 @@
       "posted": "2026-12-03",
       "id": "f85953e83aa7",
       "first_seen": "2026-12-03T15:16:48+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -60,7 +231,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -71,7 +242,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -82,7 +253,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -93,7 +264,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -115,7 +286,7 @@
       "posted": "2026-12-01T09:18:11-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -137,7 +308,7 @@
       "posted": "2026-11-27",
       "id": "e77e77d2c562",
       "first_seen": "2026-11-30T21:53:19+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -529,7 +700,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -624,7 +795,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -635,7 +806,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -762,7 +933,7 @@
       "posted": "2026-11-13",
       "id": "78dda5605973",
       "first_seen": "2026-11-13T23:47:35+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -933,7 +1104,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -1189,7 +1360,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -1428,7 +1599,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -1439,7 +1610,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -1704,7 +1875,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -2598,7 +2769,7 @@
       "posted": "",
       "id": "32c1d5c7d928",
       "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -3212,7 +3383,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-10-14T08:02:37+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -3520,7 +3691,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -3972,7 +4143,7 @@
       "posted": "2026-10-08",
       "id": "7a30e6e91e88",
       "first_seen": "2026-10-08T13:52:20+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -3994,7 +4165,7 @@
       "posted": "2026-10-08",
       "id": "4d60eb1a4b02",
       "first_seen": "2026-10-08T13:52:20+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -4181,7 +4352,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -4332,10 +4503,10 @@
       "title": "Senior Vulnerability Management Specialist",
       "location": "Hyderabad, Telangana, India",
       "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20329",
-      "posted": "2026-10-06",
+      "posted": "2026-12-04",
       "id": "93d40c4c79d2",
       "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-26T13:24:43+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
@@ -4552,10 +4723,10 @@
       "title": "Senior Business Intelligence Analyst - Enterprise Analytics",
       "location": "Remote (USA)",
       "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Remote-USA/Senior-Business-Intelligence-Analyst---Enterprise-Analytics_R9559",
-      "posted": "2026-11-02",
+      "posted": "2026-11-04",
       "id": "a8c11452235f",
       "first_seen": "2026-10-02T18:17:13+00:00",
-      "last_seen": "2026-12-02T11:02:22+00:00",
+      "last_seen": "2026-12-04T09:06:40+00:00",
       "readme_posted": true
     },
     {
