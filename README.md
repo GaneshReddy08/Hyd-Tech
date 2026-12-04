@@ -45,32 +45,16 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 15 new roles this update · 432 tracked total · updated `2026-12-04T09:06:40+00:00`
+### 🆕 2 new roles this update · 434 tracked total · updated `2026-12-04T19:14:50+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Root Insurance | 10 |
-| TRU Staffing Partners | 3 |
-| Sermo | 1 |
-| Hyland Software | 1 |
+| Hyland Software | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AI Marketer](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497) | Sermo | Remote (Worldwide) | 2026-12-04 |
-| [AI Advisor](https://jobs.trustaffingpartners.com/?jobid=7492#/jobs/7492) | TRU Staffing Partners | Anywhere | 2026-12-04 |
-| [Senior Data Engineer](https://jobs.trustaffingpartners.com/?jobid=7606#/jobs/7606) | TRU Staffing Partners | Anywhere | 2026-12-04 |
-| [Platform Engineer, U.S.](https://jobs.trustaffingpartners.com/?jobid=7610#/jobs/7610) | TRU Staffing Partners | Anywhere | 2026-12-04 |
-| [Engineering Manager II, AI Systems](https://ats.rippling.com/joinroot/jobs/436fa07d-a14c-4778-9fd1-2ee5efb8430c) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Lead Data Scientist, Telematics](https://ats.rippling.com/joinroot/jobs/bae91667-0606-40bb-9ff5-ee606d82ef72) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Lead Software Engineer, AI Platform](https://ats.rippling.com/joinroot/jobs/3c8a3de6-12c7-4fa8-aa35-5ba7909145d0) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Principal Software Engineer](https://ats.rippling.com/joinroot/jobs/4d54fd0e-2d2d-48e8-803a-e4b4720c80a0) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Senior Security Engineer - Data Security](https://ats.rippling.com/joinroot/jobs/bd4002aa-91a5-4338-87f9-9816dd00e999) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Staff Data Engineer](https://ats.rippling.com/joinroot/jobs/273bd499-90f1-47fd-9ea5-bf5e427260d5) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Staff Data Scientist / ML Engineer, LTV](https://ats.rippling.com/joinroot/jobs/478d6fff-8380-4fa1-beaa-cc8b1c063b23) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Staff Machine Learning Engineer, Pricing Platform](https://ats.rippling.com/joinroot/jobs/eb244920-c537-4fdc-a01c-0fc811a35630) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Staff Software Engineer](https://ats.rippling.com/joinroot/jobs/913143f4-df5f-45e7-8ee8-652d907807b8) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Staff Software Engineer, AI Systems](https://ats.rippling.com/joinroot/jobs/81f9b048-86d1-40cf-bdc4-200643cf551f) | Root Insurance | Remote (United States) | 2026-12-04 |
-| [Cloud Support Analyst](https://careers-hyland.icims.com/jobs/14959/cloud-support-analyst/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-04 |
+| [Senior Java Developer (Search)](https://careers-hyland.icims.com/jobs/14727/senior-java-developer-%28search%29/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-04 |
+| [Lead Java Developer (Search)](https://careers-hyland.icims.com/jobs/14726/lead-java-developer-%28search%29/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-04 |
 <!-- JOBS:END -->
 
 ## How it works
