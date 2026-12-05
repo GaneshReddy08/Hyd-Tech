@@ -45,17 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 427 tracked total · updated `2026-12-05T13:28:45+00:00`
+### 🟢 No new roles this update · **427** roles open total · updated `2026-12-05T22:06:52+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Diebold Nixdorf | 3 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Associate Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-05 |
-| [Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20890) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-05 |
-| [Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20909) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-05 |
+Nothing new since the last run — [browse all 427 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
