@@ -45,19 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 424 tracked total · updated `2026-12-05T02:40:13+00:00`
+### 🆕 3 new roles this update · 427 tracked total · updated `2026-12-05T13:28:45+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Ramp | 1 |
-| CareSource | 1 |
-| Synchrony | 1 |
+| Diebold Nixdorf | 3 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Technical Consultant S 4HANA Enterprise](https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529) | Ramp | Remote (Worldwide) | 2026-12-05 |
-| [Systems Analyst II - EDI/Edifecs](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Systems-Analyst-II---EDI-Edifecs_R14603) | CareSource | Remote | 2026-12-05 |
-| [VP, Information Security Program Management Senior Analyst](https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/VP--Information-Security-Program-Management-Senior-Analyst_2603150) | Synchrony | Hyderabad IN | 2026-12-05 |
+| [Associate Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-05 |
+| [Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20890) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-05 |
+| [Service Desk Representative](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20909) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-05 |
 <!-- JOBS:END -->
 
 ## How it works
