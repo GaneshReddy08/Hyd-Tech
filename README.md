@@ -45,16 +45,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 434 tracked total · updated `2026-12-04T19:14:50+00:00`
+### 🆕 3 new roles this update · 424 tracked total · updated `2026-12-05T02:40:13+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Hyland Software | 2 |
+| Ramp | 1 |
+| CareSource | 1 |
+| Synchrony | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Senior Java Developer (Search)](https://careers-hyland.icims.com/jobs/14727/senior-java-developer-%28search%29/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-04 |
-| [Lead Java Developer (Search)](https://careers-hyland.icims.com/jobs/14726/lead-java-developer-%28search%29/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-04 |
+| [Technical Consultant S 4HANA Enterprise](https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529) | Ramp | Remote (Worldwide) | 2026-12-05 |
+| [Systems Analyst II - EDI/Edifecs](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Systems-Analyst-II---EDI-Edifecs_R14603) | CareSource | Remote | 2026-12-05 |
+| [VP, Information Security Program Management Senior Analyst](https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/VP--Information-Security-Program-Management-Senior-Analyst_2603150) | Synchrony | Hyderabad IN | 2026-12-05 |
 <!-- JOBS:END -->
 
 ## How it works
