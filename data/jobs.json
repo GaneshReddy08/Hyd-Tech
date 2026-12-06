@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T22:06:52+00:00",
-  "count": 427,
+  "updated": "2026-12-06T03:26:55+00:00",
+  "count": 413,
   "jobs": [
     {
       "firm": "Diebold Nixdorf",
@@ -10,7 +10,7 @@
       "posted": "2026-12-05",
       "id": "53a0a62b1881",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -21,7 +21,7 @@
       "posted": "2026-12-05",
       "id": "62c6e3ea2295",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -32,7 +32,7 @@
       "posted": "2026-12-05",
       "id": "ca6146ec7bf7",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -41,7 +41,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
       "posted": "2026-12-04T00:00:09+00:00",
-      "description": "<h1><strong>About Ramp</strong></h1><p style=\"min-height:1.5em\">Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.</p><p style=\"min-height:1.5em\">The problems are high-stakes, data-dense, and unforgiving.</p><p style=\"min-height:1.5em\">We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you\u00e2\u0080\u0099ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.</p><p style=\"min-height:1.5em\">The median Ramp customer saves 7.5% and grows revenue 16% in their first year \u00e2\u0080\u0093 far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.</p><p style=\"min-height:1.5em\">If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.</p><p style=\"min-height:1.5em\"></p><h2>About the Role</h2><p style=\"min-height:1.5em\">Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. You\u00e2\u0080\u0099ll partner with Customer Activation and Account Management to identify, prioritize, and design financial solutions for new and existing customers so that Ramp continues to scale with their needs.</p><p style=\"min-height:1.5em\">As a Technical Consultant focused on SAP S/4HANA, you\u00e2\u0080\u0099ll serve as a primary technical and financial advisor to Enterprise customers with complex, multi-entity and global accounting environments. You\u00e2\u0080\u0099ll help finance, financial systems, and IT teams evaluate integration options, resolve configuration challenges, and connect Ramp with their financial workflows.</p><p style=\"min-height:1.5em\">You\u00e2\u0080\u0099ll help define financial and technical success criteria from onboarding through activation and expansion and partner with Product and Engineering to address enterprise-driven requirements and integration gaps.<br /></p><h2>What You\u00e2\u0080\u0099ll Do</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Serve as the primary Technical Consultant for Enterprise customers running SAP S/4HANA, supporting multi-entity, multi-ERP, and global financial environments.</p></li><li><p style=\"min-height:1.5em\">Partner with Customer Activation and Account Management to understand requirements and recommend scalable integration, configuration, and system design approaches.</p></li><li><p style=\"min-height:1.5em\">Conduct discovery across S/4HANA deployment models, company codes, chart of accounts, cost centers, profit centers, WBS elements, and relevant finance customizations.</p></li><li><p style=\"min-height:1.5em\">Guide customers and SAP implementation partners through financial data mapping, integration prerequisites, permissions, and testing within supported Ramp capabilities.</p></li><li><p style=\"min-height:1.5em\">Help customers assess General Ledger, Accounts Payable, Business Partner master data, and accounting validation requirements as they relate to proposed workflows.</p></li><li><p style=\"min-height:1.5em\">Troubleshoot integration and configuration blockers with customer SAP teams, implementation partners, and internal technical teams.</p></li><li><p style=\"min-height:1.5em\">Advise on non-standard requirements and support implementation leads on technical workstreams without owning overall project delivery or writing production code.</p></li><li><p style=\"min-height:1.5em\">Translate recurring SAP customer needs into actionable Product and Engineering feedback and create reusable documentation for complex integration scenarios.</p></li></ul><h2>What You Need</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Bachelor\u00e2\u0080\u0099s degree in computer science, engineering, finance, business, or a related field.</p></li><li><p style=\"min-height:1.5em\">4+ years in technical consulting, solutions engineering, implementation, or a similar customer-facing technical role, ideally in SaaS or fintech.</p></li><li><p style=\"min-height:1.5em\">3+ years of hands-on experience working with SAP S/4HANA, including finance modules, integration patterns, and enterprise deployment models.</p></li><li><p style=\"min-height:1.5em\">Deep familiarity with S/4HANA General Ledger, Accounts Payable, company codes, cost centers, and related financial master data.</p></li><li><p style=\"min-height:1.5em\">Comfort working with APIs, integration logic, data mapping, and enterprise system architecture, including the implications of deployment model and customization.</p></li><li><p style=\"min-height:1.5em\">Ability to evaluate non-standard requirements and recommend approaches that balance customer needs with scalability and supportability.</p></li><li><p style=\"min-height:1.5em\">Strong communication skills and experience aligning finance, IT, and implementation partner stakeholders around technical decisions.</p></li><li><p style=\"min-height:1.5em\">Exceptional organization, cross-functional collaboration, problem-solving skills, and ownership in ambiguous, fast-paced environments.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Benefits available to all full-time Ramp employees (Global)</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Flexible PTO</p></li><li><p style=\"min-height:1.5em\">Centralized home-office equipment ordering</p></li><li><p style=\"min-height:1.5em\">Health and wellness stipend</p></li><li><p style=\"min-height:1.5em\">Budget for intra-office travel</p></li><li><p style=\"min-height:1.5em\">Weekly coffee stipend</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>United States</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">100% medical, dental &amp; vision insurance coverage for you, with partial coverage for dependents</p></li><li><p style=\"min-height:1.5em\">One Medical annual membership</p></li><li><p style=\"min-height:1.5em\">401(k), including employer match on contributions made while employed by Ramp</p></li><li><p style=\"min-height:1.5em\">Fertility HRA (up to $10,000 per year)</p></li><li><p style=\"min-height:1.5em\">Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay</p></li><li><p style=\"min-height:1.5em\">Pet insurance</p></li><li><p style=\"min-height:1.5em\">In-office perks: lunch, snacks, drinks, and more</p></li><li><p style=\"min-height:1.5em\">Relocation expense coverage to NYC or SF (if needed)</p><p style=\"min-height:1.5em\"></p></li></ul><h2><strong>Canada</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Group medical, dental, and vision coverage through Sun Life</p></li><li><p style=\"min-height:1.5em\">Life, AD&amp;D, and disability coverage</p></li><li><p style=\"min-height:1.5em\">Fertility drug coverage (up to $4,000 lifetime)</p></li><li><p style=\"min-height:1.5em\">Group Retirement Plan with employer match (RRSP + DPSP)</p></li><li><p style=\"min-height:1.5em\">Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay</p></li><li><p style=\"min-height:1.5em\">Employee Assistance Program and virtual care through Lumino Health</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>United Kingdom</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Private medical insurance through Freedom Elite</p></li><li><p style=\"min-height:1.5em\">Virtual GP and at-home care via eMed x Livi</p></li><li><p style=\"min-height:1.5em\">Workplace pension through Penfold, with salary sacrifice option</p></li><li><p style=\"min-height:1.5em\">Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Referral Instructions</strong></h2><p style=\"min-height:1.5em\">If you are being referred for the role, please contact that person to apply on your behalf.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div><h2><strong>Other notices</strong></h2><p style=\"min-height:1.5em\">Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div><p style=\"min-height:1.5em\"><em>Beware of recruiting scams: Ramp will only contact you through official @</em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://Ramp.com\"><em>Ramp.com</em></a><em> email addresses and will never ask for payment or sensitive personal information during the hiring process.</em></p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://ramp.com/legal/applicant-privacy-notice\">Ramp Applicant Privacy Notice</a></p><br/><br/>Please mention the word **WELCOME** and tag RMjAuNTkuMjMwLjE1Ng== when applying to show you read the job post completely (#RMjAuNTkuMjMwLjE1Ng==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<h1><strong>About Ramp</strong></h1><p style=\"min-height:1.5em\">Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.</p><p style=\"min-height:1.5em\">The problems are high-stakes, data-dense, and unforgiving.</p><p style=\"min-height:1.5em\">We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you\u00e2\u0080\u0099ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.</p><p style=\"min-height:1.5em\">The median Ramp customer saves 7.5% and grows revenue 16% in their first year \u00e2\u0080\u0093 far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.</p><p style=\"min-height:1.5em\">If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.</p><p style=\"min-height:1.5em\"></p><h2>About the Role</h2><p style=\"min-height:1.5em\">Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as a liaison between customers and our internal technical teams. You\u00e2\u0080\u0099ll partner with Customer Activation and Account Management to identify, prioritize, and design financial solutions for new and existing customers so that Ramp continues to scale with their needs.</p><p style=\"min-height:1.5em\">As a Technical Consultant focused on SAP S/4HANA, you\u00e2\u0080\u0099ll serve as a primary technical and financial advisor to Enterprise customers with complex, multi-entity and global accounting environments. You\u00e2\u0080\u0099ll help finance, financial systems, and IT teams evaluate integration options, resolve configuration challenges, and connect Ramp with their financial workflows.</p><p style=\"min-height:1.5em\">You\u00e2\u0080\u0099ll help define financial and technical success criteria from onboarding through activation and expansion and partner with Product and Engineering to address enterprise-driven requirements and integration gaps.<br /></p><h2>What You\u00e2\u0080\u0099ll Do</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Serve as the primary Technical Consultant for Enterprise customers running SAP S/4HANA, supporting multi-entity, multi-ERP, and global financial environments.</p></li><li><p style=\"min-height:1.5em\">Partner with Customer Activation and Account Management to understand requirements and recommend scalable integration, configuration, and system design approaches.</p></li><li><p style=\"min-height:1.5em\">Conduct discovery across S/4HANA deployment models, company codes, chart of accounts, cost centers, profit centers, WBS elements, and relevant finance customizations.</p></li><li><p style=\"min-height:1.5em\">Guide customers and SAP implementation partners through financial data mapping, integration prerequisites, permissions, and testing within supported Ramp capabilities.</p></li><li><p style=\"min-height:1.5em\">Help customers assess General Ledger, Accounts Payable, Business Partner master data, and accounting validation requirements as they relate to proposed workflows.</p></li><li><p style=\"min-height:1.5em\">Troubleshoot integration and configuration blockers with customer SAP teams, implementation partners, and internal technical teams.</p></li><li><p style=\"min-height:1.5em\">Advise on non-standard requirements and support implementation leads on technical workstreams without owning overall project delivery or writing production code.</p></li><li><p style=\"min-height:1.5em\">Translate recurring SAP customer needs into actionable Product and Engineering feedback and create reusable documentation for complex integration scenarios.</p></li></ul><h2>What You Need</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Bachelor\u00e2\u0080\u0099s degree in computer science, engineering, finance, business, or a related field.</p></li><li><p style=\"min-height:1.5em\">4+ years in technical consulting, solutions engineering, implementation, or a similar customer-facing technical role, ideally in SaaS or fintech.</p></li><li><p style=\"min-height:1.5em\">3+ years of hands-on experience working with SAP S/4HANA, including finance modules, integration patterns, and enterprise deployment models.</p></li><li><p style=\"min-height:1.5em\">Deep familiarity with S/4HANA General Ledger, Accounts Payable, company codes, cost centers, and related financial master data.</p></li><li><p style=\"min-height:1.5em\">Comfort working with APIs, integration logic, data mapping, and enterprise system architecture, including the implications of deployment model and customization.</p></li><li><p style=\"min-height:1.5em\">Ability to evaluate non-standard requirements and recommend approaches that balance customer needs with scalability and supportability.</p></li><li><p style=\"min-height:1.5em\">Strong communication skills and experience aligning finance, IT, and implementation partner stakeholders around technical decisions.</p></li><li><p style=\"min-height:1.5em\">Exceptional organization, cross-functional collaboration, problem-solving skills, and ownership in ambiguous, fast-paced environments.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Benefits available to all full-time Ramp employees (Global)</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Flexible PTO</p></li><li><p style=\"min-height:1.5em\">Centralized home-office equipment ordering</p></li><li><p style=\"min-height:1.5em\">Health and wellness stipend</p></li><li><p style=\"min-height:1.5em\">Budget for intra-office travel</p></li><li><p style=\"min-height:1.5em\">Weekly coffee stipend</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>United States</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">100% medical, dental &amp; vision insurance coverage for you, with partial coverage for dependents</p></li><li><p style=\"min-height:1.5em\">One Medical annual membership</p></li><li><p style=\"min-height:1.5em\">401(k), including employer match on contributions made while employed by Ramp</p></li><li><p style=\"min-height:1.5em\">Fertility HRA (up to $10,000 per year)</p></li><li><p style=\"min-height:1.5em\">Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay</p></li><li><p style=\"min-height:1.5em\">Pet insurance</p></li><li><p style=\"min-height:1.5em\">In-office perks: lunch, snacks, drinks, and more</p></li><li><p style=\"min-height:1.5em\">Relocation expense coverage to NYC or SF (if needed)</p><p style=\"min-height:1.5em\"></p></li></ul><h2><strong>Canada</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Group medical, dental, and vision coverage through Sun Life</p></li><li><p style=\"min-height:1.5em\">Life, AD&amp;D, and disability coverage</p></li><li><p style=\"min-height:1.5em\">Fertility drug coverage (up to $4,000 lifetime)</p></li><li><p style=\"min-height:1.5em\">Group Retirement Plan with employer match (RRSP + DPSP)</p></li><li><p style=\"min-height:1.5em\">Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay</p></li><li><p style=\"min-height:1.5em\">Employee Assistance Program and virtual care through Lumino Health</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>United Kingdom</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Private medical insurance through Freedom Elite</p></li><li><p style=\"min-height:1.5em\">Virtual GP and at-home care via eMed x Livi</p></li><li><p style=\"min-height:1.5em\">Workplace pension through Penfold, with salary sacrifice option</p></li><li><p style=\"min-height:1.5em\">Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Referral Instructions</strong></h2><p style=\"min-height:1.5em\">If you are being referred for the role, please contact that person to apply on your behalf.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div><h2><strong>Other notices</strong></h2><p style=\"min-height:1.5em\">Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div><p style=\"min-height:1.5em\"><em>Beware of recruiting scams: Ramp will only contact you through official @</em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://Ramp.com\"><em>Ramp.com</em></a><em> email addresses and will never ask for payment or sensitive personal information during the hiring process.</em></p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div><p style=\"min-height:1.5em\"><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://ramp.com/legal/applicant-privacy-notice\">Ramp Applicant Privacy Notice</a></p><br/><br/>Please mention the word **WELCOME** and tag RMjAuMTY5LjExNi4xNjA= when applying to show you read the job post completely (#RMjAuMTY5LjExNi4xNjA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -49,7 +49,7 @@
       "recruiter_email": "",
       "id": "c86ddba24bca",
       "first_seen": "2026-12-05T02:40:13+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -102,7 +102,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
       "posted": "2026-12-03T06:18:51+00:00",
-      "description": "<p>We are\u00c2 looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impact.</p><p>You'll report to a senior growth leader and work across growth, performance, SEO, lifecycle, product, data and engineering.</p><p><strong>What you'll do</strong></p><ul><li>Build AI agents and automations that handle campaign work: content drafting and personalization, segmentation, QA and reporting</li><li>Wire the martech stack together with APIs, webhooks and automation platforms so data and campaigns flow without manual effort</li><li>Automate lifecycle journeys across email, SMS and push, and build frequency governance so users aren't over-messaged</li><li>Build internal tools that let non-technical marketers launch campaigns on their own</li><li>Evaluate new AI tools and shape stack decisions as the company scales</li></ul><p><strong>What you bring</strong></p><ul><li>You've shipped real workflows, agents or tools that other people use</li><li>Fluency with Claude (including Claude Code), ChatGPT, Gemini and other frontier tools</li><li>Comfort with APIs, webhooks and MCP, and the judgment to catch bad AI output</li><li>Experience with a marketing automation or CRM platform (Salesforce Marketing Cloud a plus; HubSpot, Marketo, Braze or Iterable also valued)</li><li>About 2 to 5 years in martech, growth, lifecycle or GTM automation, however, <strong>demonstrated capability matters more than years or title</strong>.</li><li>Analytical, fast-moving and self-directed</li><li>Healthcare industry experience is a plus, <strong>not a requirement</strong></li></ul><p><strong><br /></strong></p><p><strong>Compensation Range: </strong>$130,000 - $160,000 USD plus benefits<strong></strong></p><p><strong>Role Level:</strong> Director (reporting to SVP of Growth)</p><p><strong><br /></strong></p><p><strong>Ready to apply? </strong>Submit your application here:<strong> </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc9EgkH-eZNDrccTpRVgILcAEv6lDzVnP4hz1DA9hPHLaSi0g/viewform?usp=dialog\">AI Marketer Application Form</a><br /></p><p><em>This post is managed by <a href=\"https://PublicSquare.io/\">PublicSquare.io</a> - an external recruiter retained by Sermo.</em></p><br/><br/>Please mention the word **RELIEF** and tag RMjAuNTkuMjMwLjE1Ng== when applying to show you read the job post completely (#RMjAuNTkuMjMwLjE1Ng==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<p>We are\u00c2 looking for a builder who reaches for AI first. Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations. This is hands-on: you spot the opportunity, build the fix and measure the impact.</p><p>You'll report to a senior growth leader and work across growth, performance, SEO, lifecycle, product, data and engineering.</p><p><strong>What you'll do</strong></p><ul><li>Build AI agents and automations that handle campaign work: content drafting and personalization, segmentation, QA and reporting</li><li>Wire the martech stack together with APIs, webhooks and automation platforms so data and campaigns flow without manual effort</li><li>Automate lifecycle journeys across email, SMS and push, and build frequency governance so users aren't over-messaged</li><li>Build internal tools that let non-technical marketers launch campaigns on their own</li><li>Evaluate new AI tools and shape stack decisions as the company scales</li></ul><p><strong>What you bring</strong></p><ul><li>You've shipped real workflows, agents or tools that other people use</li><li>Fluency with Claude (including Claude Code), ChatGPT, Gemini and other frontier tools</li><li>Comfort with APIs, webhooks and MCP, and the judgment to catch bad AI output</li><li>Experience with a marketing automation or CRM platform (Salesforce Marketing Cloud a plus; HubSpot, Marketo, Braze or Iterable also valued)</li><li>About 2 to 5 years in martech, growth, lifecycle or GTM automation, however, <strong>demonstrated capability matters more than years or title</strong>.</li><li>Analytical, fast-moving and self-directed</li><li>Healthcare industry experience is a plus, <strong>not a requirement</strong></li></ul><p><strong><br /></strong></p><p><strong>Compensation Range: </strong>$130,000 - $160,000 USD plus benefits<strong></strong></p><p><strong>Role Level:</strong> Director (reporting to SVP of Growth)</p><p><strong><br /></strong></p><p><strong>Ready to apply? </strong>Submit your application here:<strong> </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc9EgkH-eZNDrccTpRVgILcAEv6lDzVnP4hz1DA9hPHLaSi0g/viewform?usp=dialog\">AI Marketer Application Form</a><br /></p><p><em>This post is managed by <a href=\"https://PublicSquare.io/\">PublicSquare.io</a> - an external recruiter retained by Sermo.</em></p><br/><br/>Please mention the word **RELIEF** and tag RMjAuMTY5LjExNi4xNjA= when applying to show you read the job post completely (#RMjAuMTY5LjExNi4xNjA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -110,7 +110,7 @@
       "recruiter_email": "",
       "id": "595b09c5103e",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -121,7 +121,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -132,7 +132,7 @@
       "posted": "",
       "id": "5d22401ce0bf",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -143,7 +143,7 @@
       "posted": "",
       "id": "6a9727a9ad3f",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -154,7 +154,7 @@
       "posted": "",
       "id": "cb7641bc6052",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -165,7 +165,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -176,7 +176,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -187,7 +187,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -198,7 +198,7 @@
       "posted": "",
       "id": "df5dfa297291",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -209,7 +209,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -220,7 +220,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -231,7 +231,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -242,7 +242,7 @@
       "posted": "",
       "id": "b4fb87cfa5a3",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -253,7 +253,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -325,7 +325,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -336,7 +336,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -347,7 +347,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -358,7 +358,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -380,7 +380,7 @@
       "posted": "2026-12-01T09:18:11-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -402,7 +402,7 @@
       "posted": "2026-11-27",
       "id": "e77e77d2c562",
       "first_seen": "2026-11-30T21:53:19+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -794,7 +794,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -889,7 +889,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -900,7 +900,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -1027,7 +1027,7 @@
       "posted": "2026-11-13",
       "id": "78dda5605973",
       "first_seen": "2026-11-13T23:47:35+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -1198,7 +1198,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -1454,7 +1454,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -1693,7 +1693,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -1704,7 +1704,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -1969,7 +1969,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -2852,7 +2852,7 @@
       "posted": "",
       "id": "32c1d5c7d928",
       "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -3320,10 +3320,10 @@
       "title": "GRC Manager - Technology Risk & Governance",
       "location": "Remote US",
       "url": "https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-US/GRC-Manager---Technology-Risk---Governance_JR1263",
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "id": "b3e5f10d5a65",
       "first_seen": "2026-10-14T23:43:32+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -3466,7 +3466,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-10-14T08:02:37+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -3774,7 +3774,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -4226,7 +4226,7 @@
       "posted": "2026-10-08",
       "id": "7a30e6e91e88",
       "first_seen": "2026-10-08T13:52:20+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -4248,7 +4248,7 @@
       "posted": "2026-10-08",
       "id": "4d60eb1a4b02",
       "first_seen": "2026-10-08T13:52:20+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -4373,17 +4373,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Artech",
-      "title": "ML Ops Enterprise Architect",
-      "location": "Remote",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33206776#/jobs/33206776",
-      "posted": "2026-10-06",
-      "id": "773f100a58d3",
-      "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-10-08T13:52:20+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Njoyn (CGI)",
       "title": "Data Quality, SQL, Collibra, Python, S3, Cloud file processing, Data profiling, Git",
       "location": "Hyderabad, India",
@@ -4435,7 +4424,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -4494,94 +4483,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Mindlance",
-      "title": "Engineering - Senior SAP BASIS Engineering / Admin",
-      "location": "Remote, FL",
-      "url": "https://www2.jobdiva.com/portal/?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&compid=0&jobid=29426119#/jobs/29426119",
-      "posted": "2026-10-06",
-      "id": "d41c7323c1b2",
-      "first_seen": "2026-10-06T21:23:42+00:00",
-      "last_seen": "2026-10-06T21:23:42+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "VB.NET Developer",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2043&BRID=1339170&lang=1",
-      "posted": "2026-10-06",
-      "id": "f122e836f2ac",
-      "first_seen": "2026-10-06T21:23:42+00:00",
-      "last_seen": "2026-10-07T01:55:46+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "Ab Initio Software Engineer",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2024&BRID=1336144&lang=1",
-      "posted": "2026-10-06",
-      "id": "584409864be9",
-      "first_seen": "2026-10-06T21:23:42+00:00",
-      "last_seen": "2026-10-07T01:55:46+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Senior GCP Cloud Engineer / Architect / SME",
-      "location": "Remote, NY",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33201789#/jobs/33201789",
-      "posted": "2026-10-06",
-      "id": "8328371905dd",
-      "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-08T13:52:20+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "Associate consultant -Forward Deployed Engineers with Go, Next.js 16, React 19 and PostgreSQL",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0726-0048&BRID=1315142&lang=1",
-      "posted": "2026-10-06",
-      "id": "2b429ccb3a1f",
-      "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-06T15:36:01+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "Java Full Stack Engineer",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0726-2033&BRID=1338987&lang=1",
-      "posted": "2026-10-06",
-      "id": "33fa6dd5d348",
-      "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-06T15:36:01+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "SAP Governance/Quality resource profile",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0349&BRID=1338982&lang=1",
-      "posted": "2026-10-06",
-      "id": "f62553619c56",
-      "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-06T15:36:01+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "QA / Quality Engineer",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-1664&BRID=1338970&lang=1",
-      "posted": "2026-10-06",
-      "id": "3947f1d0a5a7",
-      "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-06T15:36:01+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Diebold Nixdorf",
       "title": "Senior Vulnerability Management Specialist",
       "location": "Hyderabad, Telangana, India",
@@ -4589,7 +4490,7 @@
       "posted": "2026-12-04",
       "id": "93d40c4c79d2",
       "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-12-05T22:06:52+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -4611,39 +4512,6 @@
       "posted": "",
       "id": "d7555fefc090",
       "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-10-06T15:36:01+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Mindlance",
-      "title": "Data Scientist - Data Analytics & Engineering - Data Analyst V",
-      "location": "Remote (PST or MST, maybe CST), CA",
-      "url": "https://www2.jobdiva.com/portal/?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&compid=0&jobid=29420120#/jobs/29420120",
-      "posted": "2026-10-06",
-      "id": "259e0b0353c8",
-      "first_seen": "2026-10-06T06:43:15+00:00",
-      "last_seen": "2026-10-08T13:52:20+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Mindlance",
-      "title": "CX Data Analyst IV",
-      "location": "Remote (PST or MST, maybe CST), CA",
-      "url": "https://www2.jobdiva.com/portal/?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&compid=0&jobid=29420115#/jobs/29420115",
-      "posted": "2026-10-06",
-      "id": "addcdf415dff",
-      "first_seen": "2026-10-06T06:43:15+00:00",
-      "last_seen": "2026-10-08T13:52:20+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Root Insurance",
-      "title": "Software Engineer Intern: Agent Commerce",
-      "location": "Remote (United States)",
-      "url": "https://ats.rippling.com/joinroot/jobs/845e02f9-86ee-41f9-a9ad-730ed08fca3b",
-      "posted": "",
-      "id": "33380f036ae7",
-      "first_seen": "2026-10-05T22:56:18+00:00",
       "last_seen": "2026-10-06T15:36:01+00:00",
       "readme_posted": true
     },
@@ -4674,10 +4542,10 @@
       "title": "Senior Business Intelligence Analyst - Enterprise Analytics",
       "location": "Remote (USA)",
       "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Remote-USA/Senior-Business-Intelligence-Analyst---Enterprise-Analytics_R9559",
-      "posted": "2026-11-05",
+      "posted": "2026-11-06",
       "id": "a8c11452235f",
       "first_seen": "2026-10-02T18:17:13+00:00",
-      "last_seen": "2026-12-05T02:40:13+00:00",
+      "last_seen": "2026-12-06T03:26:55+00:00",
       "readme_posted": true
     },
     {
@@ -4758,17 +4626,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Synchrony",
-      "title": "Front-End Software Development Engineer II - L9",
-      "location": "Hyderabad IN",
-      "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/Front-End-Software-Development-Engineer-II---L9_2602696",
-      "posted": "2026-10-06",
-      "id": "edad77f21c42",
-      "first_seen": "2026-10-02T12:56:23+00:00",
-      "last_seen": "2026-10-06T06:43:15+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Safelite",
       "title": "Product Director, AI & Agentic",
       "location": "US - REMOTE",
@@ -4788,17 +4645,6 @@
       "id": "40aa4f72b81f",
       "first_seen": "2026-10-02T12:56:23+00:00",
       "last_seen": "2026-12-01T11:14:40+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "IGS Energy",
-      "title": "Software Engineer Intern",
-      "location": "Ohio Remote",
-      "url": "https://igsenergy.wd1.myworkdayjobs.com/IGS/job/Ohio-Remote/Software-Engineer-Intern_R6263",
-      "posted": "2026-10-06",
-      "id": "26a83b692465",
-      "first_seen": "2026-10-02T12:56:23+00:00",
-      "last_seen": "2026-11-05T18:31:56+00:00",
       "readme_posted": true
     },
     {
