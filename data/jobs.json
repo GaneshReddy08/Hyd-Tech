@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-07T03:38:23+00:00",
-  "count": 399,
+  "updated": "2026-12-07T15:29:34+00:00",
+  "count": 401,
   "jobs": [
+    {
+      "firm": "Next Step Systems",
+      "title": "Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home",
+      "location": "San Francisco, CA, USA (Remote)",
+      "url": "https://www.nextstepsystems.com/job/chief-technology-officer-cto-artificial-intelligence-ai-required-work-from-home/",
+      "posted": "2026-12-07",
+      "id": "5c78aab7ecd0",
+      "first_seen": "2026-12-07T15:29:34+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Hyland Software",
+      "title": "Lead Devops Engineer (AWS/Azure Deployment)",
+      "location": "Hyderabad, TG",
+      "url": "https://careers-hyland.icims.com/jobs/14970/lead-devops-engineer-%28aws-azure-deployment%29/job?in_iframe=1",
+      "posted": "2026-12-07",
+      "id": "baed59bffb53",
+      "first_seen": "2026-12-07T15:29:34+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "Diebold Nixdorf",
       "title": "Associate Service Desk Representative",
@@ -21,7 +43,7 @@
       "posted": "2026-12-05",
       "id": "62c6e3ea2295",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -121,7 +143,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -132,7 +154,7 @@
       "posted": "",
       "id": "5d22401ce0bf",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -143,7 +165,7 @@
       "posted": "",
       "id": "6a9727a9ad3f",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -154,7 +176,7 @@
       "posted": "",
       "id": "cb7641bc6052",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -165,7 +187,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -176,7 +198,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -187,7 +209,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -198,7 +220,7 @@
       "posted": "",
       "id": "df5dfa297291",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -209,7 +231,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -220,7 +242,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -231,7 +253,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -242,7 +264,7 @@
       "posted": "",
       "id": "b4fb87cfa5a3",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -253,7 +275,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -325,7 +347,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -336,7 +358,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -347,7 +369,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -358,7 +380,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -380,7 +402,7 @@
       "posted": "2026-12-01T09:18:11-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -402,7 +424,7 @@
       "posted": "2026-11-27",
       "id": "e77e77d2c562",
       "first_seen": "2026-11-30T21:53:19+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -794,7 +816,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -889,7 +911,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -900,7 +922,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -1027,7 +1049,7 @@
       "posted": "2026-11-13",
       "id": "78dda5605973",
       "first_seen": "2026-11-13T23:47:35+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -1198,7 +1220,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -1454,7 +1476,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -1693,7 +1715,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -1704,7 +1726,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -1969,7 +1991,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -2852,7 +2874,7 @@
       "posted": "",
       "id": "32c1d5c7d928",
       "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -3466,7 +3488,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-10-14T08:02:37+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -3774,7 +3796,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -4226,7 +4248,7 @@
       "posted": "2026-10-08",
       "id": "7a30e6e91e88",
       "first_seen": "2026-10-08T13:52:20+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -4248,7 +4270,7 @@
       "posted": "2026-10-08",
       "id": "4d60eb1a4b02",
       "first_seen": "2026-10-08T13:52:20+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -4325,7 +4347,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {
@@ -4358,7 +4380,7 @@
       "posted": "2026-12-04",
       "id": "93d40c4c79d2",
       "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-07T15:29:34+00:00",
       "readme_posted": true
     },
     {

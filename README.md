@@ -45,9 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **399** roles open total · updated `2026-12-07T03:38:23+00:00`
+### 🆕 2 new roles this update · 401 tracked total · updated `2026-12-07T15:29:34+00:00`
 
-Nothing new since the last run — [browse all 399 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Next Step Systems | 1 |
+| Hyland Software | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home](https://www.nextstepsystems.com/job/chief-technology-officer-cto-artificial-intelligence-ai-required-work-from-home/) | Next Step Systems | San Francisco, CA, USA (Remote) | 2026-12-07 |
+| [Lead Devops Engineer (AWS/Azure Deployment)](https://careers-hyland.icims.com/jobs/14970/lead-devops-engineer-%28aws-azure-deployment%29/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-07 |
 <!-- JOBS:END -->
 
 ## How it works
