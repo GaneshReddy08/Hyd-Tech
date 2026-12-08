@@ -45,17 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 401 tracked total · updated `2026-12-07T15:29:34+00:00`
+### 🆕 2 new roles this update · 381 tracked total · updated `2026-12-08T05:11:06+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Next Step Systems | 1 |
-| Hyland Software | 1 |
+| SimSpace Corporation | 1 |
+| BHG Financial | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home](https://www.nextstepsystems.com/job/chief-technology-officer-cto-artificial-intelligence-ai-required-work-from-home/) | Next Step Systems | San Francisco, CA, USA (Remote) | 2026-12-07 |
-| [Lead Devops Engineer (AWS/Azure Deployment)](https://careers-hyland.icims.com/jobs/14970/lead-devops-engineer-%28aws-azure-deployment%29/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-07 |
+| [Senior Security Engineer AI and Cloud](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681) | SimSpace Corporation | Remote (Worldwide) | 2026-12-08 |
+| [Software Engineer](https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680) | BHG Financial | Remote, Florida | 2026-12-08 |
 <!-- JOBS:END -->
 
 ## How it works
