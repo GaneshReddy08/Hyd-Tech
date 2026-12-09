@@ -45,25 +45,18 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 7 new roles this update · 388 tracked total · updated `2026-12-08T18:32:52+00:00`
+### 🆕 3 new roles this update · 383 tracked total · updated `2026-12-09T05:01:04+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Cleveland Clinic | 3 |
-| Pinnacle Group | 1 |
-| CareSource | 1 |
-| Diebold Nixdorf | 1 |
-| Hyland Software | 1 |
+| Cincinnati Insurance | 2 |
+| Abbott (Columbus) | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Manager, Enterprise AI Strategy & Transformation](https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-NJ/Manager--Enterprise-AI-Strategy---Transformation_JR1317) | Pinnacle Group | Remote NJ | 2026-12-08 |
-| [Business Analyst III (Medicaid/CMS Contract Experience in Enrollment a must)](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Business-Analyst-III_R13623) | CareSource | Remote | 2026-12-08 |
-| [Senior DevOps Engineer (Site Reliability Engineer (SRE), Observability, Kubernetes, Terraform, LLM, RAG)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20855) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-08 |
-| [Lead Systems Analyst](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Lead-Systems-Analyst_354921-1) | Cleveland Clinic | Remote Location | 2026-12-08 |
-| [Systems Analyst III](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Systems-Analyst-III_351224) | Cleveland Clinic | Remote Location | 2026-12-08 |
-| [Senior IT Solution Architect](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-IT-Solution-Architect_361020) | Cleveland Clinic | Remote Location | 2026-12-08 |
-| [Developer 4](https://careers-hyland.icims.com/jobs/14969/developer-4/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-08 |
+| [Sr. AI/ML Engineer- Life Sciences](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States-of-America--Remote/Sr-AI-ML-Engineer--Life-Sciences_31168879) | Abbott (Columbus) | United States of America : Remote | 2026-12-09 |
+| [IT - Developer II - IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170608) | Cincinnati Insurance | ["Remote"] | 2026-12-09 |
+| [IT - Testing Engineer IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170531) | Cincinnati Insurance | ["Remote"] | 2026-12-09 |
 <!-- JOBS:END -->
 
 ## How it works
