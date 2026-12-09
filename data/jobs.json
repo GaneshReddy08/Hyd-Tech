@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-09T05:01:04+00:00",
-  "count": 383,
+  "updated": "2026-12-09T21:10:02+00:00",
+  "count": 382,
   "jobs": [
+    {
+      "firm": "Vertiv",
+      "title": "Sr. Manager IT Management",
+      "location": "Hyderabad, India",
+      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289447",
+      "posted": "2026-12-09",
+      "id": "29e0e62ffd00",
+      "first_seen": "2026-12-09T21:10:02+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "Abbott (Columbus)",
       "title": "Sr. AI/ML Engineer- Life Sciences",
@@ -21,7 +32,7 @@
       "posted": "2601006",
       "id": "7f28db59f521",
       "first_seen": "2026-12-09T05:01:04+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -118,7 +129,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
       "posted": "2026-12-06T16:00:27+00:00",
-      "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI). The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester). SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries. The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world. The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners. SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an open platform for the InfoSec ecosystem to train, validate and operationalize their agentic capabilities before committing to production.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Why join SimSpace?</strong></p><p style=\"min-height:1.5em\">We are a team united by a shared purpose and four core values: Serve to Protect, Acquire Understanding, Teamwork without Borders, and Operate as Innovators. We value candid, constructive feedback and create opportunities for personal, professional, and financial growth. Our vision, \u00e2\u0080\u009cDefend the Free World,\u00e2\u0080\u009d drives our mission: \u00e2\u0080\u009cDefeat Any Adversary in Any Cyber Terrain at Machine Speed.\u00e2\u0080\u009d</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>How Do We Work?</strong></p><p style=\"min-height:1.5em\">We listen to customers and colleagues, challenge assumptions, and turn ideas into meaningful results. We expect everyone to embrace emerging technologies, simplify and automate work, and use AI to learn, solve problems, and help deliver quality with speed. We apply human judgment and take responsibility for outcomes. Whether remote or office-based, we collaborate across teams and time zones.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>We invite you to apply today!</strong><br /><br /></p><h2><strong>We are looking for:</strong></h2><p style=\"min-height:1.5em\">The Senior Security Engineer will be responsible for strengthening the security of SimSpace\u00e2\u0080\u0099s internal AI capabilities, cloud environments, information systems, and data under the guidance of the Director of IT Security. This role requires an individual with strong technical expertise in AI and cloud security, particularly Google Cloud Platform (GCP), supported by a broad background in security engineering, incident response, and security operations. The Senior Security Engineer will collaborate with Security, IT, Infrastructure, and Engineering to implement security controls, drive the secure adoption of AI technologies, and improve existing security processes. The role will also partner with AIPG teams to secure the infrastructure used for AI development, testing, and evaluation.</p><p style=\"min-height:1.5em\">The successful candidate will have strong analytical and problem-solving skills, sound technical judgment, and the ability to independently design and deliver practical security solutions. They will understand how AI interacts with software development workflows and infrastructure, identify security risks across systems, and work with technical owners to implement safeguards. Familiarity with Infrastructure as Code technologies such as Terraform, including the ability to review configurations and identify security considerations, is important to success in this role.</p><p style=\"min-height:1.5em\">Effective communication and collaboration with colleagues, business stakeholders, and customers are essential. The Senior Security Engineer will serve as a technical subject matter expert in customer security discussions, addressing architectural questions and explaining SimSpace\u00e2\u0080\u0099s security posture and controls to customers\u00e2\u0080\u0099 security engineers, architects, and other technical stakeholders.</p><p style=\"min-height:1.5em\"></p><h2><strong>What will you be doing as a Senior Security Engineer at SimSpace?</strong></h2><p style=\"min-height:1.5em\"><strong>AI security</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Assess and secure internal AI services, agents, tools, and integrations, including Model Context Protocol (MCP) servers and connections, and reassess safeguards as capabilities and threats evolve.</p></li><li><p style=\"min-height:1.5em\">Design and implement safeguards for AI access to company systems and data, including authentication, authorization, least privilege, credential management, and audit logging.</p></li><li><p style=\"min-height:1.5em\">Evaluate risks such as prompt injection, sensitive data exposure, excessive agent permissions, misuse of connected tools, and attempts to escape isolated environments; work with system owners to validate practical mitigations.</p></li><li><p style=\"min-height:1.5em\">Define safety requirements for AI testing and evaluation environments, including isolation from production, controlled data transfers, DLP and egress restrictions, and mechanisms to stop unsafe agent activity or revoke access. Test that safeguards prevent unauthorized data access, enforce isolation boundaries, and stop agent activity when access is revoked.</p></li><li><p style=\"min-height:1.5em\">Assess how AI-enabled threats could affect our infrastructure and strengthen preventive controls, detection, and response capabilities.</p></li><li><p style=\"min-height:1.5em\">Assess how AI is used across software development workflows and infrastructure, including identity, networking, storage, and compute. Identify risks involving data exposure, excessive permissions, automated actions, and connections between systems, and partner with technical owners to implement appropriate safeguards.</p></li><li><p style=\"min-height:1.5em\">Apply AI and automation to improve security investigations, workflows, and operational efficiency.</p></li></ul><p style=\"min-height:1.5em\"><strong>Cloud and infrastructure security</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Assess and improve security across GCP and, as needed, AWS, including identity and access management, networking, workload protection, encryption, secrets management, logging, and organization-level security policies and guardrails.</p></li><li><p style=\"min-height:1.5em\">Conduct architecture reviews and threat modeling across cloud and on-premises environments, identifying data flows, trust boundaries, and access paths between systems. Assess risks with the relevant technical owners and recommend controls.</p></li><li><p style=\"min-height:1.5em\">Assess the security of cloud sandboxes, emulated services, and isolated environments used for AI testing, and partner with Engineering and Infrastructure to implement restrictions on identities, connectivity, and access to production credentials and data.</p></li><li><p style=\"min-height:1.5em\">Assess how AI workloads interact with networks, storage, and compute, including shared resources, management interfaces, snapshots, and backups. Work with system owners to address risks involving access, isolation, and data exposure.</p></li><li><p style=\"min-height:1.5em\">Investigate and help remediate cloud vulnerabilities, misconfigurations, and unnecessary access in partnership with system owners.</p></li><li><p style=\"min-height:1.5em\">Review Infrastructure as Code (IaC), including Terraform configurations, to identify security concerns and recommend improvements.</p></li><li><p style=\"min-height:1.5em\">Partner with Engineering and Infrastructure to incorporate security into infrastructure designs, configuration changes, and deployment workflows, including appropriate review and approval of AI-driven changes.</p></li></ul><p style=\"min-height:1.5em\"><strong>Security engineering and operations</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Participate in incident response, including investigation, containment, recovery, and lessons learned; develop and exercise procedures to stop unsafe AI activity, isolate affected environments, preserve evidence, and escalate incidents.</p></li><li><p style=\"min-height:1.5em\">Develop and improve detections, conduct threat hunting, and investigate suspicious activity across cloud, AI, endpoint, identity, and network environments, including unauthorized egress, isolation failures, and agent activity outside approved boundaries.</p></li><li><p style=\"min-height:1.5em\">Validate that security telemetry and alerting remain available during containment, and partner with Infrastructure to test safe restoration or reset of AI testing environments after incidents.</p></li><li><p style=\"min-height:1.5em\">Independently implement, administer, and tune controls within Security\u00e2\u0080\u0099s scope, and partner with system owners on changes to their environments.</p></li><li><p style=\"min-height:1.5em\">Support vulnerability management through technical analysis, prioritization, and coordination of remediation.</p></li><li><p style=\"min-height:1.5em\">Automate recurring work and maintain clear technical documentation, security standards, architecture diagrams, control validation records, and response procedures.</p></li><li><p style=\"min-height:1.5em\">Share technical knowledge with teammates and support their development in AI, cloud, and general security operations.</p></li></ul><p style=\"min-height:1.5em\"><strong>Customer security engagement</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Serve as a technical subject matter expert in selected customer and prospect discussions about SimSpace\u00e2\u0080\u0099s internal security posture, architecture, and controls.</p></li><li><p style=\"min-height:1.5em\">Explain security designs, implementation details, and risk mitigation approaches to customers\u00e2\u0080\u0099 security engineers, architects, and other technical stakeholders.</p></li><li><p style=\"min-height:1.5em\">Partner with the Compliance Analyst to address complex technical questions arising from RFPs, security assessments, and customer reviews.</p></li><li><p style=\"min-height:1.5em\">Provide accurate, clear responses that reflect implemented controls, coordinating with internal system owners when additional validation is needed.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>What are the qualifications to apply?</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Six or more years of relevant experience in security engineering or closely related technical roles, with demonstrated ownership of complex security initiatives.</p></li><li><p style=\"min-height:1.5em\">Hands-on experience securing GCP environments, including cloud IAM, networking, logging, organization policies, and security configuration.</p></li><li><p style=\"min-height:1.5em\">Practical experience assessing or securing internal AI services, agents, or integrations, with an understanding of LLM and agent security risks.</p></li><li><p style=\"min-height:1.5em\">Broad understanding of how AI tools and agents interact with enterprise systems and software development workflows, with the ability to identify potential misuse, ask informed technical questions, and recommend appropriate access, data protection, isolation, and approval controls.</p></li><li><p style=\"min-height:1.5em\">Hands-on experience implementing, assessing, or securing MCP integrations, including authentication, permissions, connected tool access, and data exposure risks.</p></li><li><p style=\"min-height:1.5em\">A strong foundation in incident response, security operations, vulnerability management, and threat investigation.</p></li><li><p style=\"min-height:1.5em\">Strong knowledge of identity and access management, network security, encryption, secrets management, and security monitoring, with an understanding of security considerations across storage, compute, and virtualization.</p></li><li><p style=\"min-height:1.5em\">Understanding of how to contain AI activity by restricting agent permissions and connectivity, separating environments, and stopping unsafe actions, including the limitations of logical isolation.</p></li><li><p style=\"min-height:1.5em\">Experience engaging directly with external technical stakeholders, including explaining security architectures and answering detailed questions about controls and implementation.</p></li><li><p style=\"min-height:1.5em\">A working understanding of IaC technologies such as Terraform, including how configurations are managed and deployed, and the ability to review them for security concerns.</p></li><li><p style=\"min-height:1.5em\">Ability to use scripting, APIs, or automation tools to support security investigations and recurring workflows.</p></li><li><p style=\"min-height:1.5em\">Working knowledge of security frameworks such as NIST, SOC 2, or ISO 27001, and the ability to connect requirements to technical controls.</p></li><li><p style=\"min-height:1.5em\">Sound technical judgment, clear written and verbal communication, and the ability to independently prioritize and deliver work across teams.</p></li><li><p style=\"min-height:1.5em\">A bachelor\u00e2\u0080\u0099s degree in a related discipline or equivalent practical experience.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Additional experience that would be valuable:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Familiarity with Git, code review, and CI/CD workflows.</p></li><li><p style=\"min-height:1.5em\">Writing and maintaining Terraform configurations, reusable modules, or IaC deployment workflows.</p></li><li><p style=\"min-height:1.5em\">Implementing policy as code or automated infrastructure security checks.</p></li><li><p style=\"min-height:1.5em\">Deeper experience in application security, software supply chain security, storage security, or securing compute infrastructure, including security checks in build and deployment pipelines.</p></li><li><p style=\"min-height:1.5em\">Securing retrieval-augmented generation (RAG), AI-connected data sources, or other AI application architectures.</p></li><li><p style=\"min-height:1.5em\">Conducting adversarial testing of AI applications and agent workflows.</p></li><li><p style=\"min-height:1.5em\">Securing containers, Kubernetes, hypervisors, or hybrid cloud and on-premises environments, including VMware vSphere/NSX or microsegmentation.</p></li><li><p style=\"min-height:1.5em\">Securing cloud emulation, local API mocks, or sandbox environments across GCP, AWS, or Azure, including safe use of synthetic or sanitized production data.</p></li><li><p style=\"min-height:1.5em\">Designing or assessing air-gapped environments, data diodes, cross-domain isolation, or hardware-in-the-loop testing environments.</p></li><li><p style=\"min-height:1.5em\">Applying CMMC, NIST SP 800-171, or NERC CIP requirements to infrastructure security.<br /></p></li></ul><h2><em><strong>We\u00e2\u0080\u0099re proud to offer a competitive and comprehensive package designed to support your well-being, growth, and success:</strong></em></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Compensation. </strong>Base salary range: <strong>$110,000 \u00e2\u0080\u0093 $170,000</strong>, reflecting our confidence in your expertise and impact, with the opportunity for annual bonuses tied to company performance and individual contributions.</p></li><li><p style=\"min-height:1.5em\"><strong>Health &amp; Wellness. </strong>Comprehensive medical, dental, and vision benefits, plus savings plans\u00e2\u0080\u0094coverage starts on day one!</p></li><li><p style=\"min-height:1.5em\"><strong>Mental Health Support. </strong>Access to company-paid counseling, coaching, and resources for you and your family through Spring Health.</p></li><li><p style=\"min-height:1.5em\"><strong>Financial Well-Being. </strong>Plan for your future with a 401(k)-retirement savings plan featuring a company match.</p></li><li><p style=\"min-height:1.5em\"><strong>Flexible Time Off. </strong>Take the time you need with unlimited vacation and dedicated health &amp; wellness days. SimSpace provides flexible solutions to meet the diverse work-life needs of team members.</p></li><li><p style=\"min-height:1.5em\"><strong>Parental Leave. </strong>Paid leave plans to support you and your loved ones during life\u00e2\u0080\u0099s most important moments.</p></li><li><p style=\"min-height:1.5em\"><strong>Ownership Opportunities: </strong>Equity stock options at hire, with annual performance-based grants\u00e2\u0080\u0094become an invested stakeholder in our shared success.</p></li><li><p style=\"min-height:1.5em\"><strong>Referral Rewards: </strong>Earn $1,500\u00e2\u0080\u0093$3,500 for every qualified hire through our employee referral program.</p></li><li><p style=\"min-height:1.5em\"><strong>Peloton Interactive Wellness Program: </strong>Full- and partial- subsidized membership plans and equipment discounts to help you reach your personalized fitness goals.</p></li><li><p style=\"min-height:1.5em\"><strong>Continuous Learning: </strong>Access a LinkedIn Learning membership to prioritize your personal and professional development.</p></li><li><p style=\"min-height:1.5em\"><strong>Social Connections: </strong>Monthly reimbursements for meaningful connections with teammates through our SocialSpace Community.</p></li><li><p style=\"min-height:1.5em\"><strong>Extra Perks: </strong>Legal plan coverage, pet insurance, wellness reimbursements, and more to simplify life\u00e2\u0080\u0099s details.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div></li></ul><p style=\"min-height:1.5em\"><strong>SimSpace is an Equal Opportunity Employer:</strong></p><p style=\"min-height:1.5em\"><em>In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification document form upon hire.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>SimSpace is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, pregnancy, genetic information, disability, status as a protected veteran, or any other protected category under applicable federal, state, and local laws. We are committed to providing an inclusive and welcoming environment for all members of our staff, clients, volunteers, subcontractors, vendors, and clients.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>Research shows that women and people from underrepresented groups only apply to jobs if they meet all of the qualifications. However, no one ever meets 100% of the qualifications. SimSpace encourages you to break that statistic and to apply. We look forward to your application!</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>We also consider qualified applicants regardless of criminal histories, in accordance with applicable law. We are committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need assistance or accommodation due to a disability, please contact </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"mailto:careers@simspace.com\"><em>careers@simspace.com</em></a><em>.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>SimSpace does not accept unsolicited resumes from employment agencies.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>Actual compensation for the position is based on a variety of factors, including, but not limited to affordability, skills, qualifications and experience, and may vary from the range.</em></p><br/><br/>Please mention the word **ENHANCEMENT** and tag RMTcyLjE5MC45My4xMjk= when applying to show you read the job post completely (#RMTcyLjE5MC45My4xMjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<p style=\"min-height:1.5em\">The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI). The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production environments (Gartner/Forrester). SimSpace serves as the AI Proving Grounds to generate hypersynthetic data which pressure tests controls, tools, teams, and agentic capabilities in full kill chain attacks hidden in realistic environmental traffic and patterns of life. </p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\">Founded in 2015 by experts from U.S. Cyber Command and MIT Lincoln Laboratory, the platform was initially conceived to assist in Offensive Cyber Operations (OCO), to quickly replicate target environments to conduct mission rehearsal of human operators and their tools to deny (disrupt, degrade, destroy) or deceive (manipulate or exfiltrate data) adversaries. The company has since expanded to serve over a dozen allied governments in OCO/DCO as well as critical infrastructure enterprises around the world. The company is actively investing in the Americas, Asia Pacific, Europe and the Middle East through direct sales and channel partners. SimSpace has launched the AI Proving Grounds Consortium, leading the revolution by creating an open platform for the InfoSec ecosystem to train, validate and operationalize their agentic capabilities before committing to production.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Why join SimSpace?</strong></p><p style=\"min-height:1.5em\">We are a team united by a shared purpose and four core values: Serve to Protect, Acquire Understanding, Teamwork without Borders, and Operate as Innovators. We value candid, constructive feedback and create opportunities for personal, professional, and financial growth. Our vision, \u00e2\u0080\u009cDefend the Free World,\u00e2\u0080\u009d drives our mission: \u00e2\u0080\u009cDefeat Any Adversary in Any Cyber Terrain at Machine Speed.\u00e2\u0080\u009d</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>How Do We Work?</strong></p><p style=\"min-height:1.5em\">We listen to customers and colleagues, challenge assumptions, and turn ideas into meaningful results. We expect everyone to embrace emerging technologies, simplify and automate work, and use AI to learn, solve problems, and help deliver quality with speed. We apply human judgment and take responsibility for outcomes. Whether remote or office-based, we collaborate across teams and time zones.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>We invite you to apply today!</strong><br /><br /></p><h2><strong>We are looking for:</strong></h2><p style=\"min-height:1.5em\">The Senior Security Engineer will be responsible for strengthening the security of SimSpace\u00e2\u0080\u0099s internal AI capabilities, cloud environments, information systems, and data under the guidance of the Director of IT Security. This role requires an individual with strong technical expertise in AI and cloud security, particularly Google Cloud Platform (GCP), supported by a broad background in security engineering, incident response, and security operations. The Senior Security Engineer will collaborate with Security, IT, Infrastructure, and Engineering to implement security controls, drive the secure adoption of AI technologies, and improve existing security processes. The role will also partner with AIPG teams to secure the infrastructure used for AI development, testing, and evaluation.</p><p style=\"min-height:1.5em\">The successful candidate will have strong analytical and problem-solving skills, sound technical judgment, and the ability to independently design and deliver practical security solutions. They will understand how AI interacts with software development workflows and infrastructure, identify security risks across systems, and work with technical owners to implement safeguards. Familiarity with Infrastructure as Code technologies such as Terraform, including the ability to review configurations and identify security considerations, is important to success in this role.</p><p style=\"min-height:1.5em\">Effective communication and collaboration with colleagues, business stakeholders, and customers are essential. The Senior Security Engineer will serve as a technical subject matter expert in customer security discussions, addressing architectural questions and explaining SimSpace\u00e2\u0080\u0099s security posture and controls to customers\u00e2\u0080\u0099 security engineers, architects, and other technical stakeholders.</p><p style=\"min-height:1.5em\"></p><h2><strong>What will you be doing as a Senior Security Engineer at SimSpace?</strong></h2><p style=\"min-height:1.5em\"><strong>AI security</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Assess and secure internal AI services, agents, tools, and integrations, including Model Context Protocol (MCP) servers and connections, and reassess safeguards as capabilities and threats evolve.</p></li><li><p style=\"min-height:1.5em\">Design and implement safeguards for AI access to company systems and data, including authentication, authorization, least privilege, credential management, and audit logging.</p></li><li><p style=\"min-height:1.5em\">Evaluate risks such as prompt injection, sensitive data exposure, excessive agent permissions, misuse of connected tools, and attempts to escape isolated environments; work with system owners to validate practical mitigations.</p></li><li><p style=\"min-height:1.5em\">Define safety requirements for AI testing and evaluation environments, including isolation from production, controlled data transfers, DLP and egress restrictions, and mechanisms to stop unsafe agent activity or revoke access. Test that safeguards prevent unauthorized data access, enforce isolation boundaries, and stop agent activity when access is revoked.</p></li><li><p style=\"min-height:1.5em\">Assess how AI-enabled threats could affect our infrastructure and strengthen preventive controls, detection, and response capabilities.</p></li><li><p style=\"min-height:1.5em\">Assess how AI is used across software development workflows and infrastructure, including identity, networking, storage, and compute. Identify risks involving data exposure, excessive permissions, automated actions, and connections between systems, and partner with technical owners to implement appropriate safeguards.</p></li><li><p style=\"min-height:1.5em\">Apply AI and automation to improve security investigations, workflows, and operational efficiency.</p></li></ul><p style=\"min-height:1.5em\"><strong>Cloud and infrastructure security</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Assess and improve security across GCP and, as needed, AWS, including identity and access management, networking, workload protection, encryption, secrets management, logging, and organization-level security policies and guardrails.</p></li><li><p style=\"min-height:1.5em\">Conduct architecture reviews and threat modeling across cloud and on-premises environments, identifying data flows, trust boundaries, and access paths between systems. Assess risks with the relevant technical owners and recommend controls.</p></li><li><p style=\"min-height:1.5em\">Assess the security of cloud sandboxes, emulated services, and isolated environments used for AI testing, and partner with Engineering and Infrastructure to implement restrictions on identities, connectivity, and access to production credentials and data.</p></li><li><p style=\"min-height:1.5em\">Assess how AI workloads interact with networks, storage, and compute, including shared resources, management interfaces, snapshots, and backups. Work with system owners to address risks involving access, isolation, and data exposure.</p></li><li><p style=\"min-height:1.5em\">Investigate and help remediate cloud vulnerabilities, misconfigurations, and unnecessary access in partnership with system owners.</p></li><li><p style=\"min-height:1.5em\">Review Infrastructure as Code (IaC), including Terraform configurations, to identify security concerns and recommend improvements.</p></li><li><p style=\"min-height:1.5em\">Partner with Engineering and Infrastructure to incorporate security into infrastructure designs, configuration changes, and deployment workflows, including appropriate review and approval of AI-driven changes.</p></li></ul><p style=\"min-height:1.5em\"><strong>Security engineering and operations</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Participate in incident response, including investigation, containment, recovery, and lessons learned; develop and exercise procedures to stop unsafe AI activity, isolate affected environments, preserve evidence, and escalate incidents.</p></li><li><p style=\"min-height:1.5em\">Develop and improve detections, conduct threat hunting, and investigate suspicious activity across cloud, AI, endpoint, identity, and network environments, including unauthorized egress, isolation failures, and agent activity outside approved boundaries.</p></li><li><p style=\"min-height:1.5em\">Validate that security telemetry and alerting remain available during containment, and partner with Infrastructure to test safe restoration or reset of AI testing environments after incidents.</p></li><li><p style=\"min-height:1.5em\">Independently implement, administer, and tune controls within Security\u00e2\u0080\u0099s scope, and partner with system owners on changes to their environments.</p></li><li><p style=\"min-height:1.5em\">Support vulnerability management through technical analysis, prioritization, and coordination of remediation.</p></li><li><p style=\"min-height:1.5em\">Automate recurring work and maintain clear technical documentation, security standards, architecture diagrams, control validation records, and response procedures.</p></li><li><p style=\"min-height:1.5em\">Share technical knowledge with teammates and support their development in AI, cloud, and general security operations.</p></li></ul><p style=\"min-height:1.5em\"><strong>Customer security engagement</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Serve as a technical subject matter expert in selected customer and prospect discussions about SimSpace\u00e2\u0080\u0099s internal security posture, architecture, and controls.</p></li><li><p style=\"min-height:1.5em\">Explain security designs, implementation details, and risk mitigation approaches to customers\u00e2\u0080\u0099 security engineers, architects, and other technical stakeholders.</p></li><li><p style=\"min-height:1.5em\">Partner with the Compliance Analyst to address complex technical questions arising from RFPs, security assessments, and customer reviews.</p></li><li><p style=\"min-height:1.5em\">Provide accurate, clear responses that reflect implemented controls, coordinating with internal system owners when additional validation is needed.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>What are the qualifications to apply?</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Six or more years of relevant experience in security engineering or closely related technical roles, with demonstrated ownership of complex security initiatives.</p></li><li><p style=\"min-height:1.5em\">Hands-on experience securing GCP environments, including cloud IAM, networking, logging, organization policies, and security configuration.</p></li><li><p style=\"min-height:1.5em\">Practical experience assessing or securing internal AI services, agents, or integrations, with an understanding of LLM and agent security risks.</p></li><li><p style=\"min-height:1.5em\">Broad understanding of how AI tools and agents interact with enterprise systems and software development workflows, with the ability to identify potential misuse, ask informed technical questions, and recommend appropriate access, data protection, isolation, and approval controls.</p></li><li><p style=\"min-height:1.5em\">Hands-on experience implementing, assessing, or securing MCP integrations, including authentication, permissions, connected tool access, and data exposure risks.</p></li><li><p style=\"min-height:1.5em\">A strong foundation in incident response, security operations, vulnerability management, and threat investigation.</p></li><li><p style=\"min-height:1.5em\">Strong knowledge of identity and access management, network security, encryption, secrets management, and security monitoring, with an understanding of security considerations across storage, compute, and virtualization.</p></li><li><p style=\"min-height:1.5em\">Understanding of how to contain AI activity by restricting agent permissions and connectivity, separating environments, and stopping unsafe actions, including the limitations of logical isolation.</p></li><li><p style=\"min-height:1.5em\">Experience engaging directly with external technical stakeholders, including explaining security architectures and answering detailed questions about controls and implementation.</p></li><li><p style=\"min-height:1.5em\">A working understanding of IaC technologies such as Terraform, including how configurations are managed and deployed, and the ability to review them for security concerns.</p></li><li><p style=\"min-height:1.5em\">Ability to use scripting, APIs, or automation tools to support security investigations and recurring workflows.</p></li><li><p style=\"min-height:1.5em\">Working knowledge of security frameworks such as NIST, SOC 2, or ISO 27001, and the ability to connect requirements to technical controls.</p></li><li><p style=\"min-height:1.5em\">Sound technical judgment, clear written and verbal communication, and the ability to independently prioritize and deliver work across teams.</p></li><li><p style=\"min-height:1.5em\">A bachelor\u00e2\u0080\u0099s degree in a related discipline or equivalent practical experience.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Additional experience that would be valuable:</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Familiarity with Git, code review, and CI/CD workflows.</p></li><li><p style=\"min-height:1.5em\">Writing and maintaining Terraform configurations, reusable modules, or IaC deployment workflows.</p></li><li><p style=\"min-height:1.5em\">Implementing policy as code or automated infrastructure security checks.</p></li><li><p style=\"min-height:1.5em\">Deeper experience in application security, software supply chain security, storage security, or securing compute infrastructure, including security checks in build and deployment pipelines.</p></li><li><p style=\"min-height:1.5em\">Securing retrieval-augmented generation (RAG), AI-connected data sources, or other AI application architectures.</p></li><li><p style=\"min-height:1.5em\">Conducting adversarial testing of AI applications and agent workflows.</p></li><li><p style=\"min-height:1.5em\">Securing containers, Kubernetes, hypervisors, or hybrid cloud and on-premises environments, including VMware vSphere/NSX or microsegmentation.</p></li><li><p style=\"min-height:1.5em\">Securing cloud emulation, local API mocks, or sandbox environments across GCP, AWS, or Azure, including safe use of synthetic or sanitized production data.</p></li><li><p style=\"min-height:1.5em\">Designing or assessing air-gapped environments, data diodes, cross-domain isolation, or hardware-in-the-loop testing environments.</p></li><li><p style=\"min-height:1.5em\">Applying CMMC, NIST SP 800-171, or NERC CIP requirements to infrastructure security.<br /></p></li></ul><h2><em><strong>We\u00e2\u0080\u0099re proud to offer a competitive and comprehensive package designed to support your well-being, growth, and success:</strong></em></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Compensation. </strong>Base salary range: <strong>$110,000 \u00e2\u0080\u0093 $170,000</strong>, reflecting our confidence in your expertise and impact, with the opportunity for annual bonuses tied to company performance and individual contributions.</p></li><li><p style=\"min-height:1.5em\"><strong>Health &amp; Wellness. </strong>Comprehensive medical, dental, and vision benefits, plus savings plans\u00e2\u0080\u0094coverage starts on day one!</p></li><li><p style=\"min-height:1.5em\"><strong>Mental Health Support. </strong>Access to company-paid counseling, coaching, and resources for you and your family through Spring Health.</p></li><li><p style=\"min-height:1.5em\"><strong>Financial Well-Being. </strong>Plan for your future with a 401(k)-retirement savings plan featuring a company match.</p></li><li><p style=\"min-height:1.5em\"><strong>Flexible Time Off. </strong>Take the time you need with unlimited vacation and dedicated health &amp; wellness days. SimSpace provides flexible solutions to meet the diverse work-life needs of team members.</p></li><li><p style=\"min-height:1.5em\"><strong>Parental Leave. </strong>Paid leave plans to support you and your loved ones during life\u00e2\u0080\u0099s most important moments.</p></li><li><p style=\"min-height:1.5em\"><strong>Ownership Opportunities: </strong>Equity stock options at hire, with annual performance-based grants\u00e2\u0080\u0094become an invested stakeholder in our shared success.</p></li><li><p style=\"min-height:1.5em\"><strong>Referral Rewards: </strong>Earn $1,500\u00e2\u0080\u0093$3,500 for every qualified hire through our employee referral program.</p></li><li><p style=\"min-height:1.5em\"><strong>Peloton Interactive Wellness Program: </strong>Full- and partial- subsidized membership plans and equipment discounts to help you reach your personalized fitness goals.</p></li><li><p style=\"min-height:1.5em\"><strong>Continuous Learning: </strong>Access a LinkedIn Learning membership to prioritize your personal and professional development.</p></li><li><p style=\"min-height:1.5em\"><strong>Social Connections: </strong>Monthly reimbursements for meaningful connections with teammates through our SocialSpace Community.</p></li><li><p style=\"min-height:1.5em\"><strong>Extra Perks: </strong>Legal plan coverage, pet insurance, wellness reimbursements, and more to simplify life\u00e2\u0080\u0099s details.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\">\u00c2 </div></li></ul><p style=\"min-height:1.5em\"><strong>SimSpace is an Equal Opportunity Employer:</strong></p><p style=\"min-height:1.5em\"><em>In compliance with federal law, all persons hired will be required to verify identity and eligibility to work in the United States and to complete the required employment eligibility verification document form upon hire.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>SimSpace is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, pregnancy, genetic information, disability, status as a protected veteran, or any other protected category under applicable federal, state, and local laws. We are committed to providing an inclusive and welcoming environment for all members of our staff, clients, volunteers, subcontractors, vendors, and clients.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>Research shows that women and people from underrepresented groups only apply to jobs if they meet all of the qualifications. However, no one ever meets 100% of the qualifications. SimSpace encourages you to break that statistic and to apply. We look forward to your application!</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>We also consider qualified applicants regardless of criminal histories, in accordance with applicable law. We are committed to providing reasonable accommodations for qualified individuals with disabilities in our job application procedures. If you need assistance or accommodation due to a disability, please contact </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"mailto:careers@simspace.com\"><em>careers@simspace.com</em></a><em>.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>SimSpace does not accept unsolicited resumes from employment agencies.</em></p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><em>Actual compensation for the position is based on a variety of factors, including, but not limited to affordability, skills, qualifications and experience, and may vary from the range.</em></p><br/><br/>Please mention the word **ENHANCEMENT** and tag RMjAuMTE1LjIxMy4xNzY= when applying to show you read the job post completely (#RMjAuMTE1LjIxMy4xNzY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -126,7 +137,7 @@
       "recruiter_email": "",
       "id": "9c346fa6febc",
       "first_seen": "2026-12-08T05:11:06+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -135,7 +146,7 @@
       "location": "Remote, Florida",
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
       "posted": "2026-12-06T16:00:20+00:00",
-      "description": "<p>Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.&nbsp;</p> <p>&nbsp;</p> <p>In 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was strictly \u00e2\u0080\u00a8on serving those in the medical industry. With healthcare in our heritage, we soon expanded \u00e2\u0080\u00a8to serve high-earning professionals in many \u00e2\u0080\u00a8other industries, providing all with leading-edge financial solutions, including our extensive network of community banks.</p> <p>&nbsp;</p> <p>Today, BHG Financial has firmly established \u00e2\u0080\u00a8its legacy as a leader in the financial services space. Founded on the philosophy of a better way to borrow, we are dedicated to helping accomplished professionals, small businesses, and institutions build upon their success through innovative financial solutions, a hassle-free process, and personalized concierge service.</p> <p>&nbsp;</p> <p>Our relentless commitment to the success of our customers is part of what has made BHG Financial thrive. We take a 360-degree view of our customers to tailor the best solutions for their financial aspirations. Today's professionals have multiple sources of income, not just their paycheck. Therefore, it is essential to factor those in when making responsible lending decisions. Our continued focus on data, analytics, and proprietary modeling has enabled faster funding for our customers.&nbsp;&nbsp;</p> <p>&nbsp;</p> <p>From business to personal loans to relationships with community banks, the country\u00e2\u0080\u0099s top professionals and business owners rely on us for our exceptional financial solutions and concierge service to continue their success and legacy.&nbsp; &nbsp;&nbsp;</p> <p>&nbsp;</p><p><br></p><p> </p><p><strong>Who You Are</strong><br>You are a motivated Software Development professional passionate to help develop and support homegrown applications utilized by internal stakeholders and business units daily. You excel at software development and have experience in C#, ASP.NET Core, React, and TypeScript development and integrations. You are optimistic, proactive, analytical, and innovative, and thrive in a fast-paced environment where you can enhance and create high-value, customer-facing systems. You enjoy roles with cross-functional exposure and collaboration to deliver well-defined features and support continuous business need.&nbsp;You have experience working across React frontend, .NET backend services, SQL Server databases, and Azure infrastructure. Your skills reflect a successful delivery of user-facing features, APIs, data imports and exports, vendor integrations, and automated business processes.</p> <p></p>\\n<p></p><p><br></p><b>What You'll Do</b><ul> <li>The Full-stack Software Engineer will build the work needed to implement functionality from the product backlog;<br>Tests deliverables against a user story\u00e2\u0080\u0099s acceptance tests and unit tests;<br>The Full-stack Software Engineer will execute necessary documentation as directed or needed;</li> <li>Works closely with other team members and business units to ensure that features meet operational goals.</li> <li>Collaborate closely with engineers, product managers, QA, application support, and infrastructure to maintain clear communication, streamline workflows, and maintain accurate priorities.</li> <li>Communicate technical concepts effectively to non-technical team members</li> <li>Analyze and decompose complex user stories and epics into manageable tasks.</li> <li>Contribute in architectural and design decisions, as a subject matter expert in the technology stack.</li> <li>Develop and maintain application features using C#, ASP.NET Core, React, and TypeScript.</li> <li>Build and support REST APIs, backend services, background jobs (cron, quartz), and scheduled workflows.</li> <li>Write and troubleshoot SQL queries, stored procedures, and Entity Framework Core data access.</li> <li>Develop reliable file-processing workflows, including validation, transformation, imports, exports, and reconciliation.</li> <li>Integrate with payment processors, communication platforms, and other vendors through APIs and SFTP.</li> <li>Investigate application and data issues using logs, database queries, and end-to-end workflow tracing.</li> <li>Add meaningful automated tests and participate in code reviews.</li> <li>Improve error handling, logging, performance, and maintainability within the areas you own.</li> <li>Follow secure development practices for sensitive customer, account, and payment information.</li> <li>Support releases through established CI/CD processes and document changes, integrations, and troubleshooting procedures.</li> <li>Craft high-quality, scalable, and secure code.</li> <li>Conduct thorough code reviews (PRs) to uphold code quality and adherence to design principles.</li> <li>Participate in team code reviews, training, and planning sessions.</li> <li>Operate effectively in high-stress environments, managing multiple priorities concurrently.</li> <li>Quickly adapt to changes in requirements or technologies.</li> <li>Maintain composure and clarity of thought under pressure.</li> </ul><p><br></p><b>What You'll Need </b><ul> <li>Degree in an Engineering/Technology discipline or equivalent experience (3-5 yrs preferred);</li> <li>Practical experience building backend applications with C# and .NET, including ASP.NET Core APIs.</li> <li>Strong working knowledge of SQL and relational databases, preferably Microsoft SQL Server.</li> <li>Experience developing web interfaces with React, TypeScript, or a comparable modern frontend framework.</li> <li>Experience with Entity Framework Core or a comparable ORM.</li> <li>Experience with Azure, particularly Blob Storage, Key Vault, and Microsoft Entra ID.</li> <li>Strong sense of urgency and ability to clearly communicate to non-technical users.</li> <li>Ability to thrive and produce results with little or no supervision in a fast-paced, entrepreneurial environment.</li> <li>Advanced analytical and problem-solving abilities.</li> <li>High resilience and ability to perform optimally under pressure.</li> <li>Capacity to mentor and elevate the team\u00e2\u0080\u0099s technical skillset and success.</li> </ul><p><br></p><b>Nice to Haves</b><ul> <li>Experience with Kubernetes</li> <li>Experience with Redis, queues, background workers, or job schedulers.</li> <li>Familiarity with Docker, Kubernetes, and CI/CD pipelines such as GitHub Actions. (Experience with CI/CD and git is a strong plus!)</li> <li>Experience with Playwright or other browser and API testing tools.</li> <li>Experience supporting financial services, payments, collections, servicing, or other regulated applications</li> <li>Bachelor\u00e2\u0080\u0099s degree with an emphasis in a related field or equivalent experience.</li> <li>Exceptional communication and leadership skills.</li> </ul><p><br></p><p></p>\\n<p><strong>Life at BHG Financial</strong></p> <p>At BHG Financial, we work hard and aren\u00e2\u0080\u0099t afraid to take risks. Since the beginning, our core values of PMA (positive mental attitude), team player, and loyalty have been the driving force behind every interaction we have between each other and our customers. We have a healthy respect for the daily grind, yet we value work/life balance. We believe that all employees should have the opportunity to lead and that good ideas can come from anyone. From the top down, our leaders are actively involved not only in strategic oversight and running the business, but also in the well-being and growth of all employees. We consider people our #1 asset, and help employees realize their full potential, set and exceed their goals, and explore new opportunities for personal and professional development.</p> <p>&nbsp;</p> <p><strong>Why You Should Join BHG Financial</strong></p> <p>We strive to offer amenities, opportunities, events, and programming that support the interests of our teams, while furthering the culture that makes us Great Place to Work\u00c2\u00ae certified. Some of the benefits you can expect when you join BHG Financial include:</p> <p>&nbsp;</p> <p>\u00e2\u0080\u00a2Medical/Rx/Dental/Vision coverage for employees and their eligible family members</p> <p>\u00e2\u0080\u00a2Competitive PTO and vacation policies</p> <p>\u00e2\u0080\u00a21 Friday off each month for Wellness Weekends</p> <p>\u00e2\u0080\u00a2Company 401(k) plan with employer contributions after one year</p> <p>\u00e2\u0080\u00a2Company-sponsored training and certification opportunities</p> <p>\u00e2\u0080\u00a2Quarterly award ceremonies where top achievers are celebrated and receive additional bonuses</p> <p>\u00e2\u0080\u00a2Ongoing volunteer opportunities to give back to the community through our BHG Cares program</p> <p>&nbsp;</p> <p>If you\u00e2\u0080\u0099re ready for a career where you can exercise your passions, be surrounded by co-workers who are relentlessly committed to service, and have a team-player mindset, apply today!</p> <p>&nbsp;</p> <p>BHG Financial is committed to equal treatment and opportunity in all aspects of recruitment, selection, and employment without regard to gender, race, religion, national origin, ethnicity, disability, gender identity/expression, sexual orientation, veteran or military status, or any other category protected under the law. BHG Financial is an equal opportunity employer; committed to a community of inclusion, and an environment free from discrimination, harassment, and retaliation.</p><br/><br/>Please mention the word **MAGNANIMOUS** and tag RMTcyLjE5MC45My4xMjk= when applying to show you read the job post completely (#RMTcyLjE5MC45My4xMjk=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<p>Are you ready to join a growing team that puts a premium on productivity and has an award-winning culture centered around transforming talented employees into effective business leaders? Then BHG Financial is the place for you.&nbsp;</p> <p>&nbsp;</p> <p>In 2001, we started with an idea, an opportunity, and $25,000. Back then, our focus was strictly \u00e2\u0080\u00a8on serving those in the medical industry. With healthcare in our heritage, we soon expanded \u00e2\u0080\u00a8to serve high-earning professionals in many \u00e2\u0080\u00a8other industries, providing all with leading-edge financial solutions, including our extensive network of community banks.</p> <p>&nbsp;</p> <p>Today, BHG Financial has firmly established \u00e2\u0080\u00a8its legacy as a leader in the financial services space. Founded on the philosophy of a better way to borrow, we are dedicated to helping accomplished professionals, small businesses, and institutions build upon their success through innovative financial solutions, a hassle-free process, and personalized concierge service.</p> <p>&nbsp;</p> <p>Our relentless commitment to the success of our customers is part of what has made BHG Financial thrive. We take a 360-degree view of our customers to tailor the best solutions for their financial aspirations. Today's professionals have multiple sources of income, not just their paycheck. Therefore, it is essential to factor those in when making responsible lending decisions. Our continued focus on data, analytics, and proprietary modeling has enabled faster funding for our customers.&nbsp;&nbsp;</p> <p>&nbsp;</p> <p>From business to personal loans to relationships with community banks, the country\u00e2\u0080\u0099s top professionals and business owners rely on us for our exceptional financial solutions and concierge service to continue their success and legacy.&nbsp; &nbsp;&nbsp;</p> <p>&nbsp;</p><p><br></p><p> </p><p><strong>Who You Are</strong><br>You are a motivated Software Development professional passionate to help develop and support homegrown applications utilized by internal stakeholders and business units daily. You excel at software development and have experience in C#, ASP.NET Core, React, and TypeScript development and integrations. You are optimistic, proactive, analytical, and innovative, and thrive in a fast-paced environment where you can enhance and create high-value, customer-facing systems. You enjoy roles with cross-functional exposure and collaboration to deliver well-defined features and support continuous business need.&nbsp;You have experience working across React frontend, .NET backend services, SQL Server databases, and Azure infrastructure. Your skills reflect a successful delivery of user-facing features, APIs, data imports and exports, vendor integrations, and automated business processes.</p> <p></p>\\n<p></p><p><br></p><b>What You'll Do</b><ul> <li>The Full-stack Software Engineer will build the work needed to implement functionality from the product backlog;<br>Tests deliverables against a user story\u00e2\u0080\u0099s acceptance tests and unit tests;<br>The Full-stack Software Engineer will execute necessary documentation as directed or needed;</li> <li>Works closely with other team members and business units to ensure that features meet operational goals.</li> <li>Collaborate closely with engineers, product managers, QA, application support, and infrastructure to maintain clear communication, streamline workflows, and maintain accurate priorities.</li> <li>Communicate technical concepts effectively to non-technical team members</li> <li>Analyze and decompose complex user stories and epics into manageable tasks.</li> <li>Contribute in architectural and design decisions, as a subject matter expert in the technology stack.</li> <li>Develop and maintain application features using C#, ASP.NET Core, React, and TypeScript.</li> <li>Build and support REST APIs, backend services, background jobs (cron, quartz), and scheduled workflows.</li> <li>Write and troubleshoot SQL queries, stored procedures, and Entity Framework Core data access.</li> <li>Develop reliable file-processing workflows, including validation, transformation, imports, exports, and reconciliation.</li> <li>Integrate with payment processors, communication platforms, and other vendors through APIs and SFTP.</li> <li>Investigate application and data issues using logs, database queries, and end-to-end workflow tracing.</li> <li>Add meaningful automated tests and participate in code reviews.</li> <li>Improve error handling, logging, performance, and maintainability within the areas you own.</li> <li>Follow secure development practices for sensitive customer, account, and payment information.</li> <li>Support releases through established CI/CD processes and document changes, integrations, and troubleshooting procedures.</li> <li>Craft high-quality, scalable, and secure code.</li> <li>Conduct thorough code reviews (PRs) to uphold code quality and adherence to design principles.</li> <li>Participate in team code reviews, training, and planning sessions.</li> <li>Operate effectively in high-stress environments, managing multiple priorities concurrently.</li> <li>Quickly adapt to changes in requirements or technologies.</li> <li>Maintain composure and clarity of thought under pressure.</li> </ul><p><br></p><b>What You'll Need </b><ul> <li>Degree in an Engineering/Technology discipline or equivalent experience (3-5 yrs preferred);</li> <li>Practical experience building backend applications with C# and .NET, including ASP.NET Core APIs.</li> <li>Strong working knowledge of SQL and relational databases, preferably Microsoft SQL Server.</li> <li>Experience developing web interfaces with React, TypeScript, or a comparable modern frontend framework.</li> <li>Experience with Entity Framework Core or a comparable ORM.</li> <li>Experience with Azure, particularly Blob Storage, Key Vault, and Microsoft Entra ID.</li> <li>Strong sense of urgency and ability to clearly communicate to non-technical users.</li> <li>Ability to thrive and produce results with little or no supervision in a fast-paced, entrepreneurial environment.</li> <li>Advanced analytical and problem-solving abilities.</li> <li>High resilience and ability to perform optimally under pressure.</li> <li>Capacity to mentor and elevate the team\u00e2\u0080\u0099s technical skillset and success.</li> </ul><p><br></p><b>Nice to Haves</b><ul> <li>Experience with Kubernetes</li> <li>Experience with Redis, queues, background workers, or job schedulers.</li> <li>Familiarity with Docker, Kubernetes, and CI/CD pipelines such as GitHub Actions. (Experience with CI/CD and git is a strong plus!)</li> <li>Experience with Playwright or other browser and API testing tools.</li> <li>Experience supporting financial services, payments, collections, servicing, or other regulated applications</li> <li>Bachelor\u00e2\u0080\u0099s degree with an emphasis in a related field or equivalent experience.</li> <li>Exceptional communication and leadership skills.</li> </ul><p><br></p><p></p>\\n<p><strong>Life at BHG Financial</strong></p> <p>At BHG Financial, we work hard and aren\u00e2\u0080\u0099t afraid to take risks. Since the beginning, our core values of PMA (positive mental attitude), team player, and loyalty have been the driving force behind every interaction we have between each other and our customers. We have a healthy respect for the daily grind, yet we value work/life balance. We believe that all employees should have the opportunity to lead and that good ideas can come from anyone. From the top down, our leaders are actively involved not only in strategic oversight and running the business, but also in the well-being and growth of all employees. We consider people our #1 asset, and help employees realize their full potential, set and exceed their goals, and explore new opportunities for personal and professional development.</p> <p>&nbsp;</p> <p><strong>Why You Should Join BHG Financial</strong></p> <p>We strive to offer amenities, opportunities, events, and programming that support the interests of our teams, while furthering the culture that makes us Great Place to Work\u00c2\u00ae certified. Some of the benefits you can expect when you join BHG Financial include:</p> <p>&nbsp;</p> <p>\u00e2\u0080\u00a2Medical/Rx/Dental/Vision coverage for employees and their eligible family members</p> <p>\u00e2\u0080\u00a2Competitive PTO and vacation policies</p> <p>\u00e2\u0080\u00a21 Friday off each month for Wellness Weekends</p> <p>\u00e2\u0080\u00a2Company 401(k) plan with employer contributions after one year</p> <p>\u00e2\u0080\u00a2Company-sponsored training and certification opportunities</p> <p>\u00e2\u0080\u00a2Quarterly award ceremonies where top achievers are celebrated and receive additional bonuses</p> <p>\u00e2\u0080\u00a2Ongoing volunteer opportunities to give back to the community through our BHG Cares program</p> <p>&nbsp;</p> <p>If you\u00e2\u0080\u0099re ready for a career where you can exercise your passions, be surrounded by co-workers who are relentlessly committed to service, and have a team-player mindset, apply today!</p> <p>&nbsp;</p> <p>BHG Financial is committed to equal treatment and opportunity in all aspects of recruitment, selection, and employment without regard to gender, race, religion, national origin, ethnicity, disability, gender identity/expression, sexual orientation, veteran or military status, or any other category protected under the law. BHG Financial is an equal opportunity employer; committed to a community of inclusion, and an environment free from discrimination, harassment, and retaliation.</p><br/><br/>Please mention the word **MAGNANIMOUS** and tag RMjAuMTE1LjIxMy4xNzY= when applying to show you read the job post completely (#RMjAuMTE1LjIxMy4xNzY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -143,7 +154,7 @@
       "recruiter_email": "",
       "id": "e13a4742722a",
       "first_seen": "2026-12-08T05:11:06+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -154,7 +165,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -173,10 +184,10 @@
       "title": "Associate Service Desk Representative",
       "location": "Hyderabad, Telangana, India",
       "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20888",
-      "posted": "2026-12-05",
+      "posted": "2026-12-09",
       "id": "53a0a62b1881",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-07T03:38:23+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -184,10 +195,10 @@
       "title": "Service Desk Representative",
       "location": "Hyderabad, Telangana, India",
       "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20890",
-      "posted": "2026-12-05",
+      "posted": "2026-12-09",
       "id": "62c6e3ea2295",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-08T18:32:52+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -287,7 +298,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -298,7 +309,7 @@
       "posted": "",
       "id": "5d22401ce0bf",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -309,7 +320,7 @@
       "posted": "",
       "id": "6a9727a9ad3f",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -320,7 +331,7 @@
       "posted": "",
       "id": "cb7641bc6052",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -331,7 +342,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -342,7 +353,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -353,7 +364,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -364,7 +375,7 @@
       "posted": "",
       "id": "df5dfa297291",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -375,7 +386,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -386,7 +397,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -397,7 +408,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -419,7 +430,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -491,7 +502,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -502,7 +513,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -513,7 +524,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -524,7 +535,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -546,7 +557,7 @@
       "posted": "2026-12-01T09:18:11-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -960,7 +971,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -1055,7 +1066,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -1066,7 +1077,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -1364,7 +1375,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -1620,7 +1631,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -1859,7 +1870,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -1870,7 +1881,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -2135,7 +2146,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -3018,7 +3029,7 @@
       "posted": "",
       "id": "32c1d5c7d928",
       "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -3632,7 +3643,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-10-14T08:02:37+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -3929,7 +3940,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -4038,23 +4049,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Lemon.io",
-      "title": "Senior React Full stack Developer",
-      "location": "Remote (Worldwide)",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-react-full-stack-developer-lemon-io-1137475",
-      "posted": "2026-10-09T13:09:18+00:00",
-      "description": "<p>Are you a talented Senior Developer looking for a remote job that lets you show your skills and get decent compensation? Look no further than <a href=\"https://lemon.io/for-developers/?utm_source=remoteok&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_react_node/python/ruby_oct_2026_job_ad\">Lemon.io</a> \u00e2\u0080\u0094 the marketplace that connects you with hand-picked startups in the US and Europe.</p><p><strong>What we offer:</strong></p><ul><li>The rate depends on your seniority level, skills and experience. We've already paid out over $11M to our engineers.</li><li>No more hunting for clients or negotiating rates \u00e2\u0080\u0094 let us handle the business side of things so you can focus on what you do best.</li><li>We'll manually find the best project for you according to your skills and preferences.</li><li>Choose a schedule that works best for you. It\u00e2\u0080\u0099s possible to communicate async or minimally overlap within team working hours.</li><li>We respect your seniority so you can expect no micromanagement or screen trackers.</li><li>Communicate directly with the clients. Most of them have technical backgrounds. Sounds good, yeah?</li><li>We will support you from the time you submit the application throughout all cooperation stages.</li><li>Most of our projects involve working in a fast-paced startup environment. We hope you like it as much as we do.</li><li>Through our community, we will connect you with the best developers from more than 75 countries.</li></ul><h3><strong>Requirements for the Senior React &amp; Python Position:</strong></h3><ul><li>4+ years of software development experience.</li></ul><p>Commercial experience:</p><ul><li><p>React.js 3+ years &amp; Python 3+ years</p><p>OR<br />React.js 2+ years &amp; Python 5+ years<br />OR<br />React.js 5+ years &amp; Python 2+ years</p></li><li><p>Experience with AWS, GCP, or Azure is required.</p></li></ul><h3><strong>Requirements for the Senior Node &amp; React Position:</strong></h3><ul><li>5+ years of software development experience</li></ul><p><strong>Commercial experience:</strong></p><ul><li>React.js: 3+ years, Node.js: 5+ years, and Next.js: 2+ years<br /><strong>OR</strong><br />React.js: 5+ years, Node.js: 3+ years, and Next.js: 2+ years</li><li>Expertise in TypeScript, AWS and AI-assisted coding is a must.</li></ul><h3><strong>Requirements for the Senior Ruby &amp; React Position:</strong></h3><ul><li>5+ years of software development experience</li></ul><p><strong>Commercial experience:</strong></p><ul><li>React.js: 2+ years, Ruby: 5+ years<br /><strong>OR</strong><br />React.js: 5+ years, Ruby: 2+ years</li><li>Experience with AWS, GCP, or Azure is required.</li></ul><p><strong>Other requirements:</strong></p><ul><li>Strong technical skills: as a Senior Developer, you are expected to be able to create projects from scratch and have a deep understanding of application architecture.</li><li>Clear and effective communication in English \u00e2\u0080\u0094 advanced ability to discuss business tasks, justify decisions, and communicate issues. Good self-presentation is also essential for upcoming client calls.</li><li>Strong self-organizational skills \u00e2\u0080\u0094 ability to work full-time remotely with no supervision.</li><li>Reliability \u00e2\u0080\u0094 we want to trust you and expect that you won\u00e2\u0080\u0099t let us and the client down.</li><li>Adaptability and Flexibility \u00e2\u0080\u0094 the ability to onboard the project promptly after accepting it and start delivering results quickly.</li></ul><p>Sounds good for you? Apply now and join the <a href=\"https://lemon.io/for-developers/?utm_source=remoteok&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_react_node/python/ruby_oct_2026_job_ad\">Lemon.io</a> community!</p><p><strong>NOT YOUR TECH STACK?</strong></p><p>We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering, React &amp; Golang, Golang, React &amp; Java, Ruby, PHP &amp; Vue, Vue &amp; Node.js, React &amp; .NET, Android &amp; iOS, iOS &amp; Swift, Flutter &amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp; Node.js, Vue &amp; .NET, Python &amp; Vue, DevOps, MLOps, Data Science, Angular &amp; PHP, Angular &amp; .NET, Symfony &amp; React, Symfony &amp; Vue, Symfony &amp; Angular, Python, Symfony &amp; JavaScript &amp; Next.js &amp; TypeScript, Data Analysis, React &amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp; Node, React Native &amp; React, React Native &amp; Ruby, React Native &amp; Python, WordPress, Android, Angular, Python &amp; Node, Java &amp; Spring, Svelte &amp; Python, Svelte &amp; Node.js, Svelte &amp; TypeScript, Rust, Shopify &amp; JavaScript, Vue &amp; Nuxt, PHP &amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp; Node &amp; React Native, .NET &amp; C#, Electron, Scala, C++, Unreal Engine &amp; C++, Python &amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.</p><p>We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.</p><p>We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).</p><br/><br/>Please mention the word **CONSUMMATE** and tag RMTM0LjEzOC41OC4xNjA= when applying to show you read the job post completely (#RMTM0LjEzOC41OC4xNjA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "work_mode": "Remote",
-      "country": "",
-      "job_type": "",
-      "salary": "",
-      "recruiter_email": "",
-      "id": "c73d6149cab9",
-      "first_seen": "2026-10-10T19:03:00+00:00",
-      "last_seen": "2026-11-09T10:13:17+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "L3Harris",
       "title": "Senior Associate, Application Developer - Data Engineer",
       "location": "Remote",
@@ -4085,17 +4079,6 @@
       "id": "a2837e7d1719",
       "first_seen": "2026-10-09T23:07:58+00:00",
       "last_seen": "2026-11-30T21:53:19+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Root Insurance",
-      "title": "Senior Data Engineer, Data Platform",
-      "location": "Remote (United States)",
-      "url": "https://ats.rippling.com/joinroot/jobs/7ebf4e4a-2f22-4694-90c0-d76e157ed819",
-      "posted": "",
-      "id": "472d87c507c2",
-      "first_seen": "2026-10-09T17:30:32+00:00",
-      "last_seen": "2026-11-23T20:33:30+00:00",
       "readme_posted": true
     },
     {
@@ -4183,7 +4166,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {
@@ -4194,7 +4177,7 @@
       "posted": "2026-12-04",
       "id": "93d40c4c79d2",
       "first_seen": "2026-10-06T15:36:01+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-09T21:10:02+00:00",
       "readme_posted": true
     },
     {

@@ -45,18 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 383 tracked total · updated `2026-12-09T05:01:04+00:00`
+### 🆕 1 new roles this update · 382 tracked total · updated `2026-12-09T21:10:02+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Cincinnati Insurance | 2 |
-| Abbott (Columbus) | 1 |
+| Vertiv | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Sr. AI/ML Engineer- Life Sciences](https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States-of-America--Remote/Sr-AI-ML-Engineer--Life-Sciences_31168879) | Abbott (Columbus) | United States of America : Remote | 2026-12-09 |
-| [IT - Developer II - IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170608) | Cincinnati Insurance | ["Remote"] | 2026-12-09 |
-| [IT - Testing Engineer IV (Remote)](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=170531) | Cincinnati Insurance | ["Remote"] | 2026-12-09 |
+| [Sr. Manager IT Management](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289447) | Vertiv | Hyderabad, India | 2026-12-09 |
 <!-- JOBS:END -->
 
 ## How it works
