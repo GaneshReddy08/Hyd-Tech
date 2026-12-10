@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 382 tracked total · updated `2026-12-09T21:10:02+00:00`
+### 🟢 No new roles this update · **379** roles open total · updated `2026-12-10T10:33:28+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Vertiv | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Sr. Manager IT Management](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289447) | Vertiv | Hyderabad, India | 2026-12-09 |
+Nothing new since the last run — [browse all 379 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
