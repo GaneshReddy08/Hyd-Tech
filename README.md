@@ -45,9 +45,25 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **379** roles open total · updated `2026-12-10T10:33:28+00:00`
+### 🆕 6 new roles this update · 382 tracked total · updated `2026-12-11T06:02:18+00:00`
 
-Nothing new since the last run — [browse all 379 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Midstream Health | 1 |
+| Expansion International | 1 |
+| Stanton House | 1 |
+| Pinnacle Group | 1 |
+| CareSource | 1 |
+| Hyland Software | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Forward Deployed Product Manager New Verticals](https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826) | Midstream Health | Remote (Worldwide) | 2026-12-11 |
+| [Burmese speaking Interpreter](https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816) | Expansion International | Remote (Worldwide) | 2026-12-11 |
+| [Senior Systems Engineer](https://www.stantonhouse.com/us/jobs/33739-Senior-Systems-Engineer) | Stanton House | Remote in the US | 2026-12-11 |
+| [Lead Internal Applications Developer](https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-TX/Lead-Internal-Applications-Developer_JR1310) | Pinnacle Group | Remote TX | 2026-12-11 |
+| [Integrated Care Coordination Support Specialist II](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Integrated-Care-Coordination-Support-Specialist-II_R14721) | CareSource | Remote | 2026-12-11 |
+| [Cloud Platform Security Architect](https://careers-hyland.icims.com/jobs/14966/cloud-platform-security-architect/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-11 |
 <!-- JOBS:END -->
 
 ## How it works
