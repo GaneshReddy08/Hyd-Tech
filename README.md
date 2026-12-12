@@ -45,16 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 379 tracked total · updated `2026-12-11T23:37:29+00:00`
+### 🆕 1 new roles this update · 363 tracked total · updated `2026-12-12T14:57:48+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Hyland Software | 2 |
+| Synchrony | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Technical Support Training Manager](https://careers-hyland.icims.com/jobs/15292/technical-support-training-manager/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-11 |
-| [Manager Technical Support](https://careers-hyland.icims.com/jobs/15290/manager-technical-support/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-11 |
+| [AVP, IAM Configuration Management L10](https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/AVP--IAM-Configuration-Management-L10_2603146-1) | Synchrony | Hyderabad IN | 2026-12-12 |
 <!-- JOBS:END -->
 
 ## How it works
