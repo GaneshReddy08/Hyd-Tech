@@ -45,15 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 363 tracked total · updated `2026-12-12T14:57:48+00:00`
+### 🆕 1 new roles this update · 345 tracked total · updated `2026-12-13T06:37:11+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Synchrony | 1 |
+| L3Harris | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [AVP, IAM Configuration Management L10](https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/AVP--IAM-Configuration-Management-L10_2603146-1) | Synchrony | Hyderabad IN | 2026-12-12 |
+| [Lead, Application Developer](https://careers.l3harris.com/en/job/united-states/lead-application-developer/4832/104365281584) | L3Harris | Remote | 2026-12-13 |
 <!-- JOBS:END -->
 
 ## How it works
