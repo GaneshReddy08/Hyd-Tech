@@ -45,15 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 345 tracked total · updated `2026-12-13T06:37:11+00:00`
+### 🆕 1 new roles this update · 346 tracked total · updated `2026-12-13T23:55:14+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| L3Harris | 1 |
+| Cleveland Clinic | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Lead, Application Developer](https://careers.l3harris.com/en/job/united-states/lead-application-developer/4832/104365281584) | L3Harris | Remote | 2026-12-13 |
+| [Epic Access Optimization Analyst I/II - Capacity Management](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Epic-Access-Optimization-Analyst-I-II---Capacity-Management_364779-1) | Cleveland Clinic | Remote Location | 2026-12-13 |
 <!-- JOBS:END -->
 
 ## How it works
