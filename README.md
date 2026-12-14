@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 346 tracked total · updated `2026-12-13T23:55:14+00:00`
+### 🟢 No new roles this update · **336** roles open total · updated `2026-12-14T14:09:59+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Cleveland Clinic | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Epic Access Optimization Analyst I/II - Capacity Management](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Epic-Access-Optimization-Analyst-I-II---Capacity-Management_364779-1) | Cleveland Clinic | Remote Location | 2026-12-13 |
+Nothing new since the last run — [browse all 336 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
