@@ -45,9 +45,20 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **336** roles open total · updated `2026-12-14T14:09:59+00:00`
+### 🆕 4 new roles this update · 333 tracked total · updated `2026-12-15T11:33:30+00:00`
 
-Nothing new since the last run — [browse all 336 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Diebold Nixdorf | 2 |
+| ProMedica | 1 |
+| Battelle | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Epic eLearning Design Specialist](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741) | ProMedica | Remote - US | 2026-12-15 |
+| [Systems Architect (IT Infrastructure Architect, Automation (Ansible, PowerShell/Python), IaC, YAML)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20912) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-15 |
+| [Systems Architect (Infrastructure Architecture, Resilience, HA/DR, RTO/RPO, SPOF, Infrastructure Integration)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20914) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-15 |
+| [Bioinformatics Program Manager](https://jobs.battelle.org/us/en/job/76627) | Battelle | Remote, OH | 2026-12-15 |
 <!-- JOBS:END -->
 
 ## How it works
