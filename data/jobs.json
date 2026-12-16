@@ -1,14 +1,36 @@
 {
-  "updated": "2026-12-16T06:02:10+00:00",
+  "updated": "2026-12-16T17:24:59+00:00",
   "count": 324,
   "jobs": [
+    {
+      "firm": "Cleveland Clinic",
+      "title": "Manager Cybersecurity",
+      "location": "Remote Location",
+      "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Manager-Cybersecurity_362248",
+      "posted": "2026-12-15",
+      "id": "69c1067ad3f1",
+      "first_seen": "2026-12-16T17:24:59+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Hyland Software",
+      "title": "Developer 2",
+      "location": "Hyderabad, TG",
+      "url": "https://careers-hyland.icims.com/jobs/14969/developer-2/job?in_iframe=1",
+      "posted": "2026-12-08",
+      "id": "3a6ab858d6e3",
+      "first_seen": "2026-12-16T17:24:59+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "Kagi",
       "title": "Platform Engineer",
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
       "posted": "2026-12-14T15:17:14+00:00",
-      "description": "<h2><strong>About Kagi</strong></h2><p>Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.</p><h2><strong>About the Platform Services Team</strong></h2><p>The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.</p><h2><strong>The Role / What You'll Do</strong></h2><p>This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:</p><ul><li><p>Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement</p></li><li><p>Build and maintain billing services that support web and native applications correctly and at scale</p></li><li><p>Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets</p></li><li><p>Define internal platform APIs and service contracts that product teams can build reliably on top of</p></li><li><p>Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization</p></li><li><p>Build tooling that allow the business to understand user needs across the organization while respecting their privacy</p></li></ul><h2><strong>Must-Haves</strong></h2><ul><li><p>5+ years of backend or platform engineering experience in production environments</p></li><li><p>Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely</p></li><li><p>High-level and forward thinking operating mode - you build systems that scale over time, as well as with load</p></li><li><p>Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them</p></li><li><p>Comfort with data migration at scale: you've moved users or records between systems without losing data or trust</p></li><li><p>The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation</p></li></ul><br/><br/>Please mention the word **RIGHTLY** and tag RMjAuMTQuMjE0Ljg0 when applying to show you read the job post completely (#RMjAuMTQuMjE0Ljg0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<h2><strong>About Kagi</strong></h2><p>Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.</p><h2><strong>About the Platform Services Team</strong></h2><p>The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.</p><h2><strong>The Role / What You'll Do</strong></h2><p>This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:</p><ul><li><p>Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement</p></li><li><p>Build and maintain billing services that support web and native applications correctly and at scale</p></li><li><p>Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets</p></li><li><p>Define internal platform APIs and service contracts that product teams can build reliably on top of</p></li><li><p>Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization</p></li><li><p>Build tooling that allow the business to understand user needs across the organization while respecting their privacy</p></li></ul><h2><strong>Must-Haves</strong></h2><ul><li><p>5+ years of backend or platform engineering experience in production environments</p></li><li><p>Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely</p></li><li><p>High-level and forward thinking operating mode - you build systems that scale over time, as well as with load</p></li><li><p>Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them</p></li><li><p>Comfort with data migration at scale: you've moved users or records between systems without losing data or trust</p></li><li><p>The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation</p></li></ul><br/><br/>Please mention the word **RIGHTLY** and tag RMy40Mi4xNTcuMTMz when applying to show you read the job post completely (#RMy40Mi4xNTcuMTMz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -16,7 +38,7 @@
       "recruiter_email": "",
       "id": "71bea0a013f6",
       "first_seen": "2026-12-16T06:02:10+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -27,7 +49,7 @@
       "posted": "",
       "id": "542d35a34f78",
       "first_seen": "2026-12-16T06:02:10+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -35,10 +57,10 @@
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -49,7 +71,7 @@
       "posted": "2026-12-15",
       "id": "b8d6c89e2dcd",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -60,7 +82,7 @@
       "posted": "2026-12-15",
       "id": "80be1bbf8132",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -71,7 +93,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -171,7 +193,7 @@
       "posted": "1796878800",
       "id": "137aa9ca129d",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -314,7 +336,7 @@
       "posted": "2026-12-08",
       "id": "0a5e1b927e43",
       "first_seen": "2026-12-08T18:32:52+00:00",
-      "last_seen": "2026-12-14T14:09:59+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -370,7 +392,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -503,7 +525,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -547,7 +569,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -558,7 +580,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -569,7 +591,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -580,7 +602,7 @@
       "posted": "",
       "id": "df5dfa297291",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -591,7 +613,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -602,7 +624,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -613,7 +635,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -635,7 +657,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -707,7 +729,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -718,7 +740,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -729,7 +751,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -740,7 +762,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -878,7 +900,7 @@
       "posted": "2026-12-15",
       "id": "48757cb1cc5f",
       "first_seen": "2026-11-26T00:40:23+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -1176,7 +1198,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -1271,7 +1293,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -1282,7 +1304,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -1580,7 +1602,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -1836,7 +1858,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -2075,7 +2097,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -2086,7 +2108,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -2351,7 +2373,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -3410,40 +3432,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Self Bill Pro",
-      "title": "Director of Product Management and IT Operations",
-      "location": "Remote (Worldwide)",
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-product-management-and-it-operations-self-bill-pro-1137536",
-      "posted": "2026-10-16T16:00:39+00:00",
-      "description": "<h4><strong><span style=\"color: #000000\">About Self Bill Pro:</span></strong></h4><p><span style=\"color: #000000\">Self Bill Pro is a rapidly growing startup dedicated to solving one of the most persistent challenges in the employee benefits ecosystem: the complexity of monthly benefits billing. We provide a tech-enabled service where our dedicated team leverages proprietary software to eliminate the administrative burdens of manual invoice audits and costly billing errors. Our mission is to streamline this critical operation, freeing up employers, brokers, and carriers to focus on their strategic priorities.</span></p><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color: #1B1C1D\">About the Role: Compensation - $130,000 - 160,000<br /></span></strong><span style=\"color: #1B1C1D\">We are seeking a highly motivated and experienced Director of Product Management and IT Operations to lead the strategic direction and operational execution of our proprietary software platform. This is a critical leadership role that requires a unique blend of product management expertise, technical acumen, and operational leadership. You will be responsible for defining and driving the product roadmap while also ensuring the stability and security of our IT infrastructure and systems.</span></p><p><strong><span style=\"color: #1B1C1D\">Reports to:</span></strong><span style=\"color: #1B1C1D\"> Chief Operating Officer</span></p><h4><strong><span style=\"color: #000000\">Key Responsibilities:</span></strong></h4><ul><li><p><strong><span style=\"color: #1B1C1D\">Product Leadership:</span></strong><span style=\"color: #1B1C1D\"> Partner with our global product manager to define, prioritize, and manage the product roadmap, ensuring it aligns with overall business objectives and our long-term technology vision.</span></p></li><li><p><strong><span style=\"color: #1B1C1D\">Product Development:</span></strong><span style=\"color: #1B1C1D\"> Lead the product development lifecycle from ideation to launch, including gathering and analyzing user feedback, writing detailed user stories and specifications, and collaborating with our offshore software development team.</span></p></li><li><p><strong><span style=\"color: #1B1C1D\">Technical Oversight:</span></strong><span style=\"color: #1B1C1D\"> Provide technical oversight and guidance to the development team on product features, enhancements, and operational issues.</span></p></li><li><p><strong><span style=\"color: #1B1C1D\">Compliance &amp; Security:</span></strong><span style=\"color: #1B1C1D\"> Ensure compliance with security standards (e.g., SOC 2, HIPAA) and best practices, working to protect the organization\u00e2\u0080\u0099s data and systems.</span></p></li><li><p><strong><span style=\"color: #1B1C1D\">Stakeholder Management:</span></strong><span style=\"color: #1B1C1D\"> Effectively communicate with and manage relationships with various stakeholders, including customers, investors, and internal teams to gather requirements, test ideas, and communicate product progress.</span></p></li><li><p><strong><span style=\"color: #1B1C1D\">Cross-functional Collaboration:</span></strong><span style=\"color: #1B1C1D\"> Work closely with the stateside operational team to field feedback and translate business needs into technical requirements.</span></p></li><li><p><strong><span style=\"color: #1B1C1D\">IT Operations &amp; Helpdesk:</span></strong><span style=\"color: #1B1C1D\"> Oversee day-to-day IT operations, including helpdesk support and quick resolution of operational issues and hotfixes as new employees are onboarded.</span></p></li></ul><br></br><ul><li><p><span style=\"color: #1B1C1D\">Extensive experience in a product management role, with a strong background in software development and project management.</span></p></li><li><p><span style=\"color: #1B1C1D\">Direct experience in the employee benefits or benefits administration technology space is a must.</span></p></li><li><p><span style=\"color: #1B1C1D\">Proven ability to think creatively about building software solutions and features that solve complex, real-world problems.</span></p></li><li><p><span style=\"color: #1B1C1D\">Strong communication skills and the ability to work effectively with both technical and non-technical stakeholders.</span></p></li><li><p><span style=\"color: #1B1C1D\">Experience managing and collaborating with a global or offshore development team.</span></p></li><li><p><span style=\"color: #1B1C1D\">Practical knowledge of IT operations, helpdesk support, and cybersecurity principles.</span></p></li><li><p><span style=\"color: #1B1C1D\">Familiarity with SOC 2 and HIPAA compliance requirements is highly desirable.</span></p></li><li><p><span style=\"color: #1B1C1D\">A natural leader with the ability to inspire and motivate a team, foster a positive work environment, and manage a high-volume workload in a fast-paced environment.</span></p></li></ul><p><strong><span style=\"color: #1B1C1D\">Why Join Us?</span></strong><span style=\"color: #1B1C1D\"> At Self Bill Pro, you\u00e2\u0080\u0099ll join a collaborative and ambitious team dedicated to transforming outdated processes through smart, scalable technology. As a key leader in a rapidly growing organization, you will have a direct impact on our product, our clients, and our future. If you are a highly motivated individual with a passion for technology, data, and making a tangible difference in the employee benefits landscape, we encourage you to apply!</span></p><p><strong><span style=\"color: #1B1C1D\">Equal Opportunity </span></strong><span style=\"color: #1B1C1D\">Self Bill Pro is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees, and do not discriminate on the basis of race, color, religion, sex, national origin, age, disability, veteran status, sexual orientation, gender identity, or any other legally protected status.</span></p><br/><br/>Please mention the word **PRODIGIOUSLY** and tag RMjAuMTY4LjEzMS4zNQ== when applying to show you read the job post completely (#RMjAuMTY4LjEzMS4zNQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "work_mode": "Remote",
-      "country": "",
-      "job_type": "",
-      "salary": "",
-      "recruiter_email": "",
-      "id": "b1eba080a0cd",
-      "first_seen": "2026-10-17T18:55:17+00:00",
-      "last_seen": "2026-11-20T13:21:36+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Yopeso Romania SRL",
-      "title": "SAP RE FX Consultant",
-      "location": "Remote (Worldwide)",
-      "url": "https://remoteOK.com/remote-jobs/remote-sap-re-fx-consultant-yopeso-romania-srl-1137535",
-      "posted": "2026-10-16T16:00:33+00:00",
-      "description": "<p style=\"text-align: start;\"><strong><span style=\"color: #121317\">Yopeso</span></strong><span style=\"color: #121317\"> has been developing a diverse range of software products, from large-scale applications to smaller solutions, for 20 years. With a growing team of over 300 employees across five locations, we are dedicated to fostering a culture of growth, transparency, and professionalism.</span></p><p style=\"text-align: start;\"><span style=\"color: #121317\">At Yopeso, we value authenticity, curiosity, and ambition. These values drive us to build strong connections within our community and with our partners, ensuring trust, integrity, and transparency in all our business practices. We strive to maintain the highest professional standards and continuously challenge ourselves to develop high-quality, high-performance, and secure software solutions.</span></p><p style=\"text-align: start;\"><span style=\"color: #121317\">Our approach is rooted in efficient collaboration among passionate professionals working in agile teams. Guided by curiosity and ambition, we strive to create products that are meaningful and impactful, while remaining true to our authentic selves.</span></p><br></br><p><strong><span style=\"color: #121317\">About the Role</span></strong><span style=\"color: #121317\"><br />We are looking for an experienced SAP RE-FX Consultant with strong functional and configuration expertise in SAP Real Estate Management. You will support the project in designing, configuring, and optimizing real estate processes, with a particular focus on German VAT-related requirements. You will work closely with business stakeholders, process experts, and technical teams in an international project environment.<br /><br /></span><strong><span style=\"color: #121317\">Key Responsibilities</span></strong></p><ul><li><p><span style=\"color: #121317\">Design, configure, and implement SAP RE-FX solutions in line with business requirements</span></p></li><li><p><span style=\"color: #121317\">Configure and optimize </span><strong><span style=\"color: #121317\">Input Tax Distribution (\u00c2\u00a7 15 (4) UStG)</span></strong><span style=\"color: #121317\"> in SAP RE-FX</span></p></li><li><p><span style=\"color: #121317\">Configure and support </span><strong><span style=\"color: #121317\">Input Tax Correction (\u00c2\u00a7 15a UStG)</span></strong><span style=\"color: #121317\">, including the related processes and periodic runs</span></p></li><li><p><span style=\"color: #121317\">Analyze business requirements and translate them into functional and technical specifications</span></p></li><li><p><span style=\"color: #121317\">Support testing activities, including test case preparation, execution, and defect resolution</span></p></li><li><p><span style=\"color: #121317\">Advise stakeholders on best practices and compliance-relevant aspects of RE-FX processes</span></p></li><li><p><span style=\"color: #121317\">Prepare documentation, including functional specifications and configuration guides</span></p></li><li><p><span style=\"color: #121317\">Support workshops with business and process experts, onsite where required</span></p></li><li><p><span style=\"color: #121317\">Collaborate with technical teams on enhancements and interface requirements</span></p></li></ul><p><span style=\"color: #121317\"><br /></span><strong><span style=\"color: #121317\">Required Qualifications</span></strong></p><ul><li><p><span style=\"color: #121317\">Proven experience as an SAP RE-FX consultant, with strong functional and configuration knowledge in SAP Real Estate Management</span></p></li><li><p><strong><span style=\"color: #121317\">Strong hands-on expertise in SAP RE-FX Input Tax Distribution (\u00c2\u00a7 15 (4) UStG)</span></strong></p></li><li><p><strong><span style=\"color: #121317\">Strong hands-on expertise in SAP RE-FX Input Tax Correction (\u00c2\u00a7 15a UStG)</span></strong></p></li><li><p><span style=\"color: #121317\">Solid understanding of the integration of RE-FX with FI (e.g., FI-AA, FI-AP/AR) and related SAP modules</span></p></li><li><p><span style=\"color: #121317\">Excellent communication skills in English, with the ability to engage business stakeholders, process experts, and technical teams</span></p></li><li><p><span style=\"color: #121317\">Ability to work independently and in a self-organized manner in a remote setup</span></p></li><li><p><span style=\"color: #121317\">Comfortable working in an international, cross-functional project environment</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><p><strong><span style=\"color: #121317\">Nice to have</span></strong></p><ul><li><p><span style=\"color: #121317\">Experience with </span><strong><span style=\"color: #121317\">Service Charge Settlement</span></strong><span style=\"color: #121317\"> in SAP RE-FX</span></p></li><li><p><span style=\"color: #121317\">Experience with technical interfaces to/from external systems, such as </span><strong><span style=\"color: #121317\">Planon</span></strong></p></li><li><p><span style=\"color: #121317\">Knowledge of German</span></p></li></ul><p><span style=\"color: #121317\"><br /></span><strong><span style=\"color: #121317\">What We Offer</span></strong></p><ul><li><p><span style=\"color: #121317\">Interesting project in an international environment</span></p></li><li><p><span style=\"color: #121317\">Flexible, primarily remote working model</span></p></li><li><p><strong><span style=\"color: #121317\">Part-time engagement (approx. 2 days/week)</span></strong><span style=\"color: #121317\"> with clear scope, freelance/contractor</span></p></li></ul><p style=\"min-height: 1.7em;\"></p><br/><br/>Please mention the word **CHEAPER** and tag RMjAuMTY5Ljk5LjE5OA== when applying to show you read the job post completely (#RMjAuMTY5Ljk5LjE5OA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "work_mode": "Remote",
-      "country": "",
-      "job_type": "",
-      "salary": "",
-      "recruiter_email": "",
-      "id": "eb92b0f0b557",
-      "first_seen": "2026-10-17T18:55:17+00:00",
-      "last_seen": "2026-11-04T20:07:41+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Njoyn (CGI)",
       "title": "Mainframe Developer",
       "location": "Hyderabad, India",
@@ -3517,7 +3505,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {
@@ -3594,7 +3582,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T17:24:59+00:00",
       "readme_posted": true
     },
     {

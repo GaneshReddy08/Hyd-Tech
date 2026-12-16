@@ -45,17 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 324 tracked total · updated `2026-12-16T06:02:10+00:00`
+### 🆕 2 new roles this update · 324 tracked total · updated `2026-12-16T17:24:59+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Kagi | 1 |
-| Root Insurance | 1 |
+| Cleveland Clinic | 1 |
+| Hyland Software | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote (Worldwide) | 2026-12-16 |
-| [Lead Platform Engineer](https://ats.rippling.com/joinroot/jobs/439abf4c-c2df-41d8-a180-44361088f64f) | Root Insurance | Remote (United States) | 2026-12-16 |
+| [Manager Cybersecurity](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Manager-Cybersecurity_362248) | Cleveland Clinic | Remote Location | 2026-12-16 |
+| [Developer 2](https://careers-hyland.icims.com/jobs/14969/developer-2/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-16 |
 <!-- JOBS:END -->
 
 ## How it works
