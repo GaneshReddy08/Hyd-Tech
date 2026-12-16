@@ -45,20 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 4 new roles this update · 333 tracked total · updated `2026-12-15T11:33:30+00:00`
+### 🆕 2 new roles this update · 324 tracked total · updated `2026-12-16T06:02:10+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Diebold Nixdorf | 2 |
-| ProMedica | 1 |
-| Battelle | 1 |
+| Kagi | 1 |
+| Root Insurance | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Epic eLearning Design Specialist](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741) | ProMedica | Remote - US | 2026-12-15 |
-| [Systems Architect (IT Infrastructure Architect, Automation (Ansible, PowerShell/Python), IaC, YAML)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20912) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-15 |
-| [Systems Architect (Infrastructure Architecture, Resilience, HA/DR, RTO/RPO, SPOF, Infrastructure Integration)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20914) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-15 |
-| [Bioinformatics Program Manager](https://jobs.battelle.org/us/en/job/76627) | Battelle | Remote, OH | 2026-12-15 |
+| [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937) | Kagi | Remote (Worldwide) | 2026-12-16 |
+| [Lead Platform Engineer](https://ats.rippling.com/joinroot/jobs/439abf4c-c2df-41d8-a180-44361088f64f) | Root Insurance | Remote (United States) | 2026-12-16 |
 <!-- JOBS:END -->
 
 ## How it works

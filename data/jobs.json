@@ -1,16 +1,44 @@
 {
-  "updated": "2026-12-15T11:33:30+00:00",
-  "count": 333,
+  "updated": "2026-12-16T06:02:10+00:00",
+  "count": 324,
   "jobs": [
+    {
+      "firm": "Kagi",
+      "title": "Platform Engineer",
+      "location": "Remote (Worldwide)",
+      "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+      "posted": "2026-12-14T15:17:14+00:00",
+      "description": "<h2><strong>About Kagi</strong></h2><p>Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.</p><h2><strong>About the Platform Services Team</strong></h2><p>The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.</p><h2><strong>The Role / What You'll Do</strong></h2><p>This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:</p><ul><li><p>Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement</p></li><li><p>Build and maintain billing services that support web and native applications correctly and at scale</p></li><li><p>Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets</p></li><li><p>Define internal platform APIs and service contracts that product teams can build reliably on top of</p></li><li><p>Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization</p></li><li><p>Build tooling that allow the business to understand user needs across the organization while respecting their privacy</p></li></ul><h2><strong>Must-Haves</strong></h2><ul><li><p>5+ years of backend or platform engineering experience in production environments</p></li><li><p>Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely</p></li><li><p>High-level and forward thinking operating mode - you build systems that scale over time, as well as with load</p></li><li><p>Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them</p></li><li><p>Comfort with data migration at scale: you've moved users or records between systems without losing data or trust</p></li><li><p>The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation</p></li></ul><br/><br/>Please mention the word **RIGHTLY** and tag RMjAuMTQuMjE0Ljg0 when applying to show you read the job post completely (#RMjAuMTQuMjE0Ljg0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "work_mode": "Remote",
+      "country": "",
+      "job_type": "",
+      "salary": "",
+      "recruiter_email": "",
+      "id": "71bea0a013f6",
+      "first_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Root Insurance",
+      "title": "Lead Platform Engineer",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/joinroot/jobs/439abf4c-c2df-41d8-a180-44361088f64f",
+      "posted": "",
+      "id": "542d35a34f78",
+      "first_seen": "2026-12-16T06:02:10+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "ProMedica",
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-14",
+      "posted": "2026-12-16",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -21,7 +49,7 @@
       "posted": "2026-12-15",
       "id": "b8d6c89e2dcd",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -32,7 +60,7 @@
       "posted": "2026-12-15",
       "id": "80be1bbf8132",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -43,7 +71,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -107,7 +135,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
       "posted": "2026-12-10T00:00:13+00:00",
-      "description": "<p style=\"min-height:1.5em\"><strong>Opportunity</strong></p><p style=\"min-height:1.5em\">We're looking for a Forward Deployed Product Manager to help define what's next for Midstream, identifying and building new product opportunities that expand the value we deliver to health systems.</p><p style=\"min-height:1.5em\">You'll work directly with CFOs and senior finance leaders at some of the country's largest health systems to understand their most pressing financial challenges, uncover untapped opportunities, and translate those insights into new product capabilities.</p><p style=\"min-height:1.5em\">This is a true 0-to-1 opportunity for someone who enjoys operating at the intersection of product, business strategy, and customer discovery. You'll have significant ownership in shaping where Midstream goes next, from identifying the right problems to solve to validating and building solutions that can scale across health systems.</p><p style=\"min-height:1.5em\"><strong>How you'll make an impact</strong></p><p style=\"min-height:1.5em\"><strong>Identify and validate new product opportunities</strong></p><p style=\"min-height:1.5em\">Lead discovery with CFOs and senior finance leaders to develop a deep understanding of their priorities, financial challenges, and unmet needs. Evaluate new market opportunities, validate hypotheses, and build compelling business cases for where Midstream should invest next.</p><p style=\"min-height:1.5em\"><strong>Build trusted relationships with healthcare leaders</strong></p><p style=\"min-height:1.5em\">Serve as a strategic product partner to health system executives. Lead thoughtful conversations, communicate complex ideas with clarity, and build relationships that enable deeper discovery and ongoing product collaboration.</p><p style=\"min-height:1.5em\"><strong>Unlock value across healthcare verticals</strong></p><p style=\"min-height:1.5em\">Connect insights across supply chain, managed care, pharmacy, and new data sources to uncover broader opportunities for margin improvement. Develop a holistic understanding of health system financial operations and identify where our existing platform can unlock new sources of value.</p><p style=\"min-height:1.5em\"><strong>Build new products from 0 to 1</strong></p><p style=\"min-height:1.5em\">Turn ambiguous customer problems into well-defined problem statements, testable hypotheses, and early product experiences. Work closely with Engineering and customers to prototype, experiment, and validate solutions, determining which opportunities have the potential to become scalable product offerings.</p><p style=\"min-height:1.5em\"><strong>Shape Midstream's product strategy</strong></p><p style=\"min-height:1.5em\">Translate firsthand customer insights and validated opportunities into actionable product requirements and recommendations. Partner with Product, Engineering, and leadership to influence our broader product strategy, establish priorities, and transition validated opportunities into scalable product initiatives.</p><p style=\"min-height:1.5em\"><strong>Who you are</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>An experienced product builder:</strong> You have 7\u00e2\u0080\u00939 years of experience in product management or related roles, with meaningful exposure to enterprise customers and senior stakeholders. You enjoy being a hands-on individual contributor and taking ownership from discovery through execution.</p></li><li><p style=\"min-height:1.5em\"><strong>A trusted executive partner:</strong> You're comfortable engaging with C-suite executives, navigating complex business conversations, and communicating ideas with clarity and confidence. Experience presenting or selling enterprise software to executive audiences is a strong plus.</p></li><li><p style=\"min-height:1.5em\"><strong>Analytical and financially minded:</strong> You approach problems with a strong analytical mindset and understand the fundamentals of financial performance and margin improvement. You're comfortable using data to validate opportunities and inform product decisions. A background in finance is a plus.</p></li><li><p style=\"min-height:1.5em\"><strong>A 0-to-1 builder:</strong> You thrive in ambiguity, challenge assumptions, and use first-principles thinking to solve complex problems. You move quickly from hypotheses to experimentation and know how to validate ideas through direct customer feedback.</p></li><li><p style=\"min-height:1.5em\"><strong>Curious about healthcare:</strong> You're excited to develop a deep understanding of how health systems operate, make financial decisions, and manage the complexities of their business. You're motivated by the opportunity to solve meaningful problems in healthcare.</p></li><li><p style=\"min-height:1.5em\"><strong>A high-ownership operator:</strong> You're resourceful, proactive, and comfortable defining your own path. You balance strategic thinking with hands-on execution and enjoy working across teams to turn ideas into tangible outcomes.</p></li><li><p style=\"min-height:1.5em\"><strong>Energized by working directly with customers:</strong> You value spending time on-site, building relationships, and understanding problems firsthand. You're comfortable working remotely and traveling frequently to engage with customers.</p></li></ul><p style=\"min-height:1.5em\"><strong>Location &amp; Travel</strong></p><p style=\"min-height:1.5em\"><strong>Location:</strong> Remote</p><p style=\"min-height:1.5em\"><strong>Travel:</strong> Approximately 50% travel to customer sites.</p><br/><br/>Please mention the word **GAIN** and tag RMjAuMTA5Ljg3LjExNA== when applying to show you read the job post completely (#RMjAuMTA5Ljg3LjExNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<p style=\"min-height:1.5em\"><strong>Opportunity</strong></p><p style=\"min-height:1.5em\">We're looking for a Forward Deployed Product Manager to help define what's next for Midstream, identifying and building new product opportunities that expand the value we deliver to health systems.</p><p style=\"min-height:1.5em\">You'll work directly with CFOs and senior finance leaders at some of the country's largest health systems to understand their most pressing financial challenges, uncover untapped opportunities, and translate those insights into new product capabilities.</p><p style=\"min-height:1.5em\">This is a true 0-to-1 opportunity for someone who enjoys operating at the intersection of product, business strategy, and customer discovery. You'll have significant ownership in shaping where Midstream goes next, from identifying the right problems to solve to validating and building solutions that can scale across health systems.</p><p style=\"min-height:1.5em\"><strong>How you'll make an impact</strong></p><p style=\"min-height:1.5em\"><strong>Identify and validate new product opportunities</strong></p><p style=\"min-height:1.5em\">Lead discovery with CFOs and senior finance leaders to develop a deep understanding of their priorities, financial challenges, and unmet needs. Evaluate new market opportunities, validate hypotheses, and build compelling business cases for where Midstream should invest next.</p><p style=\"min-height:1.5em\"><strong>Build trusted relationships with healthcare leaders</strong></p><p style=\"min-height:1.5em\">Serve as a strategic product partner to health system executives. Lead thoughtful conversations, communicate complex ideas with clarity, and build relationships that enable deeper discovery and ongoing product collaboration.</p><p style=\"min-height:1.5em\"><strong>Unlock value across healthcare verticals</strong></p><p style=\"min-height:1.5em\">Connect insights across supply chain, managed care, pharmacy, and new data sources to uncover broader opportunities for margin improvement. Develop a holistic understanding of health system financial operations and identify where our existing platform can unlock new sources of value.</p><p style=\"min-height:1.5em\"><strong>Build new products from 0 to 1</strong></p><p style=\"min-height:1.5em\">Turn ambiguous customer problems into well-defined problem statements, testable hypotheses, and early product experiences. Work closely with Engineering and customers to prototype, experiment, and validate solutions, determining which opportunities have the potential to become scalable product offerings.</p><p style=\"min-height:1.5em\"><strong>Shape Midstream's product strategy</strong></p><p style=\"min-height:1.5em\">Translate firsthand customer insights and validated opportunities into actionable product requirements and recommendations. Partner with Product, Engineering, and leadership to influence our broader product strategy, establish priorities, and transition validated opportunities into scalable product initiatives.</p><p style=\"min-height:1.5em\"><strong>Who you are</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>An experienced product builder:</strong> You have 7\u00e2\u0080\u00939 years of experience in product management or related roles, with meaningful exposure to enterprise customers and senior stakeholders. You enjoy being a hands-on individual contributor and taking ownership from discovery through execution.</p></li><li><p style=\"min-height:1.5em\"><strong>A trusted executive partner:</strong> You're comfortable engaging with C-suite executives, navigating complex business conversations, and communicating ideas with clarity and confidence. Experience presenting or selling enterprise software to executive audiences is a strong plus.</p></li><li><p style=\"min-height:1.5em\"><strong>Analytical and financially minded:</strong> You approach problems with a strong analytical mindset and understand the fundamentals of financial performance and margin improvement. You're comfortable using data to validate opportunities and inform product decisions. A background in finance is a plus.</p></li><li><p style=\"min-height:1.5em\"><strong>A 0-to-1 builder:</strong> You thrive in ambiguity, challenge assumptions, and use first-principles thinking to solve complex problems. You move quickly from hypotheses to experimentation and know how to validate ideas through direct customer feedback.</p></li><li><p style=\"min-height:1.5em\"><strong>Curious about healthcare:</strong> You're excited to develop a deep understanding of how health systems operate, make financial decisions, and manage the complexities of their business. You're motivated by the opportunity to solve meaningful problems in healthcare.</p></li><li><p style=\"min-height:1.5em\"><strong>A high-ownership operator:</strong> You're resourceful, proactive, and comfortable defining your own path. You balance strategic thinking with hands-on execution and enjoy working across teams to turn ideas into tangible outcomes.</p></li><li><p style=\"min-height:1.5em\"><strong>Energized by working directly with customers:</strong> You value spending time on-site, building relationships, and understanding problems firsthand. You're comfortable working remotely and traveling frequently to engage with customers.</p></li></ul><p style=\"min-height:1.5em\"><strong>Location &amp; Travel</strong></p><p style=\"min-height:1.5em\"><strong>Location:</strong> Remote</p><p style=\"min-height:1.5em\"><strong>Travel:</strong> Approximately 50% travel to customer sites.</p><br/><br/>Please mention the word **GAIN** and tag RMjAuMTQuMjE0Ljg0 when applying to show you read the job post completely (#RMjAuMTQuMjE0Ljg0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -115,7 +143,7 @@
       "recruiter_email": "",
       "id": "be73bf737fd4",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -124,7 +152,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-burmese-speaking-interpreter-expansion-international-1138816",
       "posted": "2026-12-09T16:00:06+00:00",
-      "description": "About the Opportunity<p>Expansion International is partnering with our client, a healthcare interpreting and language services provider, to build out a team of Medical Video Remote Interpreters across multiple languages, including Burmese. This is a newly scaling programme, so we are recruiting a number of interpreters as our client grows its remote interpreting capacity across the US healthcare system.</p><p>The role sits fully remote and connects healthcare professionals with patients who are more comfortable communicating in a language other than English, primarily through video, with occasional over-the-phone sessions.</p><p>This is a genuine route into a career in medical interpreting. Full training is provided, and previous professional interpreting experience is a bonus rather than a requirement, provided you can demonstrate strong bilingual fluency and a real understanding of what interpreting involves.</p>The Role<p>As a Medical Video Remote Interpreter, you will facilitate clear, accurate communication between English speaking healthcare providers and Burmese speaking patients, without adding, omitting, or changing the meaning of what is said. Sessions take place on camera, so a professional presence and a dedicated, quiet workspace are essential.</p><p>This is a client facing role. You will interact directly with patients and healthcare professionals in sensitive, and sometimes high pressure, medical situations, so composure, confidentiality, and cultural sensitivity matter as much as language skill.</p><p>Candidates go through a structured evaluation process (resume review, phone interview, recorded prescreen, a medical interpreting proficiency assessment, and a final interview), and successful candidates complete a foundations training programme before starting live sessions.</p>Key Responsibilities<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Provide accurate, complete, and respectful video interpreting between English and Burmese, with occasional over-the-phone sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Facilitate communication faithfully, without adding, omitting, or altering the speakers' meaning.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Follow professional interpreter ethics, standards of practice, and company procedures.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Maintain confidentiality and comply with applicable healthcare privacy requirements.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Demonstrate cultural responsiveness and respect for differing backgrounds, communication styles, and patient preferences.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Maintain professional conduct before, during, and after each session, and use sound judgement around interpreter role boundaries.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Adapt to evolving technology, workflows, and service requirements.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Take part in required training, coaching, and quality related activities.</p> Required Skills &amp; Experience<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Fluent, professional level verbal communication in both English and Burmese.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 A genuine understanding of what medical interpreting involves. This can come from informal experience, such as interpreting for family members, rather than formal employment.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Ability to interpret medical information accurately and completely in both languages.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Willingness to complete a medical interpreting proficiency assessment as part of the selection process.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Cultural responsiveness and comfort working within the US healthcare context.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Strong professional reliability and sound judgement, with a customer service mindset.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Comfort working with video conferencing platforms and adapting to new remote technology.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Able to pass background and drug screening.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 A dedicated home workspace reserved for this role: a private, distraction-free room with a door that locks, where no one else can see your screen while you work, and wired high speed internet (no Wi-Fi, hotspot, satellite, or DSL). This is not a typical work-from-anywhere remote role, given the confidential nature of the sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Comfortable being on camera for the majority of each shift.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Based in Malaysia available to work remotely and with right to work (we cannot sponsor any work permit).</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Please note this role will require working night shift hours, aligned with US Eastern Time (ET); exact schedule to be confirmed.</p>Nice to Have<p>Experience with any of the following would be advantageous but is not essential:</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Previous medical interpreting experience in a hospital, clinic, or healthcare setting.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Formal medical interpreter training, or a related certificate or degree.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 National medical interpreter certification (for example CCHI or NBCMI), where available for the language.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Experience interpreting over video or telephone platforms.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Working knowledge of medical terminology in English and Burmese.</p>We're Looking For Someone Who<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Is eager to learn and grow into a professional interpreting career, not just apply existing experience.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Stays calm, composed, and professional under pressure, including in sensitive or emotional conversations.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Takes feedback well and acts on it.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Presents a professional, camera-ready image and shows up reliably for scheduled sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Has a genuine respect for patient confidentiality and dignity.</p>Preferred Background<p>We are particularly interested in professionals who have experience working in:</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Healthcare or clinical support roles.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Customer service, call centre, or BPO environments with a high standard of professionalism.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Language services, translation, or interpreting, whether formal or informal.</p>Why Join This Opportunity?<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Full-time, permanent, fully remote role with meaningful, patient-facing work in healthcare.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Structured training programme before you start live sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 A clear route into a specialist, in-demand profession.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Supportive onboarding, with equipment provided once workspace requirements are met.</p> <p></p><ul><li>Paid Time Off</li><li>Work From Home</li><li>Training &amp; Development</li><li>Equipment provided</li></ul><br/><br/>Please mention the word **REFUND** and tag RMjAuMTA5Ljg3LjExNA== when applying to show you read the job post completely (#RMjAuMTA5Ljg3LjExNA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About the Opportunity<p>Expansion International is partnering with our client, a healthcare interpreting and language services provider, to build out a team of Medical Video Remote Interpreters across multiple languages, including Burmese. This is a newly scaling programme, so we are recruiting a number of interpreters as our client grows its remote interpreting capacity across the US healthcare system.</p><p>The role sits fully remote and connects healthcare professionals with patients who are more comfortable communicating in a language other than English, primarily through video, with occasional over-the-phone sessions.</p><p>This is a genuine route into a career in medical interpreting. Full training is provided, and previous professional interpreting experience is a bonus rather than a requirement, provided you can demonstrate strong bilingual fluency and a real understanding of what interpreting involves.</p>The Role<p>As a Medical Video Remote Interpreter, you will facilitate clear, accurate communication between English speaking healthcare providers and Burmese speaking patients, without adding, omitting, or changing the meaning of what is said. Sessions take place on camera, so a professional presence and a dedicated, quiet workspace are essential.</p><p>This is a client facing role. You will interact directly with patients and healthcare professionals in sensitive, and sometimes high pressure, medical situations, so composure, confidentiality, and cultural sensitivity matter as much as language skill.</p><p>Candidates go through a structured evaluation process (resume review, phone interview, recorded prescreen, a medical interpreting proficiency assessment, and a final interview), and successful candidates complete a foundations training programme before starting live sessions.</p>Key Responsibilities<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Provide accurate, complete, and respectful video interpreting between English and Burmese, with occasional over-the-phone sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Facilitate communication faithfully, without adding, omitting, or altering the speakers' meaning.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Follow professional interpreter ethics, standards of practice, and company procedures.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Maintain confidentiality and comply with applicable healthcare privacy requirements.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Demonstrate cultural responsiveness and respect for differing backgrounds, communication styles, and patient preferences.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Maintain professional conduct before, during, and after each session, and use sound judgement around interpreter role boundaries.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Adapt to evolving technology, workflows, and service requirements.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Take part in required training, coaching, and quality related activities.</p> Required Skills &amp; Experience<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Fluent, professional level verbal communication in both English and Burmese.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 A genuine understanding of what medical interpreting involves. This can come from informal experience, such as interpreting for family members, rather than formal employment.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Ability to interpret medical information accurately and completely in both languages.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Willingness to complete a medical interpreting proficiency assessment as part of the selection process.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Cultural responsiveness and comfort working within the US healthcare context.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Strong professional reliability and sound judgement, with a customer service mindset.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Comfort working with video conferencing platforms and adapting to new remote technology.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Able to pass background and drug screening.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 A dedicated home workspace reserved for this role: a private, distraction-free room with a door that locks, where no one else can see your screen while you work, and wired high speed internet (no Wi-Fi, hotspot, satellite, or DSL). This is not a typical work-from-anywhere remote role, given the confidential nature of the sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Comfortable being on camera for the majority of each shift.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Based in Malaysia available to work remotely and with right to work (we cannot sponsor any work permit).</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Please note this role will require working night shift hours, aligned with US Eastern Time (ET); exact schedule to be confirmed.</p>Nice to Have<p>Experience with any of the following would be advantageous but is not essential:</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Previous medical interpreting experience in a hospital, clinic, or healthcare setting.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Formal medical interpreter training, or a related certificate or degree.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 National medical interpreter certification (for example CCHI or NBCMI), where available for the language.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Experience interpreting over video or telephone platforms.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Working knowledge of medical terminology in English and Burmese.</p>We're Looking For Someone Who<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Is eager to learn and grow into a professional interpreting career, not just apply existing experience.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Stays calm, composed, and professional under pressure, including in sensitive or emotional conversations.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Takes feedback well and acts on it.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Presents a professional, camera-ready image and shows up reliably for scheduled sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Has a genuine respect for patient confidentiality and dignity.</p>Preferred Background<p>We are particularly interested in professionals who have experience working in:</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Healthcare or clinical support roles.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Customer service, call centre, or BPO environments with a high standard of professionalism.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Language services, translation, or interpreting, whether formal or informal.</p>Why Join This Opportunity?<p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Full-time, permanent, fully remote role with meaningful, patient-facing work in healthcare.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Structured training programme before you start live sessions.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 A clear route into a specialist, in-demand profession.</p><p>\u00e2\u0080\u00a2\u00c2 \u00c2 \u00c2 Supportive onboarding, with equipment provided once workspace requirements are met.</p> <p></p><ul><li>Paid Time Off</li><li>Work From Home</li><li>Training &amp; Development</li><li>Equipment provided</li></ul><br/><br/>Please mention the word **REFUND** and tag RMjAuMTQuMjE0Ljg0 when applying to show you read the job post completely (#RMjAuMTQuMjE0Ljg0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -132,7 +160,7 @@
       "recruiter_email": "",
       "id": "21197e589241",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -143,7 +171,7 @@
       "posted": "1796878800",
       "id": "137aa9ca129d",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -342,7 +370,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -475,7 +503,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -486,7 +514,7 @@
       "posted": "",
       "id": "5d22401ce0bf",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -497,7 +525,7 @@
       "posted": "",
       "id": "6a9727a9ad3f",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -519,7 +547,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -530,7 +558,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -541,7 +569,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -552,7 +580,7 @@
       "posted": "",
       "id": "df5dfa297291",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -563,7 +591,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -574,7 +602,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -585,7 +613,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -607,7 +635,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -679,7 +707,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -690,7 +718,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -701,7 +729,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -712,7 +740,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -734,7 +762,7 @@
       "posted": "2026-12-01T09:18:11-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -850,7 +878,7 @@
       "posted": "2026-12-15",
       "id": "48757cb1cc5f",
       "first_seen": "2026-11-26T00:40:23+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -1148,7 +1176,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -1243,7 +1271,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -1254,7 +1282,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -1552,7 +1580,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -1808,7 +1836,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -2047,7 +2075,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -2058,7 +2086,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -2323,7 +2351,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -3427,78 +3455,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Artech",
-      "title": "Information Technology - ITDR Function Lead, IT Resilience (Information Technology Disaster Recovery Lead)",
-      "location": "Remote, TX",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33258479#/jobs/33258479",
-      "posted": "2026-10-16",
-      "id": "4c701802467a",
-      "first_seen": "2026-10-16T21:27:09+00:00",
-      "last_seen": "2026-10-20T22:03:55+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Wrapbook",
-      "title": "Senior Software Engineer II Applied AI",
-      "location": "Remote (Worldwide)",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ii-applied-ai-wrapbook-1137527",
-      "posted": "2026-10-15T16:00:03+00:00",
-      "description": "<p style=\"min-height:1.5em\"><strong>About Us:</strong></p><p style=\"min-height:1.5em\">Wrapbook is the AI platform for production finance. We\u00e2\u0080\u0099re building a system of action that puts finance teams in control of their whole production, from payroll, to spend, to accounting. </p><p style=\"min-height:1.5em\">Built for feature films, TV, and commercials, Wrapbook is trusted by teams at Netflix, Paramount, Anonymous Content, and more. With backing from Andreessen Horowitz, Bessemer Venture Partners, and Jeffrey Katzenberg's WndrCo, our team of 350+ is using AI to transform how finance teams work and empower them to do more with less.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>The Opportunity: Senior Software Engineer II, Applied AI (Remote - USA / Canada) </strong></p><p style=\"min-height:1.5em\">We are looking for a Senior Software Engineer II, Applied AI to join our Agentic Systems team, where you'll build AI agents that automate workflows for teams across Wrapbook. You'll partner directly with internal teams like Marketing, Sales, Support, Operations and Finance to find high-leverage processes, then design, ship and iterate on agents that take real work off their plates. This is a chance to define how a 400+ person company runs on AI. You'll see the impact of your work every day, while shaping the patterns, tools and standards for how we build agents at Wrapbook.</p><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What You\u00e2\u0080\u0099ll Do:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Design and build production-grade AI agents with LangGraph that automate multi-step workflows for internal teams across Wrapbook</p></li><li><p style=\"min-height:1.5em\">Deploy, run and scale agents on Amazon Bedrock AgentCore, using its runtime, memory, identity and gateway capabilities to make them secure and reliable, while tracking what they cost to run and keeping it efficient as usage grows</p></li><li><p style=\"min-height:1.5em\">Partner with internal teams to find high-impact workflows, draw out requirements from people who can't hand you a spec, and turn them into agent-driven solutions, explaining clearly what each agent can and can't reliably do</p></li><li><p style=\"min-height:1.5em\">Integrate agents with Wrapbook's internal systems, APIs and third-party tools so they can take real actions, not just answer questions</p></li><li><p style=\"min-height:1.5em\">Build evaluation, observability and guardrail frameworks to measure agent quality, catch failures and keep humans in the loop where it matters</p></li><li><p style=\"min-height:1.5em\">Establish reusable patterns, shared tools and best practices that let the Agentic Systems team ship new agents quickly and consistently</p></li><li><p style=\"min-height:1.5em\">Own agents end to end, from prototype to production, measuring their impact on the teams they serve and iterating based on usage data and feedback</p></li><li><p style=\"min-height:1.5em\">Drive adoption through clear documentation, training and enablement, so teams understand what each agent does, trust it and know how to get the most from it</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>What You\u00e2\u0080\u0099ll Have:</strong></p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">6+ years of back-end development experience with Python, TypeScript/Node.js or Java, with a track record of delivering systems built for security, scalability, availability and performance</p></li><li><p style=\"min-height:1.5em\">Hands-on experience building and shipping LLM-powered agents or workflows (with models such as Claude, GPT, Llama or Mistral), including prompting, tool use and structured outputs. You can walk us through one you built: how it was designed, what broke and how you fixed it</p></li><li><p style=\"min-height:1.5em\">Production experience with at least one agent or LLM framework, such as LangGraph, LangChain, LlamaIndex or AutoGen, and a solid understanding of AI architectures like RAG, reranking and multi-agent orchestration. Experience with LangGraph specifically is a plus</p></li><li><p style=\"min-height:1.5em\">A security-first mindset: you think about data access, permissions and failure modes in everything you build, especially when agents can take real actions</p></li><li><p style=\"min-height:1.5em\">Strong product sense and communication skills, with the ability to work directly with non-technical teams to understand their workflows and turn them into reliable automation</p></li><li><p style=\"min-height:1.5em\">Comfort with ambiguity and an ownership mentality: you can take a loosely defined problem from idea to production on your own</p></li><li><p style=\"min-height:1.5em\">Nice to have: experience running AWS workloads in production and knowing how to design for, deploy on and get the most out of Amazon's services, ideally including Amazon Bedrock AgentCore</p></li></ul><p style=\"min-height:1.5em\"></p><p style=\"min-height:1.5em\"><strong>Why Join Us:</strong></p><p style=\"min-height:1.5em\">At Wrapbook, creativity meets technology \u00e2\u0080\u0094 and not just in the product.</p><p style=\"min-height:1.5em\">In addition to a competitive salary and all the benefits you can expect from a fast-growing technology company, you\u00e2\u0080\u0099ll get access to a team of creative problem solvers and the chance to see your contributions make large impacts Benefits include:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Unlimited Paid Time Off</p></li><li><p style=\"min-height:1.5em\">Work from anywhere in Canada and USA</p></li><li><p style=\"min-height:1.5em\">Health and Dental benefits</p></li><li><p style=\"min-height:1.5em\">Up to $1,500 USD/ $2,025 CAD towards IT set up for your home</p></li><li><p style=\"min-height:1.5em\">Up to 2% matching RRSP / 401K</p></li><li><p style=\"min-height:1.5em\">Learning and Development opportunities</p></li><li><p style=\"min-height:1.5em\">Up to $50 USD/ $67.50 CAD towards Internet/Cell phone service</p></li></ul><p style=\"min-height:1.5em\"><strong>Our Pledge to Fostering an Inclusive and Safe Workplace:</strong></p><p style=\"min-height:1.5em\">Wrapbook pledges to be a harassment- and discrimination-free space for everyone, regardless of age, disability, ethnicity, gender identity or expression, nationality, neurotype, personal appearance, political affiliation, professional background, race, religion, or sexual identity or orientation.</p><p style=\"min-height:1.5em\"><strong>Apply Now</strong></p><p style=\"min-height:1.5em\">Have we got your attention? Submit your application today and a member of our Talent team will be in touch with you shortly!</p><p style=\"min-height:1.5em\">#LI-Remote</p><br/><br/>Please mention the word **MASTERFULLY** and tag RMjAuMTY4LjEzMS4zNQ== when applying to show you read the job post completely (#RMjAuMTY4LjEzMS4zNQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "work_mode": "Remote",
-      "country": "",
-      "job_type": "",
-      "salary": "",
-      "recruiter_email": "",
-      "id": "181eb5b7c558",
-      "first_seen": "2026-10-16T18:31:54+00:00",
-      "last_seen": "2026-11-20T13:21:36+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Gina's Tech Jobs",
-      "title": "Machine Learning (ML) Engineer, Ranking & Retrieval, Machine Learning (ML) and Artificial Intelligence (AI) Required, Work From Home",
-      "location": "San Francisco, CA, USA (Remote)",
-      "url": "https://www.ginastechjobs.com/job/machine-learning-ml-engineer-ranking-retrieval-machine-learning-ml-and-artificial-intelligence-ai-required-work-from-home/",
-      "posted": "2026-10-16",
-      "id": "33460ba2efb9",
-      "first_seen": "2026-10-16T18:31:54+00:00",
-      "last_seen": "2026-11-01T06:17:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Gina's Tech Jobs",
-      "title": "Applied Machine Learning (ML) Engineer, Machine Learning (ML) and Artificial Intelligence (AI) Required, Work From Home",
-      "location": "San Francisco, CA, USA (Remote)",
-      "url": "https://www.ginastechjobs.com/job/applied-machine-learning-ml-engineer-machine-learning-ml-and-artificial-intelligence-ai-required-work-from-home/",
-      "posted": "2026-10-16",
-      "id": "1092f79b3b01",
-      "first_seen": "2026-10-16T18:31:54+00:00",
-      "last_seen": "2026-11-01T06:17:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Next Step Systems",
-      "title": "Machine Learning (ML) Engineer, Ranking & Retrieval, Machine Learning (ML) and Artificial Intelligence (AI) Required, Work From Home",
-      "location": "San Francisco, CA, USA (Remote)",
-      "url": "https://www.nextstepsystems.com/job/machine-learning-ml-engineer-ranking-retrieval-machine-learning-ml-and-artificial-intelligence-ai-required-work-from-home/",
-      "posted": "2026-10-16",
-      "id": "e6bada472bf2",
-      "first_seen": "2026-10-16T18:31:54+00:00",
-      "last_seen": "2026-11-01T06:17:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Next Step Systems",
-      "title": "Applied Machine Learning (ML) Engineer, Machine Learning (ML) and Artificial Intelligence (AI) Required, Work From Home",
-      "location": "San Francisco, CA, USA (Remote)",
-      "url": "https://www.nextstepsystems.com/job/applied-machine-learning-ml-engineer-machine-learning-ml-and-artificial-intelligence-ai-required-work-from-home/",
-      "posted": "2026-10-16",
-      "id": "69ddc6fd2aa3",
-      "first_seen": "2026-10-16T18:31:54+00:00",
-      "last_seen": "2026-11-01T06:17:35+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Cleveland Clinic",
       "title": "AI Product Manager",
       "location": "Remote Location",
@@ -3507,61 +3463,6 @@
       "id": "2225b956d49d",
       "first_seen": "2026-10-16T18:31:54+00:00",
       "last_seen": "2026-11-13T23:47:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "Frontend React Developer",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0802&BRID=1341557&lang=1",
-      "posted": "2026-10-16",
-      "id": "990acd4d0e62",
-      "first_seen": "2026-10-16T13:45:27+00:00",
-      "last_seen": "2026-10-16T13:45:27+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Diebold Nixdorf",
-      "title": "Service Desk Representative",
-      "location": "Hyderabad, Telangana, India",
-      "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20144",
-      "posted": "2026-10-16",
-      "id": "929588cfeb26",
-      "first_seen": "2026-10-16T13:45:27+00:00",
-      "last_seen": "2026-10-17T22:42:32+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "Full-Stack Developer or a Python/JavaScript Full-Stack Developer,",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-1060&BRID=1341474&lang=1",
-      "posted": "2026-10-16",
-      "id": "9377745aa570",
-      "first_seen": "2026-10-16T07:37:29+00:00",
-      "last_seen": "2026-10-16T07:37:29+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Njoyn (CGI)",
-      "title": "IBM BPM Developer",
-      "location": "Hyderabad, India",
-      "url": "https://cgi.njoyn.com/CORP/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J1026-0488&BRID=1341469&lang=1",
-      "posted": "2026-10-16",
-      "id": "fc50717479d2",
-      "first_seen": "2026-10-16T07:37:29+00:00",
-      "last_seen": "2026-10-16T07:37:29+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Vertiv",
-      "title": "Application Development & Support Analyst - AI",
-      "location": "Hyderabad, India",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20276512",
-      "posted": "2026-10-16",
-      "id": "44f9418428f4",
-      "first_seen": "2026-10-16T07:37:29+00:00",
-      "last_seen": "2026-10-21T08:00:15+00:00",
       "readme_posted": true
     },
     {
@@ -3580,10 +3481,10 @@
       "title": "GRC Manager - Technology Risk & Governance",
       "location": "Remote US",
       "url": "https://pinnaclegroup.wd1.myworkdayjobs.com/PinnacleGroup/job/Remote-US/GRC-Manager---Technology-Risk---Governance_JR1263",
-      "posted": "2026-11-14",
+      "posted": "2026-11-16",
       "id": "b3e5f10d5a65",
       "first_seen": "2026-10-14T23:43:32+00:00",
-      "last_seen": "2026-12-14T14:09:59+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -3616,7 +3517,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
@@ -3693,7 +3594,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-15T11:33:30+00:00",
+      "last_seen": "2026-12-16T06:02:10+00:00",
       "readme_posted": true
     },
     {
