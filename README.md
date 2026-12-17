@@ -45,18 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 326 tracked total · updated `2026-12-17T00:14:10+00:00`
+### 🆕 1 new roles this update · 326 tracked total · updated `2026-12-17T05:57:46+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Talent Groups | 2 |
-| Compunnel | 1 |
+| Diebold Nixdorf | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Epic Cogito Consultant (2 openings)](https://www.talentgroups.com/job-details/epic-cogito-consultant-2-openings-in-business-intelligence-and-analytics-jobs-1835550) | Talent Groups | Remote, TX | 2026-12-17 |
-| [IT Sourcing Manager](https://www.talentgroups.com/job-details/it-sourcing-manager-in-other-jobs-1835568) | Talent Groups | Remote, MD | 2026-12-17 |
-| [Full Stack Application Engineer](https://jobs.compunnel.com/jobs/6314621) | Compunnel | Hyderabad, Telangana, India | 2026-12-17 |
+| [Systems Architect (IT Infrastructure Architect, Automation (Ansible, PowerShell/Python), IaC, YAML)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20913) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
