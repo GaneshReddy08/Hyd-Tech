@@ -45,15 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 327 tracked total · updated `2026-12-17T19:10:11+00:00`
+### 🆕 1 new roles this update · 328 tracked total · updated `2026-12-17T23:49:04+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Strategic Staffing Solutions | 1 |
+| L3Harris | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Erp Application Support Analyst L2](https://jobs.strategicstaff.com/jobs/erp-application-support-analyst-l2-170719/) | Strategic Staffing Solutions | Remote, Costa Rica | 2026-12-17 |
+| [Lead, AI Data Architect](https://careers.l3harris.com/en/job/united-states/lead-ai-data-architect/4832/104430180368) | L3Harris | Remote | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
