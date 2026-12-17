@@ -45,9 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **326** roles open total · updated `2026-12-17T13:07:39+00:00`
+### 🆕 1 new roles this update · 327 tracked total · updated `2026-12-17T19:10:11+00:00`
 
-Nothing new since the last run — [browse all 326 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Strategic Staffing Solutions | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Erp Application Support Analyst L2](https://jobs.strategicstaff.com/jobs/erp-application-support-analyst-l2-170719/) | Strategic Staffing Solutions | Remote, Costa Rica | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
