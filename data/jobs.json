@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:57:46+00:00",
+  "updated": "2026-12-17T13:07:39+00:00",
   "count": 326,
   "jobs": [
     {
@@ -10,7 +10,7 @@
       "posted": "2026-12-17",
       "id": "9928614efdab",
       "first_seen": "2026-12-17T05:57:46+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -21,7 +21,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -32,7 +32,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -43,7 +43,7 @@
       "posted": "2026-12-08",
       "id": "49459982ae0d",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -74,7 +74,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
       "posted": "2026-12-14T15:17:14+00:00",
-      "description": "<h2><strong>About Kagi</strong></h2><p>Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.</p><h2><strong>About the Platform Services Team</strong></h2><p>The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.</p><h2><strong>The Role / What You'll Do</strong></h2><p>This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:</p><ul><li><p>Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement</p></li><li><p>Build and maintain billing services that support web and native applications correctly and at scale</p></li><li><p>Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets</p></li><li><p>Define internal platform APIs and service contracts that product teams can build reliably on top of</p></li><li><p>Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization</p></li><li><p>Build tooling that allow the business to understand user needs across the organization while respecting their privacy</p></li></ul><h2><strong>Must-Haves</strong></h2><ul><li><p>5+ years of backend or platform engineering experience in production environments</p></li><li><p>Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely</p></li><li><p>High-level and forward thinking operating mode - you build systems that scale over time, as well as with load</p></li><li><p>Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them</p></li><li><p>Comfort with data migration at scale: you've moved users or records between systems without losing data or trust</p></li><li><p>The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation</p></li></ul><br/><br/>Please mention the word **RIGHTLY** and tag RMjAuMTE1LjIyOC4xMjQ= when applying to show you read the job post completely (#RMjAuMTE1LjIyOC4xMjQ=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "<h2><strong>About Kagi</strong></h2><p>Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Search, Kagi Assistant, Kagi Mail, Kagi News, Kagi Summarizer, and Kagi Translate. Every product reflects our commitment to a surveillance-free internet, designed around the user.</p><h2><strong>About the Platform Services Team</strong></h2><p>The Platform team is responsible for the foundational services that every Kagi product depends on, including identity, auth, billing, AI . We're building the internal substrate so the rest of Kagi can ship faster and with more confidence. The team is small and moves deliberately. We value correctness, good API contracts, and systems that hold up under pressure.</p><h2><strong>The Role / What You'll Do</strong></h2><p>This is a role for someone who thinks carefully about API contracts and service boundaries, can work with internal stakeholders to anticipate shared needs, and can execute independently through ambiguity. You will:</p><ul><li><p>Build and maintain identity services: OIDC, user migration pipelines, SSO, MFA enforcement</p></li><li><p>Build and maintain billing services that support web and native applications correctly and at scale</p></li><li><p>Build compliance and trust tooling: harm reporting, regulatory tooling required to operate in the EU, UK, Australia, and other markets</p></li><li><p>Define internal platform APIs and service contracts that product teams can build reliably on top of</p></li><li><p>Contribute to developer tooling and open source scaffolding to improve engineering velocity across the organization</p></li><li><p>Build tooling that allow the business to understand user needs across the organization while respecting their privacy</p></li></ul><h2><strong>Must-Haves</strong></h2><ul><li><p>5+ years of backend or platform engineering experience in production environments</p></li><li><p>Experience designing and operating distributed services with well-defined boundaries - you know how to split a monolith safely</p></li><li><p>High-level and forward thinking operating mode - you build systems that scale over time, as well as with load</p></li><li><p>Strong understanding of auth and identity systems: OIDC, OAuth 2.0, SSO, token validation, and the failure modes that come with them</p></li><li><p>Comfort with data migration at scale: you've moved users or records between systems without losing data or trust</p></li><li><p>The discipline to write internal services that others can depend on - good API design, useful error messages, clear documentation</p></li></ul><br/><br/>Please mention the word **RIGHTLY** and tag RNDguMjAwLjk4LjE4NQ== when applying to show you read the job post completely (#RNDguMjAwLjk4LjE4NQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -82,7 +82,7 @@
       "recruiter_email": "",
       "id": "71bea0a013f6",
       "first_seen": "2026-12-16T06:02:10+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -93,7 +93,7 @@
       "posted": "",
       "id": "542d35a34f78",
       "first_seen": "2026-12-16T06:02:10+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -101,10 +101,10 @@
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -126,7 +126,7 @@
       "posted": "2026-12-15",
       "id": "80be1bbf8132",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -137,7 +137,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -170,7 +170,7 @@
       "posted": "2026-12-11",
       "id": "bbaef2db6816",
       "first_seen": "2026-12-12T14:57:48+00:00",
-      "last_seen": "2026-12-12T14:57:48+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -237,7 +237,7 @@
       "posted": "1796878800",
       "id": "137aa9ca129d",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -436,7 +436,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -505,10 +505,10 @@
       "title": "Systems Analyst II - EDI/Edifecs",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Systems-Analyst-II---EDI-Edifecs_R14603",
-      "posted": "2026-12-03",
+      "posted": "2026-12-02",
       "id": "77768131e6fc",
       "first_seen": "2026-12-05T02:40:13+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -569,7 +569,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -613,7 +613,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -624,7 +624,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -635,7 +635,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -657,7 +657,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -668,7 +668,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -679,7 +679,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -701,7 +701,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -773,7 +773,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -784,7 +784,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -795,7 +795,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -806,7 +806,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -814,10 +814,10 @@
       "title": "AI Developer",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Developer_R12673-1",
-      "posted": "2026-12-02",
+      "posted": "2026-12-01",
       "id": "00667b7b0c43",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1018,10 +1018,10 @@
       "title": "AVP AI Security Architect (L11)",
       "location": "Hyderabad IN",
       "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/AVP-AI-Security-Architect--L11-_2603050",
-      "posted": "2026-11-30",
+      "posted": "2026-12-15",
       "id": "8c9c22d6d092",
       "first_seen": "2026-11-23T20:33:30+00:00",
-      "last_seen": "2026-12-12T14:57:48+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1242,7 +1242,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1337,7 +1337,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1348,7 +1348,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1367,10 +1367,10 @@
       "title": "Epic Project Manager",
       "location": "Work from Home - Hybrid - Ohio",
       "url": "https://daytonchildrens.wd1.myworkdayjobs.com/dayton_childrens_career_site/job/Work-from-Home---Hybrid---Ohio/Epic-Project-Manager_R24828",
-      "posted": "2026-11-17",
+      "posted": "2026-12-09",
       "id": "6e3779ff3d46",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1483,10 +1483,10 @@
       "title": "Manager, Enterprise Engineering Solutions (EES)",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Manager--Enterprise-Engineering-Solutions--EES-_R14292",
-      "posted": "2026-11-20",
+      "posted": "2026-11-19",
       "id": "be646ec7146e",
       "first_seen": "2026-11-13T23:47:35+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1621,10 +1621,10 @@
       "title": "AI Compliance Analyst II - Healthcare preferred",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Compliance-Analyst-II---Healthcare-preferred_R14425",
-      "posted": "2026-11-26",
+      "posted": "2026-11-25",
       "id": "135559c2991c",
       "first_seen": "2026-11-12T18:40:30+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1646,7 +1646,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -1902,7 +1902,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -2044,10 +2044,10 @@
       "title": "2027 Summer Internship Program - Cybersecurity",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Cybersecurity_R14178",
-      "posted": "2026-12-11",
+      "posted": "2026-12-10",
       "id": "7cd3da89f775",
       "first_seen": "2026-11-06T00:04:55+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -2141,7 +2141,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -2152,7 +2152,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -2254,10 +2254,10 @@
       "title": "AI Analyst IV",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14265",
-      "posted": "2026-12-05",
+      "posted": "2026-12-04",
       "id": "d1b64f0badea",
       "first_seen": "2026-11-02T23:50:23+00:00",
-      "last_seen": "2026-12-17T00:14:10+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -2417,7 +2417,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -2969,7 +2969,7 @@
       "posted": "2026-12-11",
       "id": "77925739579a",
       "first_seen": "2026-10-23T18:47:12+00:00",
-      "last_seen": "2026-12-12T14:57:48+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -3452,10 +3452,10 @@
       "title": "AVP - Enterprise Client Computing Product Owner (L11)",
       "location": "Hyderabad IN",
       "url": "https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Hyderabad-IN/AVP---Enterprise-Client-Computing-Product-Owner--L11-_2602878",
-      "posted": "2026-11-21",
+      "posted": "2026-12-14",
       "id": "7ff167f1dcb7",
       "first_seen": "2026-10-19T13:29:45+00:00",
-      "last_seen": "2026-11-22T02:31:07+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -3521,7 +3521,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {
@@ -3598,7 +3598,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-17T05:57:46+00:00",
+      "last_seen": "2026-12-17T13:07:39+00:00",
       "readme_posted": true
     },
     {

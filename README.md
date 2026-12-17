@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 326 tracked total · updated `2026-12-17T05:57:46+00:00`
+### 🟢 No new roles this update · **326** roles open total · updated `2026-12-17T13:07:39+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Diebold Nixdorf | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Systems Architect (IT Infrastructure Architect, Automation (Ansible, PowerShell/Python), IaC, YAML)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20913) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-17 |
+Nothing new since the last run — [browse all 326 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
