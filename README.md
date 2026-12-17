@@ -45,17 +45,18 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 324 tracked total · updated `2026-12-16T17:24:59+00:00`
+### 🆕 3 new roles this update · 326 tracked total · updated `2026-12-17T00:14:10+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Cleveland Clinic | 1 |
-| Hyland Software | 1 |
+| Talent Groups | 2 |
+| Compunnel | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Manager Cybersecurity](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Manager-Cybersecurity_362248) | Cleveland Clinic | Remote Location | 2026-12-16 |
-| [Developer 2](https://careers-hyland.icims.com/jobs/14969/developer-2/job?in_iframe=1) | Hyland Software | Hyderabad, TG | 2026-12-16 |
+| [Epic Cogito Consultant (2 openings)](https://www.talentgroups.com/job-details/epic-cogito-consultant-2-openings-in-business-intelligence-and-analytics-jobs-1835550) | Talent Groups | Remote, TX | 2026-12-17 |
+| [IT Sourcing Manager](https://www.talentgroups.com/job-details/it-sourcing-manager-in-other-jobs-1835568) | Talent Groups | Remote, MD | 2026-12-17 |
+| [Full Stack Application Engineer](https://jobs.compunnel.com/jobs/6314621) | Compunnel | Hyderabad, Telangana, India | 2026-12-17 |
 <!-- JOBS:END -->
 
 ## How it works
