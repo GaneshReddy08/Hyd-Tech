@@ -45,9 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **328** roles open total · updated `2026-12-18T19:07:12+00:00`
+### 🆕 1 new roles this update · 329 tracked total · updated `2026-12-18T23:56:03+00:00`
 
-Nothing new since the last run — [browse all 328 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Root Insurance | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Staff Data Scientist / ML Engineer](https://ats.rippling.com/joinroot/jobs/3f4d0213-8941-4a27-949f-4ba3c88007a6) | Root Insurance | Remote (United States) | 2026-12-18 |
 <!-- JOBS:END -->
 
 ## How it works
