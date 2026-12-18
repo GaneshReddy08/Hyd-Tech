@@ -45,18 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 3 new roles this update · 330 tracked total · updated `2026-12-18T05:28:49+00:00`
+### 🟢 No new roles this update · **330** roles open total · updated `2026-12-18T12:54:29+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| CareSource | 2 |
-| Procter & Gamble | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [AI Analyst II](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-II_R14687) | CareSource | Remote | 2026-12-18 |
-| [AI Analyst IV](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14794) | CareSource | Remote | 2026-12-18 |
-| [Full Stack Developer Software Engineer](https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000164276) | Procter & Gamble | HYDERABAD OFFICE APAC PSC GDOP | 2026-12-18 |
+Nothing new since the last run — [browse all 330 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
