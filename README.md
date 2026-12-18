@@ -45,15 +45,18 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 328 tracked total · updated `2026-12-17T23:49:04+00:00`
+### 🆕 3 new roles this update · 330 tracked total · updated `2026-12-18T05:28:49+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| L3Harris | 1 |
+| CareSource | 2 |
+| Procter & Gamble | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Lead, AI Data Architect](https://careers.l3harris.com/en/job/united-states/lead-ai-data-architect/4832/104430180368) | L3Harris | Remote | 2026-12-17 |
+| [AI Analyst II](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-II_R14687) | CareSource | Remote | 2026-12-18 |
+| [AI Analyst IV](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/AI-Analyst-IV_R14794) | CareSource | Remote | 2026-12-18 |
+| [Full Stack Developer Software Engineer](https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/Full-Stack-Developer-Software-Engineer_R000164276) | Procter & Gamble | HYDERABAD OFFICE APAC PSC GDOP | 2026-12-18 |
 <!-- JOBS:END -->
 
 ## How it works
