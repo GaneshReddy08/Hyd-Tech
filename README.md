@@ -45,15 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 329 tracked total · updated `2026-12-18T23:56:03+00:00`
+### 🆕 1 new roles this update · 323 tracked total · updated `2026-12-19T05:21:10+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Root Insurance | 1 |
+| NinjaOne | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Staff Data Scientist / ML Engineer](https://ats.rippling.com/joinroot/jobs/3f4d0213-8941-4a27-949f-4ba3c88007a6) | Root Insurance | Remote (United States) | 2026-12-18 |
+| [Senior Software Engineer AI Enablement](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116) | NinjaOne | Remote (Worldwide) | 2026-12-19 |
 <!-- JOBS:END -->
 
 ## How it works
