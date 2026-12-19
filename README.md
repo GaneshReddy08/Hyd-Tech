@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 323 tracked total · updated `2026-12-19T05:21:10+00:00`
+### 🟢 No new roles this update · **323** roles open total · updated `2026-12-19T12:10:58+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| NinjaOne | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Senior Software Engineer AI Enablement](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116) | NinjaOne | Remote (Worldwide) | 2026-12-19 |
+Nothing new since the last run — [browse all 323 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
