@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T21:32:43+00:00",
-  "count": 323,
+  "updated": "2026-12-20T01:08:45+00:00",
+  "count": 309,
   "jobs": [
     {
       "firm": "NinjaOne",
@@ -8,7 +8,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
       "posted": "2026-12-18T00:00:40+00:00",
-      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMjAuMTE1LjIzMS4xNzg= when applying to show you read the job post completely (#RMjAuMTE1LjIzMS4xNzg=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMTguMjE0LjEyMy4xNzc= when applying to show you read the job post completely (#RMTguMjE0LjEyMy4xNzc=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -16,7 +16,7 @@
       "recruiter_email": "",
       "id": "e3c9dd114877",
       "first_seen": "2026-12-19T05:21:10+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -27,7 +27,7 @@
       "posted": "",
       "id": "c74992d1841f",
       "first_seen": "2026-12-18T23:56:03+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -93,7 +93,7 @@
       "posted": "2026-12-17",
       "id": "9928614efdab",
       "first_seen": "2026-12-17T05:57:46+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -104,7 +104,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -115,7 +115,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -184,10 +184,10 @@
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -209,7 +209,7 @@
       "posted": "2026-12-15",
       "id": "80be1bbf8132",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -220,7 +220,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -320,7 +320,7 @@
       "posted": "1796878800",
       "id": "137aa9ca129d",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -552,7 +552,7 @@
       "posted": "2026-12-18",
       "id": "62c6e3ea2295",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -652,7 +652,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -696,7 +696,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -707,7 +707,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -718,7 +718,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -740,7 +740,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -751,7 +751,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -762,7 +762,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -784,7 +784,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -911,7 +911,7 @@
       "posted": "2026-12-18T15:26:24-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -1325,7 +1325,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -1420,7 +1420,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -1431,7 +1431,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -1729,7 +1729,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -1985,7 +1985,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -2224,7 +2224,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -2235,7 +2235,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -2500,7 +2500,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -3277,138 +3277,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Artech",
-      "title": "Parloa QA Automation lead",
-      "location": "Remote",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33272295#/jobs/33272295",
-      "posted": "2026-10-20",
-      "id": "2a4b567b391f",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-22T17:37:51+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Information Technology - Application Development - SAP EPM & Analytics Solution Architect",
-      "location": "Remote, IL",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33271041#/jobs/33271041",
-      "posted": "2026-10-20",
-      "id": "c3798a0a7642",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-22T17:37:51+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "SAP S4HANA Finance Release Engineer",
-      "location": "Remote",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33271682#/jobs/33271682",
-      "posted": "2026-10-20",
-      "id": "5beb9f4bcf0e",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-21T14:14:43+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Information Technology - Application Development - ERP Developer - SAP (S/4HANA Public Cloud Implementation)",
-      "location": "Remote, NV",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33268926#/jobs/33268926",
-      "posted": "2026-10-20",
-      "id": "e199ff75ac74",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-22T17:37:51+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Business/System Analyst II",
-      "location": "Remote, TX",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33267677#/jobs/33267677",
-      "posted": "2026-10-20",
-      "id": "d2728dee8c7e",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-21T14:14:43+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Cybersecurity \u2013 Netwrix Auditor / Stealthbits",
-      "location": "Remote",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33271250#/jobs/33271250",
-      "posted": "2026-10-20",
-      "id": "b9fe87254fe3",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-22T17:37:51+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Cleveland Clinic",
-      "title": "Senior Data Scientist / Data Scientist III",
-      "location": "Remote Location",
-      "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-Data-Scientist---Data-Scientist-III_358764",
-      "posted": "2026-10-20",
-      "id": "8d8797a5b255",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-23T23:32:30+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Levi Strauss",
-      "title": "Manager, ERP Engineering (EDI)",
-      "location": "Remote - USA",
-      "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Remote---USA/Manager--ERP-Engineering--EDI-_R-0158509-1",
-      "posted": "2026-10-20",
-      "id": "32be989f73e5",
-      "first_seen": "2026-10-20T17:32:18+00:00",
-      "last_seen": "2026-10-27T18:33:58+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Root Insurance",
-      "title": "Senior Software Engineer, Automotive Partnerships",
-      "location": "Remote (United States)",
-      "url": "https://ats.rippling.com/joinroot/jobs/08ae6d8a-f80d-49ad-8af8-c13931a319f6",
-      "posted": "",
-      "id": "748308ff5c57",
-      "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-12-03T15:16:48+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Root Insurance",
-      "title": "Senior Software Engineer, Payments & Billing",
-      "location": "Remote (United States)",
-      "url": "https://ats.rippling.com/joinroot/jobs/2d830f55-f417-4917-9fbf-6ff14b9258f9",
-      "posted": "",
-      "id": "32c1d5c7d928",
-      "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-12-09T21:10:02+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Root Insurance",
-      "title": "Staff Software Engineer II",
-      "location": "Remote (United States)",
-      "url": "https://ats.rippling.com/joinroot/jobs/9317315a-b947-4016-971b-c6498c4f4b7c",
-      "posted": "",
-      "id": "82ee0938fe19",
-      "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-11-09T10:13:17+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Levi Strauss",
-      "title": "Manager, ERP Engineering (BTPAI)",
-      "location": "Remote - USA",
-      "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Remote---USA/Manager--ERP-Engineering--BTPAI-_R-0158511-1",
-      "posted": "2026-10-20",
-      "id": "d871f205f9dd",
-      "first_seen": "2026-10-20T00:01:37+00:00",
-      "last_seen": "2026-11-18T17:36:03+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Synchrony",
       "title": "AVP, Principal Software Engineer (L11)",
       "location": "Hyderabad IN",
@@ -3493,7 +3361,7 @@
       "posted": "2026-10-21",
       "id": "be1b733f4b31",
       "first_seen": "2026-10-12T15:58:09+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -3505,17 +3373,6 @@
       "id": "a2837e7d1719",
       "first_seen": "2026-10-09T23:07:58+00:00",
       "last_seen": "2026-12-15T11:33:30+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Cleveland Clinic",
-      "title": "Azure Cloud Engineer II",
-      "location": "Remote Location",
-      "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Azure-Cloud-Engineer-II_351982",
-      "posted": "2026-10-20",
-      "id": "c9298e666594",
-      "first_seen": "2026-10-09T17:30:32+00:00",
-      "last_seen": "2026-10-21T14:14:43+00:00",
       "readme_posted": true
     },
     {
@@ -3570,7 +3427,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-19T21:32:43+00:00",
+      "last_seen": "2026-12-20T01:08:45+00:00",
       "readme_posted": true
     },
     {
@@ -3593,17 +3450,6 @@
       "id": "9bd8d2979849",
       "first_seen": "2026-10-06T15:36:01+00:00",
       "last_seen": "2026-12-08T18:32:52+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Cincinnati Children's Hospital",
-      "title": "EMR Analyst I - Epic Billing",
-      "location": "Remote",
-      "url": "https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/EMR-Analyst-I---Epic-Billing_JR225598",
-      "posted": "2026-10-20",
-      "id": "57c6df89450f",
-      "first_seen": "2026-10-02T22:42:25+00:00",
-      "last_seen": "2026-11-06T16:18:57+00:00",
       "readme_posted": true
     },
     {
