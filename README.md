@@ -45,9 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **301** roles open total · updated `2026-12-21T15:23:16+00:00`
+### 🆕 2 new roles this update · 303 tracked total · updated `2026-12-21T23:11:38+00:00`
 
-Nothing new since the last run — [browse all 301 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| ProMedica | 1 |
+| Forge Biologics | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [ServiceNow Engineer- Remote](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11489) | ProMedica | Remote - US | 2026-12-21 |
+| [Senior Information Security Analyst](https://boards.greenhouse.io/forgebiologics/jobs/6293276004?gh_jid=6293276004) | Forge Biologics | Remote | 2026-12-21 |
 <!-- JOBS:END -->
 
 ## How it works

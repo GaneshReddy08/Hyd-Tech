@@ -1,14 +1,36 @@
 {
-  "updated": "2026-12-21T15:23:16+00:00",
-  "count": 301,
+  "updated": "2026-12-21T23:11:38+00:00",
+  "count": 303,
   "jobs": [
+    {
+      "firm": "ProMedica",
+      "title": "ServiceNow Engineer- Remote",
+      "location": "Remote - US",
+      "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11489",
+      "posted": "2026-12-21",
+      "id": "c22eb2fbd7c6",
+      "first_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Forge Biologics",
+      "title": "Senior Information Security Analyst",
+      "location": "Remote",
+      "url": "https://boards.greenhouse.io/forgebiologics/jobs/6293276004?gh_jid=6293276004",
+      "posted": "2026-12-21T13:56:49-05:00",
+      "id": "7c17ecc9a1db",
+      "first_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "NinjaOne",
       "title": "Senior Software Engineer AI Enablement",
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
       "posted": "2026-12-18T00:00:40+00:00",
-      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RNzQuMjM1LjExOS45MQ== when applying to show you read the job post completely (#RNzQuMjM1LjExOS45MQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMTMyLjE5Ni4zNS4xMzA= when applying to show you read the job post completely (#RMTMyLjE5Ni4zNS4xMzA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -16,7 +38,7 @@
       "recruiter_email": "",
       "id": "e3c9dd114877",
       "first_seen": "2026-12-19T05:21:10+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -27,7 +49,7 @@
       "posted": "",
       "id": "c74992d1841f",
       "first_seen": "2026-12-18T23:56:03+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -104,7 +126,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -115,7 +137,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -187,7 +209,7 @@
       "posted": "2026-12-15",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -220,7 +242,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -430,7 +452,7 @@
       "posted": "2026-12-21",
       "id": "6563ba5546fe",
       "first_seen": "2026-12-08T18:32:52+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -519,7 +541,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -652,7 +674,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -696,7 +718,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -707,7 +729,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -718,7 +740,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -740,7 +762,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -751,7 +773,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -762,7 +784,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -784,7 +806,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -856,7 +878,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -867,7 +889,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -878,7 +900,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -889,7 +911,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -908,10 +930,10 @@
       "title": "Technical Writer",
       "location": "Remote, US",
       "url": "https://job-boards.greenhouse.io/branch/jobs/8220887003",
-      "posted": "2026-12-18T15:26:24-05:00",
+      "posted": "2026-12-21T11:55:47-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -1325,7 +1347,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -1420,7 +1442,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -1428,10 +1450,10 @@
       "title": "Android Engineer",
       "location": "Remote, US",
       "url": "https://job-boards.greenhouse.io/branch/jobs/8207537003",
-      "posted": "2026-11-17T14:25:31-05:00",
+      "posted": "2026-12-21T11:55:47-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -1729,7 +1751,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -1985,7 +2007,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -2224,7 +2246,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -2235,7 +2257,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -2500,7 +2522,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
@@ -3333,7 +3355,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-21T15:23:16+00:00",
+      "last_seen": "2026-12-21T23:11:38+00:00",
       "readme_posted": true
     },
     {
