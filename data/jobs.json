@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:44:47+00:00",
-  "count": 302,
+  "updated": "2026-12-21T15:23:16+00:00",
+  "count": 301,
   "jobs": [
     {
       "firm": "NinjaOne",
@@ -8,7 +8,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
       "posted": "2026-12-18T00:00:40+00:00",
-      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMjAuOTguNTcuMTk0 when applying to show you read the job post completely (#RMjAuOTguNTcuMTk0). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RNzQuMjM1LjExOS45MQ== when applying to show you read the job post completely (#RNzQuMjM1LjExOS45MQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -16,7 +16,7 @@
       "recruiter_email": "",
       "id": "e3c9dd114877",
       "first_seen": "2026-12-19T05:21:10+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -27,7 +27,7 @@
       "posted": "",
       "id": "c74992d1841f",
       "first_seen": "2026-12-18T23:56:03+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -104,7 +104,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -115,7 +115,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -134,10 +134,10 @@
       "title": "Manager Cybersecurity",
       "location": "Remote Location",
       "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Manager-Cybersecurity_362248",
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "id": "69c1067ad3f1",
       "first_seen": "2026-12-16T17:24:59+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -184,10 +184,10 @@
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-16",
+      "posted": "2026-12-15",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -220,7 +220,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -320,7 +320,7 @@
       "posted": "1796878800",
       "id": "137aa9ca129d",
       "first_seen": "2026-12-11T06:02:18+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -427,10 +427,10 @@
       "title": "Senior DevOps Engineer (Site Reliability Engineer (SRE), Observability, Kubernetes, Terraform, LLM, RAG)",
       "location": "Hyderabad, Telangana, India",
       "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20855",
-      "posted": "2026-12-08",
+      "posted": "2026-12-21",
       "id": "6563ba5546fe",
       "first_seen": "2026-12-08T18:32:52+00:00",
-      "last_seen": "2026-12-09T05:01:04+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -460,10 +460,10 @@
       "title": "Senior IT Solution Architect",
       "location": "Remote Location",
       "url": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-IT-Solution-Architect_361020",
-      "posted": "2026-12-09",
+      "posted": "2026-12-08",
       "id": "0a5e1b927e43",
       "first_seen": "2026-12-08T18:32:52+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -519,7 +519,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -652,7 +652,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -696,7 +696,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -707,7 +707,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -718,7 +718,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -740,7 +740,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -751,7 +751,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -762,7 +762,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -784,7 +784,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -856,7 +856,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -867,7 +867,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -878,7 +878,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -889,7 +889,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -911,7 +911,7 @@
       "posted": "2026-12-18T15:26:24-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -1325,7 +1325,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -1420,7 +1420,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -1431,7 +1431,7 @@
       "posted": "2026-11-17T14:25:31-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -1453,7 +1453,7 @@
       "posted": "2026-12-09",
       "id": "6e3779ff3d46",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-17T13:07:39+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -1729,7 +1729,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -1985,7 +1985,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -2224,7 +2224,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -2235,7 +2235,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -2500,7 +2500,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
@@ -3150,23 +3150,6 @@
       "readme_posted": true
     },
     {
-      "firm": "DuckDuckGo",
-      "title": "Senior Backend Engineer",
-      "location": "Remote (Worldwide)",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-duckduckgo-1137551",
-      "posted": "2026-10-21T14:29:21+00:00",
-      "description": "<h1><strong>Who We Are </strong></h1><p>Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on <a class=\"ProsemirrorEditor-link\" href=\"https://spreadprivacy.com/introducing-duckduckgo-for-mac/\">Mac</a>, <a class=\"ProsemirrorEditor-link\" href=\"https://spreadprivacy.com/windows-browser-open-beta/\">Windows</a>, <a class=\"ProsemirrorEditor-link\" href=\"https://spreadprivacy.com/duckduckgo-privacy-browser-ios14/\">iOS</a>, and <a class=\"ProsemirrorEditor-link\" href=\"https://spreadprivacy.com/introducing-app-tracking-protection/\">Android</a>, our <a class=\"ProsemirrorEditor-link\" href=\"https://duckduckgo.com/\">search engine</a>, and the <a class=\"ProsemirrorEditor-link\" href=\"https://duckduckgo.com/pro\">DuckDuckGo subscription</a>. We also offer private, useful, and optional AI, including <a class=\"ProsemirrorEditor-link\" href=\"https://duck.ai/\">Duck.ai</a>, which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place.</p><div><br /></div><p>Our <a class=\"ProsemirrorEditor-link\" href=\"https://duckduckgo.com/how-we-work\">culture</a> of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place!</p><p><br /></p><h1><strong>Your Team and Role </strong></h1><p>Working on the Backend Functional Team, you'll lead complex projects across key company-wide objectives. Using Perl (Version 5), Go, and Node.js, you\u00e2\u0080\u0099ll write pragmatic, performant, testable code that works consistently, and work on related projects. Recent projects include:</p><ul><li><p>Implementing AI-assisted answers and integrating them into our Search product while maintaining our privacy-first approach</p></li><li><p>Delivering improvements to Duck.ai to help us make it a competitive AI chat alternative for both free and paying users</p></li><li><p>Implementing sophisticated data processing pipelines that maintain search relevancy</p></li></ul><p><br /></p><p>As a <strong>Senior Backend Engineer</strong>, you'll collaborate remotely with your peers and take responsibility for solving product issues impacting our all-in-one privacy solution, whether large or small. In time, you'll formally mentor other engineers, supporting their career growth and the growth of the Backend Team at DuckDuckGo.</p><p><br /></p><h1><strong>About You</strong></h1><ul><li><p>7+ years of professional experience, primarily focused on backend systems that power consumer-facing products</p></li><li><p>Product acumen to reason about technical tradeoffs in terms of user impact</p></li><li><p>Familiarity with AI agent tooling: evaluation frameworks, RAG pipelines and prompt engineering</p></li><li><p>A fundamental understanding of complex data structures and algorithms \u00e2\u0080\u0094 you can develop and apply new solutions and confidently navigate and improve existing code.</p></li><li><p>Data-driven analytical skills for decision-making, stakeholder alignment, and experiment-oriented delivery</p></li><li><p>Solid project management abilities</p></li><li><p>Excellent written and verbal communication to validate and articulate decisions</p></li><li><p>Previous experience leading and mentoring experienced engineers, supporting their career goals, and unlocking their potential.</p></li></ul><p><br /></p><h1><strong>Compensation </strong></h1><p>This role is paid on a regional pay scale, in local currency, and stock options:</p><ul><li><p><strong>United States</strong>: $190,500 USD annually</p></li><li><p><strong>United Kingdom</strong>: \u00c2\u00a3134,600 GBP annually</p></li><li><p><strong>Canada</strong>: C$253,500 CAD annually</p></li><li><p><strong>Europe/Rest of World</strong>: \u00e2\u0082\u00ac157,350 EUR annually</p></li></ul><p>In Spain, pay is expected to transition to the EUR scale on January 1, 2027, and in other Europe/Rest of World countries on February 1, 2027.</p><div><br /></div><p>Compensation is transparent across the organization, and all team members within the same professional level and global region receive the same compensation.</p><div><br /></div><p>Eligibility for company-sponsored health benefits is limited to team members based in the United States. This program does not extend to team members located in other countries, such as Canada or the UK.</p><div><br /></div><p>Our<a class=\"ProsemirrorEditor-link\" href=\"https://duckduckgo.com/assets/hiring/team_support_guide.pdf\"> Team Member Support Guide</a> explains how we prioritize your wellbeing including <strong>paid parental leave, office setup, </strong>and <strong>co-working allowances.</strong></p><div><br /></div><p><br /></p><h1><strong>Hiring Process </strong></h1><p>Hiring works best when it's a two-way street. Learn how we help you get to know DuckDuckGo, envision your future role here, and find out more about <a class=\"ProsemirrorEditor-link\" href=\"https://duckduckgo.com/how-we-hire\"><u>how we hire</u></a>.</p><p><br /></p><h1><strong>Diversity, Equity and Inclusion</strong></h1><p>DuckDuckGo provides equal work opportunities to all team members and applicants<u>,</u> and it prohibits discrimination and harassment of any type\u00c2 on the basis of race, color, ethnicity, caste, religion, age, sex (including pregnancy), national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by our policies or federal, state, or local laws.</p><p><br /></p><p>We want to ensure that our hiring process is accessible. If you need reasonable accommodation for any part of the application process because of a medical condition or disability, please send an email to <a class=\"ProsemirrorEditor-link\" href=\"mailto:careers@duckduckgo.com\"><u>careers@duckduckgo.com</u></a> to let us know the nature of your request.</p><p><br /></p><h1><strong>Please note that:</strong></h1><ul><li><p>You\u00e2\u0080\u0099ll be required to attend meetings on camera via video conferencing</p></li><li><p>Expect to travel at least two times a year: once for our all-hands meetup and again for a team retreat (each around 4-5 days). While extenuating circumstances may impact attendance, everyone is strongly encouraged to attend.</p></li><li><p>While we offer a flexible work arrangement with no core hours, expect an average full-time commitment of 40 hours per week.</p></li><li><p>A successful candidate must pass a background check as a condition of joining the team.</p></li><li><p>By applying for this role, you confirm that all information submitted is accurate and complete. You further acknowledge that providing false or fraudulent information during the application process is cause for denial of an offer, revocation of any existing offer, or other adverse action, up to and including termination after the start of your commencement of work.</p></li></ul><p><br /></p><p><strong>Disclosure Statement: Use of AI in Hiring Process</strong></p><p>As part of our commitment to enhancing our recruitment process, we utilize artificial intelligence (AI) technology to assist in reviewing and summarizing job applications and test projects, including those tools integrated into our recruitment vendor platforms. We use AI to flag potentially fraudulent applications, analyze and summarize applicants\u00e2\u0080\u0099 experience, interviews, and project performance, and help streamline our selection process.</p><p><strong>Key Principles:</strong></p><ul><li><p><strong>Data Privacy:</strong> All information provided in your application will be handled in accordance with our <a class=\"ProsemirrorEditor-link\" href=\"https://duckduckgo.com/static-assets/files/pages/careers/DuckDuckGo-Recruiting-Privacy-Policy-effective-September-30-2025.pdf\">Recruiting Privacy Policy</a>. We ensure that your personal information is protected and used solely for recruitment purposes.</p></li><li><p><strong>Human Oversight and Accountability:</strong> The AI technology is designed to support our hiring team by providing insights and summaries of applications and evaluations of test projects against scoring rubrics. All final evaluations and hiring decisions, however, will be made by our hiring team, who will consider the AI's input alongside other factors.</p></li><li><p><strong>Transparency:</strong> We believe in transparency regarding our hiring practices. If you have any questions about how AI is used in our recruitment process, please feel free to reach out to us.</p></li></ul><p>By submitting your application, you acknowledge and consent to the use of AI technology in our review process. If you would like to request an alternative selection process, please contact us as at <a class=\"ProsemirrorEditor-link\" href=\"mailto:careers@duckduckgo.com\">careers@duckduckgo.com</a>. Thank you for your interest in joining DuckDuckGo!</p><p><br /></p><p><br /></p><br/><br/>Please mention the word **SWEETHEART** and tag RMjAuMTg2LjIzOS4yNDY= when applying to show you read the job post completely (#RMjAuMTg2LjIzOS4yNDY=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "work_mode": "Remote",
-      "country": "",
-      "job_type": "",
-      "salary": "",
-      "recruiter_email": "",
-      "id": "c3ec2d458587",
-      "first_seen": "2026-10-22T17:37:51+00:00",
-      "last_seen": "2026-11-11T09:46:12+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "CareSource",
       "title": "Business Analyst IV - Facets/Claim IT experience",
       "location": "Remote",
@@ -3350,7 +3333,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-21T05:44:47+00:00",
+      "last_seen": "2026-12-21T15:23:16+00:00",
       "readme_posted": true
     },
     {
