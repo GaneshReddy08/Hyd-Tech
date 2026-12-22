@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T06:49:38+00:00",
-  "count": 300,
+  "updated": "2026-12-22T16:08:04+00:00",
+  "count": 299,
   "jobs": [
     {
       "firm": "Diebold Nixdorf",
@@ -10,7 +10,7 @@
       "posted": "2026-12-22",
       "id": "6034c1ec98be",
       "first_seen": "2026-12-22T06:49:38+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -21,7 +21,7 @@
       "posted": "2026-12-22",
       "id": "3e72b2cb5d75",
       "first_seen": "2026-12-22T06:49:38+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -76,7 +76,7 @@
       "posted": "2026-12-21T13:56:49-05:00",
       "id": "7c17ecc9a1db",
       "first_seen": "2026-12-21T23:11:38+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -85,7 +85,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
       "posted": "2026-12-18T00:00:40+00:00",
-      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMTcyLjE3Mi4yMDcuMTAx when applying to show you read the job post completely (#RMTcyLjE3Mi4yMDcuMTAx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMy40Mi4xNTcuMTI5 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTI5). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -93,7 +93,7 @@
       "recruiter_email": "",
       "id": "e3c9dd114877",
       "first_seen": "2026-12-19T05:21:10+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -104,7 +104,7 @@
       "posted": "",
       "id": "c74992d1841f",
       "first_seen": "2026-12-18T23:56:03+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -126,7 +126,7 @@
       "posted": "2026-12-17",
       "id": "7fb00f45bbde",
       "first_seen": "2026-12-18T05:28:49+00:00",
-      "last_seen": "2026-12-19T17:12:53+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -181,7 +181,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -192,7 +192,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -297,7 +297,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -507,7 +507,7 @@
       "posted": "2026-12-21",
       "id": "6563ba5546fe",
       "first_seen": "2026-12-08T18:32:52+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -629,7 +629,7 @@
       "posted": "2026-12-22",
       "id": "62c6e3ea2295",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -729,7 +729,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -773,7 +773,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -784,7 +784,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -795,7 +795,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -817,7 +817,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -828,7 +828,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -839,7 +839,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -861,7 +861,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -988,7 +988,7 @@
       "posted": "2026-12-21T11:55:47-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -1402,7 +1402,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -1497,7 +1497,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -1508,7 +1508,7 @@
       "posted": "2026-12-21T11:55:47-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -1643,10 +1643,10 @@
       "title": "Manager, Enterprise Engineering Solutions (EES)",
       "location": "Remote",
       "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Manager--Enterprise-Engineering-Solutions--EES-_R14292",
-      "posted": "2026-11-19",
+      "posted": "2026-12-21",
       "id": "be646ec7146e",
       "first_seen": "2026-11-13T23:47:35+00:00",
-      "last_seen": "2026-12-17T13:07:39+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -1784,7 +1784,7 @@
       "posted": "2026-11-25",
       "id": "135559c2991c",
       "first_seen": "2026-11-12T18:40:30+00:00",
-      "last_seen": "2026-12-19T17:12:53+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -1806,7 +1806,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -2051,7 +2051,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -2196,7 +2196,7 @@
       "posted": "2026-12-10",
       "id": "7cd3da89f775",
       "first_seen": "2026-11-06T00:04:55+00:00",
-      "last_seen": "2026-12-19T17:12:53+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -2290,7 +2290,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -2301,7 +2301,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -2406,7 +2406,7 @@
       "posted": "2026-12-04",
       "id": "d1b64f0badea",
       "first_seen": "2026-11-02T23:50:23+00:00",
-      "last_seen": "2026-12-19T17:12:53+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -2566,7 +2566,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T16:08:04+00:00",
       "readme_posted": true
     },
     {
@@ -3130,23 +3130,6 @@
       "id": "3b076758e386",
       "first_seen": "2026-10-23T18:47:12+00:00",
       "last_seen": "2026-10-25T22:58:52+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Lemon.io",
-      "title": "Senior DevOps Engineer",
-      "location": "Remote (Worldwide)",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-devops-engineer-lemon-io-1137557",
-      "posted": "2026-10-22T12:58:28+00:00",
-      "description": "<p><a href=\"https://lemon.io/for-developers/?utm_source=remoteok&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_devops_oct_2026_job_ad\">Lemon.io</a> helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We\u00e2\u0080\u0099ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.</p><p>New roles for Senior DevOps Engineers come in all the time, and several are open right now.</p><p><strong>Two ways to work with clients</strong></p><ul><li><strong>Contract:</strong> most roles are contract-based. You join the client\u00e2\u0080\u0099s team and work as part of it.</li><li><strong>Direct hire:</strong> some clients hire engineers full-time, and we support you through the process.</li></ul><p>Because companies trust our vetting, applying through <a href=\"https://lemon.io/for-developers/?utm_source=remoteok&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_devops_oct_2026_job_ad\">Lemon.io</a> is often a shortcut. You get to the client faster than going through their full hiring process on your own.</p><p><strong>What you get</strong></p><ul><li>Competitive rate, based on your seniority and skills</li><li>We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences.</li><li>Flexible schedule. Work async or with a small overlap with the team\u00e2\u0080\u0099s hours.</li><li>No micromanagement, no screen trackers</li><li>Direct work with clients, most of them with technical backgrounds</li><li>Ongoing support from your application through every project, plus a community of engineers from 75+ countries</li></ul><p><strong>Who we\u00e2\u0080\u0099re looking for</strong></p><p><strong>DevOps with Python/Bash:</strong></p><ul><li>4+ years of experience as a DevOps Engineer</li><li>At least 3 years of experience with Python/Golang/Bash</li><li>3+ years of experience with AWS/GCP/Microsoft Azure/Azure DevOps/Kubernetes is required</li><li>Experience in at least 2 commercial projects using Terraform and SQL is required</li></ul><p><strong>DevOps or Site Reliability Engineer with Linux:</strong></p><ul><li>4+ years of experience as a DevOps Engineer</li><li>At least 3 years of experience with Linux</li><li>At least 3 years of experience using Networking is required</li></ul><p><strong>DevOps/Site Reliability Engineer/Platform Engineer with Python/Golang:</strong></p><ul><li>4+ years of experience as a DevOps Engineer</li><li>At least 3 years of experience with Python/Golang</li><li>3+ years of experience with Kubernetes</li><li>At least 2 years of experience with Ceph and Networking</li><li>5+ years of experience using Linux is required</li><li>2+ years of experience with Terraform/Ansible/Pulumi</li><li>AI-assisted coding is a must</li></ul><p><br /></p><ul><li>You own problems end-to-end: you spot the issue, design and build the solution, and ship it to production</li><li>You can show the business impact of your work with concrete results (e.g., faster processing, lower costs, more users, fewer incidents)</li><li>Advanced English: you discuss business tasks, explain your decisions, raise issues early, and present yourself and your results well on client calls</li><li>You work full-time remotely and deliver without supervision</li><li>You onboard quickly and start shipping in your first weeks</li></ul><p><strong>How it works</strong></p><ol><li>Apply and complete your profile</li><li>Verify your role</li><li>Once approved, we match you with a project. Typical time to first project: 3 weeks</li></ol><p>Ready? Apply and join the <a href=\"https://lemon.io/for-developers/?utm_source=remoteok&amp;utm_medium=job_ad&amp;utm_campaign=supply_en_devops_oct_2026_job_ad\">Lemon.io</a> community.</p><p><strong>NOT YOUR TECH STACK?</strong></p><p>We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering, React &amp; Python, React &amp; Golang, Golang, React &amp; Java, React &amp; Ruby, Ruby, PHP &amp; Vue, Vue &amp; Node.js, React &amp; .NET, Android &amp; iOS, iOS &amp; Swift, Flutter &amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp; Node.js, Vue &amp; .NET, Python &amp; Vue, MLOps, Data Science, Angular &amp; PHP, Angular &amp; .NET, Symfony &amp; React, Symfony &amp; Vue, Symfony &amp; An gular, Python, Symfony &amp; JavaScript &amp; Next.js &amp; TypeScript, Data Analysis, React &amp; PHP, Data Engineering, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp; Node, React Native &amp; React, React Native &amp; Ruby, React Native &amp; Python, WordPress, Android, Angular, Python &amp; Node, React &amp; Node.js, Node &amp; TypeScript, Java &amp; Spring, Svelte &amp; Python, Svelte &amp; Node.js, Svelte &amp; TypeScript, Rust, Shopify &amp; JavaScript, Vue &amp; Nuxt, PHP &amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp; Node &amp; React Native, .NET &amp; C#, Electron, Scala, C++, Unreal Engine &amp; C++, Python &amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.</p><p>We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.</p><p>We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa).</p><p></p><br/><br/>Please mention the word **HOTCAKES** and tag RMjAuMTY4LjEzMS4zNQ== when applying to show you read the job post completely (#RMjAuMTY4LjEzMS4zNQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
-      "work_mode": "Remote",
-      "country": "",
-      "job_type": "",
-      "salary": "",
-      "recruiter_email": "",
-      "id": "1b291077ed02",
-      "first_seen": "2026-10-23T14:08:59+00:00",
-      "last_seen": "2026-11-20T13:21:36+00:00",
       "readme_posted": true
     },
     {

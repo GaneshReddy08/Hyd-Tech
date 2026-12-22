@@ -45,21 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 5 new roles this update · 300 tracked total · updated `2026-12-22T06:49:38+00:00`
+### 🟢 No new roles this update · **299** roles open total · updated `2026-12-22T16:08:04+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| L3Harris | 3 |
-| Diebold Nixdorf | 1 |
-| Honeywell | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Network and Systems Administration Analyst (DIA, VPLS & DCI, Telecom, LTE)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20935) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-22 |
-| [Sr Advanced Mobile Developer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163819) | Honeywell | Hyderabad, Telangana, India | 2026-12-22 |
-| [Lead, UDL Application Support Analyst](https://careers.l3harris.com/en/job/united-states/lead-udl-application-support-analyst/4832/104907968688) | L3Harris | Remote | 2026-12-22 |
-| [Manager, Unified Data Layer Application Support](https://careers.l3harris.com/en/job/united-states/manager-unified-data-layer-application-support/4832/104907968672) | L3Harris | Remote | 2026-12-22 |
-| [Specialist, UDL Application Support Analyst](https://careers.l3harris.com/en/job/united-states/specialist-udl-application-support-analyst/4832/104907968656) | L3Harris | Remote | 2026-12-22 |
+Nothing new since the last run — [browse all 299 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
