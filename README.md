@@ -45,17 +45,21 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 303 tracked total · updated `2026-12-21T23:11:38+00:00`
+### 🆕 5 new roles this update · 300 tracked total · updated `2026-12-22T06:49:38+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| ProMedica | 1 |
-| Forge Biologics | 1 |
+| L3Harris | 3 |
+| Diebold Nixdorf | 1 |
+| Honeywell | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [ServiceNow Engineer- Remote](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11489) | ProMedica | Remote - US | 2026-12-21 |
-| [Senior Information Security Analyst](https://boards.greenhouse.io/forgebiologics/jobs/6293276004?gh_jid=6293276004) | Forge Biologics | Remote | 2026-12-21 |
+| [Network and Systems Administration Analyst (DIA, VPLS & DCI, Telecom, LTE)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20935) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-22 |
+| [Sr Advanced Mobile Developer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163819) | Honeywell | Hyderabad, Telangana, India | 2026-12-22 |
+| [Lead, UDL Application Support Analyst](https://careers.l3harris.com/en/job/united-states/lead-udl-application-support-analyst/4832/104907968688) | L3Harris | Remote | 2026-12-22 |
+| [Manager, Unified Data Layer Application Support](https://careers.l3harris.com/en/job/united-states/manager-unified-data-layer-application-support/4832/104907968672) | L3Harris | Remote | 2026-12-22 |
+| [Specialist, UDL Application Support Analyst](https://careers.l3harris.com/en/job/united-states/specialist-udl-application-support-analyst/4832/104907968656) | L3Harris | Remote | 2026-12-22 |
 <!-- JOBS:END -->
 
 ## How it works

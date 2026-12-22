@@ -1,16 +1,71 @@
 {
-  "updated": "2026-12-21T23:11:38+00:00",
-  "count": 303,
+  "updated": "2026-12-22T06:49:38+00:00",
+  "count": 300,
   "jobs": [
+    {
+      "firm": "Diebold Nixdorf",
+      "title": "Network and Systems Administration Analyst (DIA, VPLS & DCI, Telecom, LTE)",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20935",
+      "posted": "2026-12-22",
+      "id": "6034c1ec98be",
+      "first_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "Honeywell",
+      "title": "Sr Advanced Mobile Developer",
+      "location": "Hyderabad, Telangana, India",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163819",
+      "posted": "2026-12-22",
+      "id": "3e72b2cb5d75",
+      "first_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Lead, UDL Application Support Analyst",
+      "location": "Remote",
+      "url": "https://careers.l3harris.com/en/job/united-states/lead-udl-application-support-analyst/4832/104907968688",
+      "posted": "",
+      "id": "12ff75f359f3",
+      "first_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Manager, Unified Data Layer Application Support",
+      "location": "Remote",
+      "url": "https://careers.l3harris.com/en/job/united-states/manager-unified-data-layer-application-support/4832/104907968672",
+      "posted": "",
+      "id": "935252bcf5e4",
+      "first_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
+      "readme_posted": true
+    },
+    {
+      "firm": "L3Harris",
+      "title": "Specialist, UDL Application Support Analyst",
+      "location": "Remote",
+      "url": "https://careers.l3harris.com/en/job/united-states/specialist-udl-application-support-analyst/4832/104907968656",
+      "posted": "",
+      "id": "dd94a647dc2d",
+      "first_seen": "2026-12-22T06:49:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
+      "readme_posted": true
+    },
     {
       "firm": "ProMedica",
       "title": "ServiceNow Engineer- Remote",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11489",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "id": "c22eb2fbd7c6",
       "first_seen": "2026-12-21T23:11:38+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -21,7 +76,7 @@
       "posted": "2026-12-21T13:56:49-05:00",
       "id": "7c17ecc9a1db",
       "first_seen": "2026-12-21T23:11:38+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -30,7 +85,7 @@
       "location": "Remote (Worldwide)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
       "posted": "2026-12-18T00:00:40+00:00",
-      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMTMyLjE5Ni4zNS4xMzA= when applying to show you read the job post completely (#RMTMyLjE5Ni4zNS4xMzA=). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+      "description": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience, and reduce spend. By automating IT and managing all endpoints, organizations give employees a great technology experience at work. NinjaOne is obsessed with customer success and has retained a 98% customer satisfaction score for more than 5 years. About the Role In this role, you will help design, build, and run a shared AI platform, so engineering teams can spend their time building useful AI workflows instead of rebuilding the same foundations. You will play a critical role in improving delivery speed, release quality, and trust in AI-assisted engineering across NinjaOne. We track progress through usage, cost, and quality measures, including a weekly scorecard of pull requests opened by AI agents. Location - We are flexible on remote working from home if you are located in the USA and reside in one of the following states: CA, CO, CT, FL, GA, *IL, KS, MA, MD, ME, NJ, NC, NY, OH, OR, TN, TX, VA, and WA. We have physical offices in Austin, TX and Tampa, FL if you prefer a hybrid option. **Onsite interviews may be required for this role. What you'll do - Shared AI runtime and foundations: The skills, rules, tools, and MCP servers every repo uses, plus RAG and retrieval pipelines. You'll also own context-window management (truncation, summarization, and handing state off to disk between steps), so agents stay accurate and don't suffer from context rot or tool overload. - Development sandboxes: Isolated, short-lived environments where agents can do real work without putting anything else at risk. - Safety by design: Isolation, cost limits, controlled network access, secrets protection, and defenses against malicious input such as prompt injection. These are built in from the start, not added later. - Measurement, evals, and trust: Usage and cost telemetry, a weekly scorecard of pull requests opened by AI agents, and an eval platform that shows whether agent outcomes can be trusted. - Support for internal teams: SDKs, APIs, CLIs, templates, and documentation, plus an onboarding kit and a clear contribution path, so teams can ship quickly and safely. - Contribution model: Review changes from engineers across NinjaOne who extend the platform, coach them on the platform's patterns, and set clear standards so it stays reliable as more teams build on it. - Running what you build: Monitor the platform, respond when it breaks, and keep it dependable for the teams that rely on it. - Design and decision-making: Write clear design documents and arch<br/><br/>Please mention the word **SPOTLESS** and tag RMTcyLjE3Mi4yMDcuMTAx when applying to show you read the job post completely (#RMTcyLjE3Mi4yMDcuMTAx). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
       "work_mode": "Remote",
       "country": "",
       "job_type": "",
@@ -38,7 +93,7 @@
       "recruiter_email": "",
       "id": "e3c9dd114877",
       "first_seen": "2026-12-19T05:21:10+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -49,7 +104,7 @@
       "posted": "",
       "id": "c74992d1841f",
       "first_seen": "2026-12-18T23:56:03+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -126,7 +181,7 @@
       "posted": "2026-12-16T18:39:24.13",
       "id": "3f95c2d8ec06",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -137,7 +192,7 @@
       "posted": "2026-12-16T18:49:18.56",
       "id": "38cce8757509",
       "first_seen": "2026-12-17T00:14:10+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -206,10 +261,10 @@
       "title": "Epic eLearning Design Specialist",
       "location": "Remote - US",
       "url": "https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/Epic-eLearning-Design-Specialist_JR-10741",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "id": "3c356de0fc8c",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -242,7 +297,7 @@
       "posted": "2022-12-08T15:31:47.000+0000",
       "id": "1112c9e73f25",
       "first_seen": "2026-12-15T11:33:30+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -452,7 +507,7 @@
       "posted": "2026-12-21",
       "id": "6563ba5546fe",
       "first_seen": "2026-12-08T18:32:52+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -541,7 +596,7 @@
       "posted": "2026-12-07",
       "id": "5c78aab7ecd0",
       "first_seen": "2026-12-07T15:29:34+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -571,10 +626,10 @@
       "title": "Service Desk Representative",
       "location": "Hyderabad, Telangana, India",
       "url": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20890",
-      "posted": "2026-12-18",
+      "posted": "2026-12-22",
       "id": "62c6e3ea2295",
       "first_seen": "2026-12-05T13:28:45+00:00",
-      "last_seen": "2026-12-20T23:44:45+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -674,7 +729,7 @@
       "posted": "",
       "id": "6ab90c9d34b6",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -718,7 +773,7 @@
       "posted": "",
       "id": "947f26bb2d79",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -729,7 +784,7 @@
       "posted": "",
       "id": "d2a807ab5b0b",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -740,7 +795,7 @@
       "posted": "",
       "id": "efdd8bec36ff",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -762,7 +817,7 @@
       "posted": "",
       "id": "33e62ad4489d",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -773,7 +828,7 @@
       "posted": "",
       "id": "2e99aa81a0da",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -784,7 +839,7 @@
       "posted": "",
       "id": "9b4e60e00df0",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -806,7 +861,7 @@
       "posted": "",
       "id": "3c8bd11a7941",
       "first_seen": "2026-12-04T09:06:40+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -878,7 +933,7 @@
       "posted": "2026-12-01",
       "id": "be545d1af5b0",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -889,7 +944,7 @@
       "posted": "2026-12-01",
       "id": "1c1a9c5d7d46",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -900,7 +955,7 @@
       "posted": "2026-12-01",
       "id": "29e20201d8fe",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -911,7 +966,7 @@
       "posted": "2026-12-01",
       "id": "6b99167963d6",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -933,7 +988,7 @@
       "posted": "2026-12-21T11:55:47-05:00",
       "id": "9a77f855e95b",
       "first_seen": "2026-12-02T11:02:22+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -1347,7 +1402,7 @@
       "posted": "2026-11-23T11:34:46-05:00",
       "id": "d7b26b0e4f26",
       "first_seen": "2026-11-18T17:36:03+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -1442,7 +1497,7 @@
       "posted": "",
       "id": "89c65dfca0cf",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -1453,7 +1508,7 @@
       "posted": "2026-12-21T11:55:47-05:00",
       "id": "7efa83a1dc42",
       "first_seen": "2026-11-17T22:46:53+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -1751,7 +1806,7 @@
       "posted": "",
       "id": "4aacaaa6165f",
       "first_seen": "2026-11-12T01:06:14+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -1944,17 +1999,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Compunnel",
-      "title": "Senior Genesys Cloud CX Engineer",
-      "location": "Remote, Oregon, United States",
-      "url": "https://jobs.compunnel.com/jobs/6030937",
-      "posted": "2026-10-22",
-      "id": "f8f89baee2a3",
-      "first_seen": "2026-11-08T01:53:25+00:00",
-      "last_seen": "2026-11-08T22:22:40+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Silver.dev",
       "title": "Feltsense AI Engineer",
       "location": "Remote (Worldwide)",
@@ -2007,7 +2051,7 @@
       "posted": "",
       "id": "3d1aae4115e7",
       "first_seen": "2026-11-06T21:56:32+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -2246,7 +2290,7 @@
       "posted": "1793805184",
       "id": "bb01be9f1798",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -2257,7 +2301,7 @@
       "posted": "1793804913",
       "id": "bacd42ce0c58",
       "first_seen": "2026-11-04T20:07:41+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -2522,7 +2566,7 @@
       "posted": "2026-10-30T17:09:12-04:00",
       "id": "e27533da4257",
       "first_seen": "2026-10-31T00:05:45+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
@@ -3117,61 +3161,6 @@
       "readme_posted": true
     },
     {
-      "firm": "Artech",
-      "title": "Information Technology - ERP Consultant - Oracle",
-      "location": "Remote, TX",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33286902#/jobs/33286902",
-      "posted": "2026-10-22",
-      "id": "0e8ec6a4b4ab",
-      "first_seen": "2026-10-23T01:12:22+00:00",
-      "last_seen": "2026-10-26T13:24:43+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Russell Tobin",
-      "title": "ERP Consultant",
-      "location": "Remote, TX",
-      "url": "https://www2.jobdiva.com/portal/?a=nyjdnw8rs3eurnjvdink7d2fl4mnyy0b22tjlzi328snknlo1pzpk0ue533mvm7r&compid=2&jobid=29510589#/jobs/29510589",
-      "posted": "2026-10-22",
-      "id": "a0add9cd8328",
-      "first_seen": "2026-10-22T21:59:46+00:00",
-      "last_seen": "2026-10-27T05:22:35+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "High Availability Mainframe Developer",
-      "location": "Remote, NY",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33286544#/jobs/33286544",
-      "posted": "2026-10-22",
-      "id": "5ce51bd42f21",
-      "first_seen": "2026-10-22T21:59:46+00:00",
-      "last_seen": "2026-10-26T13:24:43+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Mainframe Systems Analyst / Interface & Documentation Specialist",
-      "location": "Remote, NY",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33286656#/jobs/33286656",
-      "posted": "2026-10-22",
-      "id": "4f22c8aa95dd",
-      "first_seen": "2026-10-22T21:59:46+00:00",
-      "last_seen": "2026-10-26T13:24:43+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Artech",
-      "title": "Senior Oracle DBA",
-      "location": "Remote",
-      "url": "https://www1.jobdiva.com/portal/?a=kvjdnwtsxgckrpsoozx5qc0oueybw1005779v7x6soig8eyqqmzaubfdl9tcx21s&compid=0&jobid=33284827#/jobs/33284827",
-      "posted": "2026-10-22",
-      "id": "c09928efc793",
-      "first_seen": "2026-10-22T21:59:46+00:00",
-      "last_seen": "2026-10-26T13:24:43+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "CareSource",
       "title": "Business Analyst IV - Facets/Claim IT experience",
       "location": "Remote",
@@ -3183,17 +3172,6 @@
       "readme_posted": true
     },
     {
-      "firm": "CareSource",
-      "title": "Senior Financial Data Analyst - Reconciliation & Controls",
-      "location": "Remote",
-      "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Senior-Financial-Data-Analyst---Reconciliation---Controls_R14067",
-      "posted": "2026-10-22",
-      "id": "ff2fc96f1440",
-      "first_seen": "2026-10-22T17:37:51+00:00",
-      "last_seen": "2026-10-23T14:08:59+00:00",
-      "readme_posted": true
-    },
-    {
       "firm": "Dayton Children's Hospital",
       "title": "Manager, Workday HCM",
       "location": "Work from Home - Hybrid - Ohio",
@@ -3202,17 +3180,6 @@
       "id": "e50ed3f2ba98",
       "first_seen": "2026-10-22T17:37:51+00:00",
       "last_seen": "2026-12-03T15:16:48+00:00",
-      "readme_posted": true
-    },
-    {
-      "firm": "Vertiv",
-      "title": "ERP Second Level Support (RUN) \u2013 Analyst (Manufacturing & SCM)",
-      "location": "Hyderabad, India",
-      "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284194",
-      "posted": "2026-10-22",
-      "id": "58c162683e9e",
-      "first_seen": "2026-10-22T12:16:33+00:00",
-      "last_seen": "2026-10-26T05:00:54+00:00",
       "readme_posted": true
     },
     {
@@ -3355,7 +3322,7 @@
       "posted": "2026-11-30",
       "id": "d6e7026b790d",
       "first_seen": "2026-10-07T17:48:20+00:00",
-      "last_seen": "2026-12-21T23:11:38+00:00",
+      "last_seen": "2026-12-22T06:49:38+00:00",
       "readme_posted": true
     },
     {
