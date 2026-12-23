@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 292 tracked total · updated `2026-12-23T09:01:22+00:00`
+### 🟢 No new roles this update · **291** roles open total · updated `2026-12-23T17:24:50+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Diebold Nixdorf | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Senior Network Engineer](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20851) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-23 |
+Nothing new since the last run — [browse all 291 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
