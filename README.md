@@ -45,9 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **291** roles open total · updated `2026-12-23T17:24:50+00:00`
+### 🟢 No new roles this update · **290** roles open total · updated `2026-12-23T23:03:47+00:00`
 
-Nothing new since the last run — [browse all 291 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+Nothing new since the last run — [browse all 290 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
