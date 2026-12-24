@@ -45,17 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 290 tracked total · updated `2026-12-24T06:09:52+00:00`
+### 🆕 1 new roles this update · 291 tracked total · updated `2026-12-24T13:59:36+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Nesco Resource | 1 |
-| Cleveland Clinic | 1 |
+| Honeywell | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Cybersecurity GRC Analyst – Continuous Control Monitoring](https://www.nescoresource.com/job-details/cybersecurity-grc-analyst-%E2%80%93-continuous-control-monitoring-in-jobs-1843400) | Nesco Resource | Remote, FL | 2026-12-24 |
-| [Senior Data Scientist / Data Scientist III](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-Data-Scientist---Data-Scientist-III_358764) | Cleveland Clinic | Remote Location | 2026-12-24 |
+| [Mobile Developer II](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163820) | Honeywell | Hyderabad, Telangana, India | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
