@@ -45,15 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 291 tracked total · updated `2026-12-24T13:59:36+00:00`
+### 🆕 1 new roles this update · 292 tracked total · updated `2026-12-24T20:07:36+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Honeywell | 1 |
+| OpsMill | 1 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Mobile Developer II](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163820) | Honeywell | Hyderabad, Telangana, India | 2026-12-24 |
+| [IT & Security Lead](https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466) | OpsMill | Remote (Worldwide) | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
