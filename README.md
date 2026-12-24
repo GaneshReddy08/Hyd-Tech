@@ -45,9 +45,17 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **290** roles open total · updated `2026-12-23T23:03:47+00:00`
+### 🆕 2 new roles this update · 290 tracked total · updated `2026-12-24T06:09:52+00:00`
 
-Nothing new since the last run — [browse all 290 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Nesco Resource | 1 |
+| Cleveland Clinic | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Cybersecurity GRC Analyst – Continuous Control Monitoring](https://www.nescoresource.com/job-details/cybersecurity-grc-analyst-%E2%80%93-continuous-control-monitoring-in-jobs-1843400) | Nesco Resource | Remote, FL | 2026-12-24 |
+| [Senior Data Scientist / Data Scientist III](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Senior-Data-Scientist---Data-Scientist-III_358764) | Cleveland Clinic | Remote Location | 2026-12-24 |
 <!-- JOBS:END -->
 
 ## How it works
