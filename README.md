@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 286 tracked total · updated `2026-12-26T00:07:30+00:00`
+### 🟢 No new roles this update · **286** roles open total · updated `2026-12-26T06:00:26+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| Cincinnati Children's Hospital | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Developer II - Integration](https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Remote/Developer-II---Integration_JR227753) | Cincinnati Children's Hospital | Remote | 2026-12-26 |
+Nothing new since the last run — [browse all 286 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
