@@ -45,9 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **284** roles open total · updated `2026-12-26T23:49:08+00:00`
+### 🆕 1 new roles this update · 282 tracked total · updated `2026-12-27T05:53:22+00:00`
 
-Nothing new since the last run — [browse all 284 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| SkyCell AG | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote (Worldwide) | 2026-12-27 |
 <!-- JOBS:END -->
 
 ## How it works
