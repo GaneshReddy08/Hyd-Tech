@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 273 tracked total · updated `2026-12-28T19:10:07+00:00`
+### 🟢 No new roles this update · **259** roles open total · updated `2026-12-29T03:05:26+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| CareSource | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [2027 Summer Internship Program - IT Encounter modernization and Automation](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) | CareSource | Remote | 2026-12-28 |
+Nothing new since the last run — [browse all 259 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
