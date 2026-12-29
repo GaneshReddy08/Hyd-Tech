@@ -45,9 +45,15 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **258** roles open total · updated `2026-12-29T12:39:47+00:00`
+### 🆕 1 new roles this update · 259 tracked total · updated `2026-12-29T21:20:03+00:00`
 
-Nothing new since the last run — [browse all 258 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Diebold Nixdorf | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Level1 Service Desk Representative(Retail,POS,SCO)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20549) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-29 |
 <!-- JOBS:END -->
 
 ## How it works
