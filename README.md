@@ -45,9 +45,19 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **260** roles open total · updated `2026-12-30T12:00:12+00:00`
+### 🆕 3 new roles this update · 261 tracked total · updated `2026-12-30T19:41:33+00:00`
 
-Nothing new since the last run — [browse all 260 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Neuroscale AI | 1 |
+| ProMedica | 1 |
+| Procter & Gamble | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Founding Software Engineer](https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578) | Neuroscale AI | Remote (Worldwide) | 2026-12-30 |
+| [ServiceNow Engineer- Remote](https://promedica.wd12.myworkdayjobs.com/External_Careers/job/Remote---US/ServiceNow-Engineer--Remote_JR-11612) | ProMedica | Remote - US | 2026-12-30 |
+| [PS Technical Information Security Leader (TISL)](https://pg.wd5.myworkdayjobs.com/1000/job/HYDERABAD-OFFICE-APAC-PSC-GDOP/PS-Technical-Information-Security-Leader--TISL-_R000159887) | Procter & Gamble | HYDERABAD OFFICE APAC PSC GDOP | 2026-12-30 |
 <!-- JOBS:END -->
 
 ## How it works
