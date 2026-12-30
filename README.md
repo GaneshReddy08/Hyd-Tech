@@ -45,15 +45,16 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 259 tracked total · updated `2026-12-29T21:20:03+00:00`
+### 🆕 2 new roles this update · 260 tracked total · updated `2026-12-30T02:48:50+00:00`
 
 | Firm | New roles |
 | --- | ---: |
-| Diebold Nixdorf | 1 |
+| L3Harris | 2 |
 
 | Role | Firm | Location | Found |
 | --- | --- | --- | --- |
-| [Level1 Service Desk Representative(Retail,POS,SCO)](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20549) | Diebold Nixdorf | Hyderabad, Telangana, India | 2026-12-29 |
+| [Senior Specialist, Application Developer - Full Stack Developer](https://careers.l3harris.com/en/job/united-states/senior-specialist-application-developer-full-stack-developer/4832/105227937104) | L3Harris | Remote | 2026-12-30 |
+| [Lead, Total Rewards - Digital Experience (ServiceNow)](https://careers.l3harris.com/en/job/united-states/lead-total-rewards-digital-experience-servicenow/4832/105227937072) | L3Harris | Remote | 2026-12-30 |
 <!-- JOBS:END -->
 
 ## How it works
