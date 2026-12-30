@@ -45,16 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 2 new roles this update · 260 tracked total · updated `2026-12-30T02:48:50+00:00`
+### 🟢 No new roles this update · **260** roles open total · updated `2026-12-30T12:00:12+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| L3Harris | 2 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Senior Specialist, Application Developer - Full Stack Developer](https://careers.l3harris.com/en/job/united-states/senior-specialist-application-developer-full-stack-developer/4832/105227937104) | L3Harris | Remote | 2026-12-30 |
-| [Lead, Total Rewards - Digital Experience (ServiceNow)](https://careers.l3harris.com/en/job/united-states/lead-total-rewards-digital-experience-servicenow/4832/105227937072) | L3Harris | Remote | 2026-12-30 |
+Nothing new since the last run — [browse all 260 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
