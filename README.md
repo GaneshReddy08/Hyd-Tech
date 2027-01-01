@@ -45,9 +45,18 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🟢 No new roles this update · **258** roles open total · updated `2027-01-01T06:58:37+00:00`
+### 🆕 3 new roles this update · 261 tracked total · updated `2027-01-01T16:50:34+00:00`
 
-Nothing new since the last run — [browse all 258 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
+| Firm | New roles |
+| --- | ---: |
+| Next Step Systems | 2 |
+| Gina's Tech Jobs | 1 |
+
+| Role | Firm | Location | Found |
+| --- | --- | --- | --- |
+| [Data Analyst, Python Programming – Work From Home](https://www.ginastechjobs.com/job/data-analyst-work-from-home/) | Gina's Tech Jobs | Washington D.C., DC, USA (Remote) | 2027-01-01 |
+| [Network Engineer with Multicast – Work From Home](https://www.nextstepsystems.com/job/network-engineer-with-multicast-work-from-home/) | Next Step Systems | Chicago, IL, USA (Remote) | 2027-01-01 |
+| [Network Engineer with Python – Work From Home](https://www.nextstepsystems.com/job/network-engineer-with-python-work-from-home/) | Next Step Systems | Chicago, IL, USA (Remote) | 2027-01-01 |
 <!-- JOBS:END -->
 
 ## How it works
