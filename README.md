@@ -45,15 +45,9 @@ parts that matter. Rooting for you. 💚
 ## 🆕 Live Jobs
 
 <!-- JOBS:START -->
-### 🆕 1 new roles this update · 257 tracked total · updated `2027-01-02T06:13:48+00:00`
+### 🟢 No new roles this update · **255** roles open total · updated `2027-01-02T13:47:47+00:00`
 
-| Firm | New roles |
-| --- | ---: |
-| CareSource | 1 |
-
-| Role | Firm | Location | Found |
-| --- | --- | --- | --- |
-| [Systems Engineer II](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Systems-Engineer-II_R14757) | CareSource | Remote | 2027-01-02 |
+Nothing new since the last run — [browse all 255 open roles on the board »](https://siddarthareddy8.github.io/CinciTech/)
 <!-- JOBS:END -->
 
 ## How it works
